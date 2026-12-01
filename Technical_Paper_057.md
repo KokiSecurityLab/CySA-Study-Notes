@@ -1,11 +1,11 @@
-# Koki's Technical Paper #057
+# CySA Study Notes #057
 
 ## Data Loss Prevention — Content Inspection and Exfiltration Blocking, Classification-Aware Policy Enforcement, and Egress Channel Monitoring
 
 ### Summary Digest
 This paper defines a DLP architecture, aligned with CISSP Domain 2, inspecting outbound content against classification policy and blocking exfiltration via email, media, and cloud uploads.
 
-Content inspection uses pattern matching and exact data matching against classification tiers defined in Technical Paper #027, rather than treating all outbound data identically.
+Content inspection uses pattern matching and exact data matching against classification tiers defined in CySA Study Notes #027, rather than treating all outbound data identically.
 
 ---
 ### 1. Unmonitored Egress Channel Risk
@@ -20,7 +20,7 @@ Pattern Matching and Classification-Aware Enforcement Principles:
 
 * **Pattern-Based Content Detection**: Outbound content is scanned for patterns consistent with sensitive data types, such as payment card numbers or government identifiers, flagging matches for policy evaluation.
 * **Exact Data Matching**: Where feasible, outbound content is compared against fingerprints of known sensitive source documents, catching exfiltration of specific protected files even when reformatted.
-* **Classification-Aware Policy Enforcement**: DLP policy enforcement is tied to the classification tiers defined in Technical Paper #027, applying stricter blocking to higher-tier data rather than a single uniform policy.
+* **Classification-Aware Policy Enforcement**: DLP policy enforcement is tied to the classification tiers defined in CySA Study Notes #027, applying stricter blocking to higher-tier data rather than a single uniform policy.
 
 ### 3. Inspection and Blocking Sequence
 Channel Monitoring, Policy Matching, and Enforcement Action:
@@ -42,14 +42,14 @@ A classification scheme only limits exposure if enforced at the points where dat
 Tying DLP policy to classification tiers, consistent with CISSP Domain 2, connects a documented label to an actual technical block at the egress channel.
 
 ---
-# テクニカルペーパーシリーズ #057
+# CySA学習ノート #057
 
 ## データ損失防止 — コンテンツ検査と情報流出の遮断、分類対応型ポリシー適用、および出口チャネル監視
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン2に準拠したDLP（データ損失防止）アーキテクチャを定義し、発信コンテンツを分類ポリシーと照合し、メール・媒体・クラウドアップロードを通じた情報流出を遮断します。
 
-コンテンツ検査は、すべての発信データを一律に扱うのではなく、パターンマッチングと テクニカルペーパーシリーズ #027 で定義した分類ティアに照らした正確なデータ照合を用います。
+コンテンツ検査は、すべての発信データを一律に扱うのではなく、パターンマッチングと CySA学習ノート #027 で定義した分類ティアに照らした正確なデータ照合を用います。
 
 ---
 ### 1. 未監視の出口チャネルリスク
@@ -64,7 +64,7 @@ Tying DLP policy to classification tiers, consistent with CISSP Domain 2, connec
 
 * **パターンベースのコンテンツ検知**: 発信コンテンツは、支払いカード番号や政府発行の識別番号など機密データ種別と整合するパターンについてスキャンされ、一致した場合はポリシー評価対象としてフラグ付けされます。
 * **正確なデータ照合**: 実現可能な場合、発信コンテンツは既知の機密文書のフィンガープリントと照合され、再フォーマットされた場合でも特定の保護対象ファイルの流出を捕捉します。
-* **分類対応型ポリシー適用**: DLPポリシーの適用は、単一の一律ポリシーではなく、テクニカルペーパーシリーズ #027 で定義した分類ティアに紐づけられ、より上位のティアのデータにはより厳格なブロックが適用されます。
+* **分類対応型ポリシー適用**: DLPポリシーの適用は、単一の一律ポリシーではなく、CySA学習ノート #027 で定義した分類ティアに紐づけられ、より上位のティアのデータにはより厳格なブロックが適用されます。
 
 ### 3. 検査とブロックの手順
 チャネル監視・ポリシー照合・適用アクション:

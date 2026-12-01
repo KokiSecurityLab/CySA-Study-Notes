@@ -1,4 +1,4 @@
-# Koki's Technical Paper #005
+# CySA Study Notes #005
 
 ## Python & TypeScript — Programming Synergy in AI Security, Structured Output Validation, and LLM Ingestion Control
 
@@ -27,7 +27,7 @@ Three-Stage Validation for AI Request and Response Handling:
 
 * **Outbound Prompt Schema Enforcement**: The TypeScript layer validates user input against an allowed-input schema before it is incorporated into a prompt sent to the model.
 * **Inbound Output Schema Validation**: Model responses are parsed against a strict response schema in Python before any structured field is used to trigger an application action.
-* **Rejection and Logging of Non-Conforming Responses**: Responses that fail schema validation are rejected and logged for review rather than passed to execution logic (see Technical Paper #002 for related SIEM correlation).
+* **Rejection and Logging of Non-Conforming Responses**: Responses that fail schema validation are rejected and logged for review rather than passed to execution logic (see CySA Study Notes #002 for related SIEM correlation).
 
 ### 4. Untrusted Output Handling and Tool-Call Restriction
 Trust Boundary Enforcement Between Model Output and Application Logic:
@@ -42,7 +42,7 @@ Treating prompts and model output as inputs requiring validation, not trusted in
 Applying CISSP Domain 8 practices alongside the OWASP LLM Top 10 gives this TypeScript-Python pairing a concrete basis for handling unpredictable model behavior.
 
 ---
-# テクニカルペーパーシリーズ #005
+# CySA学習ノート #005
 
 ## Python＆TypeScript — AIセキュリティにおけるプログラミングシナジー、構造化出力の検証、およびLLM入力制御
 
@@ -71,7 +71,7 @@ AIリクエストおよび応答処理のための3段階検証:
 
 * **送信プロンプトのスキーマ強制**: TypeScript層は、モデルへ送信するプロンプトに組み込まれる前のユーザー入力を許可済みスキーマと照合します。
 * **受信出力のスキーマ検証**: モデル応答は、構造化されたフィールドがアプリケーションの動作を引き起こす前に、Python側で厳格な応答スキーマと照合されます。
-* **非準拠応答の拒否とログ記録**: スキーマ検証に失敗した応答は実行ロジックへ渡されずに拒否・記録されます（SIEM連携の詳細は テクニカルペーパーシリーズ #002 を参照）。
+* **非準拠応答の拒否とログ記録**: スキーマ検証に失敗した応答は実行ロジックへ渡されずに拒否・記録されます（SIEM連携の詳細は CySA学習ノート #002 を参照）。
 
 ### 4. 未信頼出力の取り扱いとツール呼び出しの制限
 モデル出力とアプリケーションロジック間の信頼境界の強制:

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #012
+# CySA Study Notes #012
 
 ## Digital Resilience — System Recovery and Reboot Logic, Root-Cause-Driven Hardening, and Recovery Time Objectives
 
@@ -20,14 +20,14 @@ Health-Check-Triggered Recovery and Root-Cause Diagnostics:
 
 * **Automated Health-Check Restart**: Services are monitored through periodic health checks, for example Kubernetes liveness probes, and a service that fails repeated checks is automatically restarted or replaced rather than left in a degraded state.
 * **Root-Cause Log Correlation**: Error logs from the failed instance are correlated against recent configuration changes and known failure signatures to identify the specific cause before the same condition recurs.
-* **Alignment with Baseline Boundary Controls**: Recovery configuration is reconciled with the baseline boundary controls defined in Technical Paper #001, keeping restart behavior consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Recovery configuration is reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping restart behavior consistent with the wider security architecture.
 
 ### 3. RTO/RPO Targets and Failover Execution
 RTO/RPO-Aligned Recovery and Hardening Integration:
 
 * **Defined RTO and RPO Targets**: Recovery Time Objective (RTO) and Recovery Point Objective (RPO) values are defined for each service, setting explicit targets for how quickly a service must be restored and how much data loss is acceptable.
 * **Automated Failover Execution**: When a service exceeds its failure threshold, traffic is automatically redirected to a standby instance or region, consistent with the defined RTO.
-* **Post-Incident Hardening Integration**: Configuration changes identified during root-cause analysis of a failure are integrated into the baseline configuration used for future deployments, consistent with the post-incident process defined in Technical Paper #006.
+* **Post-Incident Hardening Integration**: Configuration changes identified during root-cause analysis of a failure are integrated into the baseline configuration used for future deployments, consistent with the post-incident process defined in CySA Study Notes #006.
 
 ### 4. What Counts as "Recovered"
 Recovery Governance and Continuity Review:
@@ -42,7 +42,7 @@ Automated recovery is only as reliable as the RTO and RPO targets and runbooks t
 Correlating each failure root cause with recovery configuration changes, consistent with CISSP Domain 7 and NIST SP 800-34, keeps hardening grounded in actual incident history.
 
 ---
-# テクニカルペーパーシリーズ #012
+# CySA学習ノート #012
 
 ## デジタルレジリエンス — システム復旧と再起動ロジック、根本原因に基づく強化、およびリカバリタイムオブジェクティブ
 
@@ -64,14 +64,14 @@ Correlating each failure root cause with recovery configuration changes, consist
 
 * **ヘルスチェックに基づく自動再起動**: サービスはKubernetesのliveness probe等の定期的なヘルスチェックによって監視され、繰り返しチェックに失敗したサービスは劣化状態のまま放置されるのではなく自動的に再起動または置き換えられます。
 * **根本原因のログ相関分析**: 障害インスタンスのエラーログを、直近の構成変更や既知の障害シグネチャと照合し、同様の状態が再発する前に具体的な原因を特定します。
-* **ベースライン境界統制との整合**: 復旧構成を テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、再起動時の挙動をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: 復旧構成を CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、再起動時の挙動をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. RTO・RPO目標とフェイルオーバーの実行
 RTO・RPOに基づく復旧と強化策の統合:
 
 * **RTO・RPO目標の設定**: 各サービスについてRTO（目標復旧時間）とRPO（目標復旧時点）の値を定義し、サービスをどれだけ迅速に復旧させるべきか、どの程度のデータ損失が許容されるかを明確な目標として設定します。
 * **自動フェイルオーバーの実行**: サービスが障害しきい値を超えた場合、定義済みのRTOに沿ってトラフィックがスタンバイ用のインスタンスまたはリージョンへ自動的にリダイレクトされます。
-* **インシデント後の強化策統合**: 障害の根本原因分析で特定された構成変更は、将来のデプロイに使用されるベースライン構成へ統合されます。これは テクニカルペーパーシリーズ #006 で定義したポストインシデントプロセスと整合します。
+* **インシデント後の強化策統合**: 障害の根本原因分析で特定された構成変更は、将来のデプロイに使用されるベースライン構成へ統合されます。これは CySA学習ノート #006 で定義したポストインシデントプロセスと整合します。
 
 ### 4. 「復旧した」と言える条件
 復旧ガバナンスと継続性レビュー:

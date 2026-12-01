@@ -1,11 +1,11 @@
-# Koki's Technical Paper #037
+# CySA Study Notes #037
 
 ## Sensory Shielding — Edge AI as an Accessibility Patch, Real-Time Edge AI Processing, and Denial-of-Service Mitigation
 
 ### Summary Digest
 This paper defines an edge-AI accessibility architecture, aligned with CISSP Domain 3, performing real-time on-device audio processing without routing audio to external cloud services.
 
-The same processing node is hardened against resource exhaustion, consistent with the rate-limiting approach in Technical Paper #009, keeping assistive functionality available under high input load.
+The same processing node is hardened against resource exhaustion, consistent with the rate-limiting approach in CySA Study Notes #009, keeping assistive functionality available under high input load.
 
 ---
 ### 1. Assistive Processing Availability Risk
@@ -20,13 +20,13 @@ Local Inference Models and Resource-Governance Principles:
 
 * **On-Device Audio Processing Models**: Real-time noise-suppression and audio-enhancement models run locally on the edge device, consistent with established on-device audio ML approaches, rather than depending on a network round trip for each processing frame.
 * **Deterministic Processing Latency**: Local inference removes network round-trip time from the processing path, keeping response latency within the bounds required for the assistance to remain usable in real time.
-* **Alignment with Resource-Governance Controls**: Edge-device processing load is managed using the rate-limiting and workload-isolation approach defined in Technical Paper #009, keeping assistive functionality available even during high-input conditions.
+* **Alignment with Resource-Governance Controls**: Edge-device processing load is managed using the rate-limiting and workload-isolation approach defined in CySA Study Notes #009, keeping assistive functionality available even during high-input conditions.
 
 ### 3. Local Processing and Failover Sequence
 Model Execution, Load Monitoring, and Degraded-Mode Handling:
 
 * **Local Model Execution**: Incoming audio or sensory input is processed by the on-device model in real time, with no dependency on network connectivity for core functionality.
-* **Processing-Load Monitoring**: The device monitors its own processing load against defined thresholds, consistent with the resource-monitoring approach defined in Technical Paper #009.
+* **Processing-Load Monitoring**: The device monitors its own processing load against defined thresholds, consistent with the resource-monitoring approach defined in CySA Study Notes #009.
 * **Graceful Degraded-Mode Fallback**: If load exceeds capacity, the device falls back to a defined reduced-functionality mode rather than failing completely, preserving baseline assistance during peak conditions.
 
 ### 4. Accessibility Reliability Governance
@@ -39,17 +39,17 @@ Availability Metrics and On-Device Update Review:
 ### 5. Conclusion
 Processing sensory data on the device removes network latency, but it only helps if the device keeps working when input volume spikes.
 
-Applying the resource-governance approach from Technical Paper #009 to that device, consistent with CISSP Domain 3, keeps an accessibility tool available when its user needs it most.
+Applying the resource-governance approach from CySA Study Notes #009 to that device, consistent with CISSP Domain 3, keeps an accessibility tool available when its user needs it most.
 
 ---
-# テクニカルペーパーシリーズ #037
+# CySA学習ノート #037
 
 ## センサリー・シールディング — アクセシビリティパッチとしてのエッジAI、リアルタイムエッジAI処理、およびサービス拒否攻撃の緩和
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン3に準拠したエッジAIアクセシビリティアーキテクチャを定義し、生の音声を外部のクラウドサービスへ送信することなく、リアルタイムのオンデバイス音声処理を行います。
 
-同じ処理ノードは、テクニカルペーパーシリーズ #009 で定義したレート制限アプローチと整合する形でリソース枯渇に対して強化され、入力量が多い状況でも支援機能が利用可能な状態を保ちます。
+同じ処理ノードは、CySA学習ノート #009 で定義したレート制限アプローチと整合する形でリソース枯渇に対して強化され、入力量が多い状況でも支援機能が利用可能な状態を保ちます。
 
 ---
 ### 1. 支援処理の可用性リスク
@@ -64,13 +64,13 @@ Applying the resource-governance approach from Technical Paper #009 to that devi
 
 * **オンデバイス音声処理モデル**: リアルタイムのノイズ抑制・音声強調モデルは、各処理フレームでネットワークの往復に依存するのではなく、確立されたオンデバイス音声ML手法に沿ってエッジデバイス上でローカルに実行されます。
 * **決定論的な処理遅延**: ローカル推論は処理経路からネットワークの往復時間を取り除き、支援がリアルタイムで利用可能であり続けるために必要な範囲内に応答遅延を保ちます。
-* **リソース統治統制との整合**: エッジデバイスの処理負荷は、テクニカルペーパーシリーズ #009 で定義したレート制限とワークロード隔離のアプローチを用いて管理され、高入力状況下でも支援機能を利用可能な状態に保ちます。
+* **リソース統治統制との整合**: エッジデバイスの処理負荷は、CySA学習ノート #009 で定義したレート制限とワークロード隔離のアプローチを用いて管理され、高入力状況下でも支援機能を利用可能な状態に保ちます。
 
 ### 3. ローカル処理とフェイルオーバーの手順
 モデル実行・負荷監視・縮退モード対応:
 
 * **ローカルモデルの実行**: 着信する音声または感覚入力は、コア機能についてネットワーク接続への依存なしに、オンデバイスモデルによってリアルタイムで処理されます。
-* **処理負荷の監視**: デバイスは、テクニカルペーパーシリーズ #009 で定義したリソース監視アプローチと整合する形で、自らの処理負荷を定義済みのしきい値と照合して監視します。
+* **処理負荷の監視**: デバイスは、CySA学習ノート #009 で定義したリソース監視アプローチと整合する形で、自らの処理負荷を定義済みのしきい値と照合して監視します。
 * **段階的な縮退モードへのフォールバック**: 負荷が容量を超えた場合、デバイスは完全に機能停止するのではなく定義済みの機能縮小モードへフォールバックし、ピーク時にも基本的な支援を維持します。
 
 ### 4. アクセシビリティ信頼性ガバナンス
@@ -83,4 +83,4 @@ Applying the resource-governance approach from Technical Paper #009 to that devi
 ### 5. 結論
 感覚データをクラウドではなくデバイス上で処理することでネットワーク遅延を取り除けますが、入力量が急増した際にデバイス自体が動作し続けて初めて役立ちます。
 
-テクニカルペーパーシリーズ #009 のリソース統治アプローチを同じデバイスに適用することは、CISSPドメイン3に沿いつつ、ユーザーが最も必要とする瞬間にアクセシビリティツールを利用可能な状態に保ちます。
+CySA学習ノート #009 のリソース統治アプローチを同じデバイスに適用することは、CISSPドメイン3に沿いつつ、ユーザーが最も必要とする瞬間にアクセシビリティツールを利用可能な状態に保ちます。

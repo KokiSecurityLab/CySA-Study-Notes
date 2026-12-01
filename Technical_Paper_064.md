@@ -1,4 +1,4 @@
-# Koki's Technical Paper #064
+# CySA Study Notes #064
 
 ## Physical Security Design — CPTED Principles and Layered Facility Controls, Environmental Protection Systems, and Access Control Vestibules
 
@@ -19,14 +19,14 @@ Structural Vulnerabilities of Undifferentiated Facility Access:
 Layered Zone Design and Facility Control Principles:
 
 * **CPTED Natural Surveillance and Access Control**: Facility layout uses sightlines, lighting, and landscaping to maximize natural observation, and physical pathways are designed to funnel visitors through monitored access points rather than multiple unmonitored entries.
-* **Concentric Zone Layering**: Physical security is layered in concentric zones, from perimeter fencing through building entry, floor access, and individual room or rack access, consistent with the defense-in-depth principle defined in Technical Paper #061.
+* **Concentric Zone Layering**: Physical security is layered in concentric zones, from perimeter fencing through building entry, floor access, and individual room or rack access, consistent with the defense-in-depth principle defined in CySA Study Notes #061.
 * **Clean-Agent Fire Suppression**: Server and equipment rooms use clean-agent fire suppression systems rather than water-based sprinklers, protecting electronic equipment from suppression-related damage.
 
 ### 3. Access Control and Environmental Monitoring Sequence
 Vestibule Verification, Zone Transition, and Sensor Monitoring:
 
 * **Access Control Vestibule Verification**: Entry to higher-security zones requires passing through a mantrap-style access control vestibule that verifies a single authorized individual before permitting entry, preventing tailgating.
-* **Zone Transition Logging**: Movement between concentric security zones is logged with individual identity and timestamp, consistent with the accountability-logging approach defined in Technical Paper #018.
+* **Zone Transition Logging**: Movement between concentric security zones is logged with individual identity and timestamp, consistent with the accountability-logging approach defined in CySA Study Notes #018.
 * **Environmental Sensor Monitoring**: Temperature, humidity, and smoke sensors in server areas are continuously monitored, triggering alerts before conditions reach a threshold that risks equipment damage.
 
 ### 4. Physical Security Governance and Zone Auditing
@@ -42,7 +42,7 @@ A server rack protected by strong encryption and access control software is stil
 Layering CPTED principles across concentric physical zones, consistent with CISSP Domain 3, extends the same defense-in-depth logic applied to networks into the facility itself.
 
 ---
-# テクニカルペーパーシリーズ #064
+# CySA学習ノート #064
 
 ## 物理セキュリティ設計 — CPTED原則と階層化された施設統制、環境保護システム、およびアクセス制御ベスティビュール
 
@@ -63,14 +63,14 @@ Layering CPTED principles across concentric physical zones, consistent with CISS
 階層化されたゾーン設計と施設統制の原則:
 
 * **CPTEDによる自然監視とアクセス制御**: 施設レイアウトは、見通し・照明・植栽を用いて自然な観察を最大化し、複数の未監視の入口ではなく監視された入場ポイントへ来訪者を誘導するよう物理的な経路が設計されます。
-* **同心円状のゾーン階層化**: 物理セキュリティは、テクニカルペーパーシリーズ #061 で定義した多層防御の原則と整合する形で、境界フェンスから建物入口、フロアアクセス、個別の部屋やラックアクセスに至るまで同心円状に階層化されます。
+* **同心円状のゾーン階層化**: 物理セキュリティは、CySA学習ノート #061 で定義した多層防御の原則と整合する形で、境界フェンスから建物入口、フロアアクセス、個別の部屋やラックアクセスに至るまで同心円状に階層化されます。
 * **クリーンエージェント消火**: サーバー・機器室では、水系スプリンクラーではなくクリーンエージェント消火システムを用い、消火に伴う電子機器の損傷から保護します。
 
 ### 3. アクセス制御と環境監視の手順
 ベスティビュール検証・ゾーン移動・センサー監視:
 
 * **アクセス制御ベスティビュールでの検証**: より高セキュリティのゾーンへの入場には、共連れを防ぐため、入場前に単一の許可された個人を検証するマントラップ方式のアクセス制御ベスティビュールを通過することが求められます。
-* **ゾーン移動のログ記録**: 同心円状のセキュリティゾーン間の移動は、テクニカルペーパーシリーズ #018 で定義した説明責任のログ記録アプローチと整合する形で、個人の身元とタイムスタンプとともに記録されます。
+* **ゾーン移動のログ記録**: 同心円状のセキュリティゾーン間の移動は、CySA学習ノート #018 で定義した説明責任のログ記録アプローチと整合する形で、個人の身元とタイムスタンプとともに記録されます。
 * **環境センサーの監視**: サーバーエリアの温度・湿度・煙センサーは継続的に監視され、機器損傷のリスクがあるしきい値に達する前に警告を発生させます。
 
 ### 4. 物理セキュリティガバナンスとゾーン監査

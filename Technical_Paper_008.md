@@ -1,4 +1,4 @@
-# Koki's Technical Paper #008
+# CySA Study Notes #008
 
 ## SSO & Zero Trust — Identity-Based Access Strategy, Continuous Authentication, and Session Hijacking Mitigation Protocols
 
@@ -20,7 +20,7 @@ Zero-Trust Architecture and Continuous Verification Principles:
 
 * **Continuous Per-Request Verification**: Consistent with NIST SP 800-207, every request is verified independently of prior authentication history rather than being granted standing trust after an initial login.
 * **Centralized SSO Ingestion Controls**: All external authentication requests are consolidated through a single, hardened validation gateway, ensuring consistent cryptographic checks across every access attempt.
-* **Alignment with Baseline Boundary Controls**: Identity and access tokens are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping access governance consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Identity and access tokens are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping access governance consistent with the wider security architecture.
 
 ### 3. Dynamic Tokens and Behavioral Baselines
 Tactical Access Monitoring and Privilege Isolation Strategies:
@@ -42,7 +42,7 @@ Verifying every request independently, rather than trusting a session once it pa
 Pairing this verification model with micro-segmented registries, consistent with CISSP Domain 5 and NIST SP 800-207, limits how far a single compromised token can reach.
 
 ---
-# テクニカルペーパーシリーズ #008
+# CySA学習ノート #008
 
 ## SSO＆ゼロトラスト — アイデンティティベースのアクセス戦略、継続的認証、およびセッションハイジャック緩和プロトコル
 
@@ -64,7 +64,7 @@ Pairing this verification model with micro-segmented registries, consistent with
 
 * **リクエスト単位の継続的検証**: NIST SP 800-207に準拠し、すべてのリクエストは過去の認証履歴に基づく既定の信頼を与えられるのではなく、個別に検証されます。
 * **集中管理型SSOの入力制御**: 外部からのすべての認証リクエストを単一の堅牢な検証ゲートウェイに集約し、あらゆるアクセス試行に対して一貫した暗号検証を行います。
-* **ベースライン境界統制との整合**: アイデンティティおよびアクセストークンを テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、アクセス統治をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: アイデンティティおよびアクセストークンを CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、アクセス統治をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. 動的トークンと行動ベースライン
 戦術的アクセス監視と特権隔離の戦略:

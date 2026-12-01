@@ -1,4 +1,4 @@
-# Koki's Technical Paper #033
+# CySA Study Notes #033
 
 ## Incident Response — Managing Systemic Overloads Through Structured Handling Protocols and Tactical Defense Playbooks
 
@@ -20,14 +20,14 @@ NIST SP 800-61 Phases and Detection Criteria:
 
 * **Preparation Through Baseline Familiarity**: Response personnel are trained to recognize deviations from normal system behavior before an incident escalates, consistent with the preparation phase of NIST SP 800-61.
 * **Objective Detection and Classification**: Suspected incidents are classified against defined criteria, separating confirmed incidents from false positives before response resources are committed.
-* **Containment Aligned with Boundary Controls**: Affected systems are isolated using the boundary controls defined in Technical Paper #001, consistent with the containment phase of the incident-response lifecycle.
+* **Containment Aligned with Boundary Controls**: Affected systems are isolated using the boundary controls defined in CySA Study Notes #001, consistent with the containment phase of the incident-response lifecycle.
 
 ### 3. Eradication and Recovery Sequence
 Removal, Restoration, and Lessons-Learned Handoff:
 
 * **Eradication of the Root Cause**: The specific vulnerability or malicious presence that enabled the incident is removed, rather than only addressing its visible symptoms.
-* **Verified Recovery to Normal Operation**: Affected systems are restored to verified, known-good operation using the recovery approach defined in Technical Paper #012, rather than returned to service without confirmation.
-* **Handoff to Post-Incident Review**: Incident timeline data and root-cause findings are handed off to the post-incident review process defined in Technical Paper #006, rather than being treated as complete once systems are restored.
+* **Verified Recovery to Normal Operation**: Affected systems are restored to verified, known-good operation using the recovery approach defined in CySA Study Notes #012, rather than returned to service without confirmation.
+* **Handoff to Post-Incident Review**: Incident timeline data and root-cause findings are handed off to the post-incident review process defined in CySA Study Notes #006, rather than being treated as complete once systems are restored.
 
 ### 4. Playbook Governance and Response Metrics
 Playbook Currency and Response-Time Review:
@@ -42,7 +42,7 @@ A playbook that has never been rehearsed is untested by definition, regardless o
 Structuring response around the NIST SP 800-61 phases, consistent with CISSP Domain 7, gives a team a shared sequence to follow instead of improvising under pressure.
 
 ---
-# テクニカルペーパーシリーズ #033
+# CySA学習ノート #033
 
 ## インシデント・レスポンス — 構造化された対応プロトコルによるシステム過負荷管理、および戦術的防御プレイブック
 
@@ -64,14 +64,14 @@ NIST SP 800-61のフェーズと検知基準:
 
 * **ベースラインへの習熟を通じた準備**: 対応担当者は、インシデントが拡大する前に通常のシステム挙動からの逸脱を認識できるよう訓練されます。これはNIST SP 800-61の準備フェーズと整合します。
 * **客観的な検知と分類**: 疑わしいインシデントは定義済みの基準に照らして分類され、対応リソースが投入される前に確認済みのインシデントと誤検知とを区別します。
-* **境界統制と整合した封じ込め**: 影響を受けたシステムは テクニカルペーパーシリーズ #001 で定義した境界統制を用いて隔離され、インシデント対応ライフサイクルの封じ込めフェーズと整合します。
+* **境界統制と整合した封じ込め**: 影響を受けたシステムは CySA学習ノート #001 で定義した境界統制を用いて隔離され、インシデント対応ライフサイクルの封じ込めフェーズと整合します。
 
 ### 3. 根絶と復旧の手順
 除去・復元・教訓の引き継ぎ:
 
 * **根本原因の根絶**: インシデントを可能にした特定の脆弱性や悪意ある存在は、目に見える症状への対処にとどまらず除去されます。
-* **検証済み通常運用への復旧**: 影響を受けたシステムは、確認なしに復帰させるのではなく、テクニカルペーパーシリーズ #012 で定義した復旧アプローチを用いて検証済みの正常な状態へ復元されます。
-* **ポストインシデントレビューへの引き継ぎ**: インシデントのタイムラインデータと根本原因の知見は、システム復旧をもって完了とみなすのではなく、テクニカルペーパーシリーズ #006 で定義したポストインシデントレビュープロセスへ引き継がれます。
+* **検証済み通常運用への復旧**: 影響を受けたシステムは、確認なしに復帰させるのではなく、CySA学習ノート #012 で定義した復旧アプローチを用いて検証済みの正常な状態へ復元されます。
+* **ポストインシデントレビューへの引き継ぎ**: インシデントのタイムラインデータと根本原因の知見は、システム復旧をもって完了とみなすのではなく、CySA学習ノート #006 で定義したポストインシデントレビュープロセスへ引き継がれます。
 
 ### 4. プレイブックガバナンスと対応指標
 プレイブックの鮮度と対応時間のレビュー:

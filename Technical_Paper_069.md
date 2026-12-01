@@ -1,4 +1,4 @@
-# Koki's Technical Paper #069
+# CySA Study Notes #069
 
 ## DNS Security — DNSSEC Validation and Protective Resolution, Encrypted Resolver Transport, and Key Rollover Oversight
 
@@ -20,7 +20,7 @@ Signed Records, Delegation Signer Links, and Filtering Policy:
 
 * **RRSIG, DNSKEY, and DS Relationships**: Each signed record set carries an RRSIG produced with the zone's key; the resolver checks it against the zone's DNSKEY, whose hash must match the DS record published by the parent zone, repeating upward to the configured root trust anchor.
 * **Bogus Answers Fail Closed**: A validating resolver returns SERVFAIL when a signature chain breaks instead of passing an unverifiable answer to the client, and sets the AD flag only when validation succeeds.
-* **Protective DNS Policy Layer**: Response Policy Zones on the enterprise resolver block or redirect lookups for domains appearing in vetted threat feeds, and query logs are forwarded to the SIEM described in Technical Paper #002 for correlation.
+* **Protective DNS Policy Layer**: Response Policy Zones on the enterprise resolver block or redirect lookups for domains appearing in vetted threat feeds, and query logs are forwarded to the SIEM described in CySA Study Notes #002 for correlation.
 
 ### 3. Resolver Hardening Rollout
 Validation Activation, Transport Encryption, and Egress Restriction:
@@ -42,7 +42,7 @@ DNSSEC proves where an answer came from but hides nothing, while encrypted trans
 Running both at a single enterprise resolver, with protective filtering and watched key expiry, gives Domain 4 one enforceable point for resolution integrity, one place where a forged answer is rejected and a lookup that tries to bypass policy is blocked.
 
 ---
-# テクニカルペーパーシリーズ #069
+# CySA学習ノート #069
 
 ## DNSセキュリティ — DNSSEC検証と防御的名前解決、リゾルバ通信の暗号化、および鍵更新の監督
 
@@ -64,7 +64,7 @@ Running both at a single enterprise resolver, with protective filtering and watc
 
 * **RRSIG・DNSKEY・DSの関係**: 署名済みの各レコードセットにはゾーン鍵で生成されたRRSIGが付与されます。リゾルバはこれをゾーンのDNSKEYで検証し、そのハッシュ値が親ゾーンの公開するDSレコードと一致することを確認します。この照合を、設定済みのルートトラストアンカーに到達するまで上位へ繰り返します。
 * **不正応答の閉鎖側失敗**: 検証リゾルバは署名連鎖が破綻した場合、検証不能な応答をクライアントへ渡さずSERVFAILを返し、検証に成功した場合に限りADフラグを設定します。
-* **防御的DNS方針層**: 組織内リゾルバ上のResponse Policy Zoneが、精査済みの脅威情報に掲載されたドメインへの問い合わせを遮断または転送します。問い合わせログは相関分析のため、テクニカルペーパーシリーズ #002 で述べたSIEMへ送信されます。
+* **防御的DNS方針層**: 組織内リゾルバ上のResponse Policy Zoneが、精査済みの脅威情報に掲載されたドメインへの問い合わせを遮断または転送します。問い合わせログは相関分析のため、CySA学習ノート #002 で述べたSIEMへ送信されます。
 
 ### 3. リゾルバ堅牢化の展開
 検証の有効化、通信路暗号化、および外部解決の制限:

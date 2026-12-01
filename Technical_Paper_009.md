@@ -1,4 +1,4 @@
-# Koki's Technical Paper #009
+# CySA Study Notes #009
 
 ## Resource Limitation — Security Under Hardware Constraints, Rate-Limiting Architecture, and Brute-Force Mitigation
 
@@ -20,7 +20,7 @@ Rate Limiting and Workload Isolation Principles:
 
 * **Rate-Based Request Throttling**: Incoming requests are limited to a defined rate per source, consistent with common Web Application Firewall (WAF) rate-based rule sets, reducing the volume of traffic that reaches core processing logic during a burst.
 * **Authentication Attempt Throttling**: Failed authentication attempts trigger increasing delay intervals (exponential backoff) and temporary lockout, in line with NIST SP 800-63B guidance for authenticator throttling.
-* **Alignment with Baseline Boundary Controls**: Resource-governance rules are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping availability protections consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Resource-governance rules are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping availability protections consistent with the wider security architecture.
 
 ### 3. Queuing, Quotas, and Source Isolation
 Tactical Resource Allocation and Queue Management:
@@ -42,7 +42,7 @@ Rate limiting and resource quotas do not increase available hardware capacity; t
 Applying these controls consistent with CISSP Domain 3 and NIST SP 800-63B keeps a single traffic burst or credential-stuffing attempt from degrading service for legitimate users.
 
 ---
-# テクニカルペーパーシリーズ #009
+# CySA学習ノート #009
 
 ## リソース制限 — ハードウェア制約下のセキュリティ、レート制限アーキテクチャ、および総当たり攻撃緩和
 
@@ -64,7 +64,7 @@ Applying these controls consistent with CISSP Domain 3 and NIST SP 800-63B keeps
 
 * **レートベースのリクエストスロットリング**: 着信リクエストを送信元ごとに定義済みの速度に制限し、一般的なWebアプリケーションファイアウォール（WAF）のレートベースルールと整合させることで、急増時にコア処理ロジックへ到達するトラフィック量を削減します。
 * **認証試行のスロットリング**: 認証失敗が発生するたびに遅延間隔を段階的に増加させる指数バックオフと一時的なロックアウトを適用し、NIST SP 800-63Bの認証スロットリング指針に沿った運用を行います。
-* **ベースライン境界統制との整合**: 資源統治のルールを テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、可用性の保護をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: 資源統治のルールを CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、可用性の保護をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. キューイング・クォータ・送信元隔離
 戦術的リソース配分とキュー管理:

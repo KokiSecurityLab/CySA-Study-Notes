@@ -1,4 +1,4 @@
-# Koki's Technical Paper #016
+# CySA Study Notes #016
 
 ## Core Persistence — Deep-Level Logic Integration, Kernel-Level Security Controls, and Root of Trust Verification
 
@@ -20,14 +20,14 @@ Root of Trust and Continuous Integrity Verification:
 
 * **Hardware Root of Trust**: A hardware-anchored root of trust, such as a Trusted Platform Module (TPM), provides a verified starting point that later boot and configuration checks can be measured against.
 * **Continuous Integrity Measurement**: Runtime configuration is compared against the verified baseline on an ongoing basis, extending the boot-time verification model into continuous operation rather than a single check at startup.
-* **Alignment with Baseline Boundary and Behavioral Controls**: Kernel-integrity findings are reconciled with the baseline boundary controls defined in Technical Paper #001 and the behavioral-anomaly indicators defined in Technical Paper #013, keeping detection consistent across the wider security architecture.
+* **Alignment with Baseline Boundary and Behavioral Controls**: Kernel-integrity findings are reconciled with the baseline boundary controls defined in CySA Study Notes #001 and the behavioral-anomaly indicators defined in CySA Study Notes #013, keeping detection consistent across the wider security architecture.
 
 ### 3. Signature Capture and Automated Restoration
 Ongoing Discrepancy Scanning at Defined Intervals:
 
 * **Baseline Signature Capture**: A cryptographic signature of the verified, known-good kernel and configuration state is captured and stored as the reference for later comparison.
 * **Continuous Discrepancy Scanning**: Automated scans compare the current runtime state against the stored signature on a defined interval, flagging any deviation for review.
-* **Automated Configuration Remediation**: When a deviation is confirmed, the affected configuration is automatically restored to the verified baseline, and the incident is logged for correlation with related security events (see Technical Paper #006 for post-incident review).
+* **Automated Configuration Remediation**: When a deviation is confirmed, the affected configuration is automatically restored to the verified baseline, and the incident is logged for correlation with related security events (see CySA Study Notes #006 for post-incident review).
 
 ### 4. Isolation and Bounded Remediation
 Long-Term Integrity Assurance and Recovery Review:
@@ -42,7 +42,7 @@ A root of trust is only useful if the baseline it verifies against is itself kno
 Extending that verification into continuous runtime monitoring, consistent with CISSP Domain 3 practices, is what turns a one-time boot check into an ongoing integrity control.
 
 ---
-# テクニカルペーパーシリーズ #016
+# CySA学習ノート #016
 
 ## コア・パーシステンス — 深層論理統合、カーネルレベルのセキュリティ統制、およびRoot of Trust検証
 
@@ -64,14 +64,14 @@ Root of Trustと継続的な整合性検証:
 
 * **ハードウェアRoot of Trust**: TPM（Trusted Platform Module）などハードウェアに固定されたRoot of Trustは、以降の起動チェックや構成チェックの基準となる検証済みの出発点を提供します。
 * **継続的な整合性測定**: ランタイム構成を検証済みベースラインと継続的に比較することで、起動時のみの検証モデルを継続的な運用へと拡張します。
-* **ベースライン境界統制および行動統制との整合**: カーネル整合性の検知結果を　テクニカルペーパーシリーズ #001で定義されたベースライン境界統制、および テクニカルペーパーシリーズ #013 で定義された行動異常指標と突き合わせ、より広いセキュリティアーキテクチャ全体で検知を一貫させます。
+* **ベースライン境界統制および行動統制との整合**: カーネル整合性の検知結果を　CySA学習ノート #001で定義されたベースライン境界統制、および CySA学習ノート #013 で定義された行動異常指標と突き合わせ、より広いセキュリティアーキテクチャ全体で検知を一貫させます。
 
 ### 3. 署名取得と自動復元
 定義済み間隔での継続的な不一致スキャン:
 
 * **ベースライン署名の取得**: 検証済みで既知の正常なカーネルおよび構成状態の暗号学的署名を取得し、以降の比較の基準として保存します。
 * **継続的な不一致スキャン**: 定義済みの間隔で現在のランタイム状態を保存済みの署名と自動比較し、逸脱を検出した場合はレビュー対象としてフラグ付けします。
-* **自動化された構成修復**: 逸脱が確認された場合、該当する構成は自動的に検証済みベースラインへ復元され、そのインシデントは関連するセキュリティイベントとの相関分析のために記録されます（ポストインシデントレビューの詳細は テクニカルペーパーシリーズ #006 を参照）。
+* **自動化された構成修復**: 逸脱が確認された場合、該当する構成は自動的に検証済みベースラインへ復元され、そのインシデントは関連するセキュリティイベントとの相関分析のために記録されます（ポストインシデントレビューの詳細は CySA学習ノート #006 を参照）。
 
 ### 4. 隔離と範囲限定された修復
 長期的な整合性保証と復旧レビュー:

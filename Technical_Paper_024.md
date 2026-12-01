@@ -1,4 +1,4 @@
-# Koki's Technical Paper #024
+# CySA Study Notes #024
 
 ## AI "Soul" Design — Cognitive Synchronization and Context Window Integrity, Configuration Baseline Assurance, and Session State Governance
 
@@ -18,7 +18,7 @@ Structural Risks of Inconsistent System State Across Sessions:
 ### 2. Baseline Hashing Foundation
 Configuration Fingerprinting and Cross-Node Consistency:
 
-* **Cryptographic Configuration Fingerprinting**: The system instructions, guardrail policy set, and model version in use are hashed to produce a verifiable fingerprint, consistent with the baseline-hashing approach defined in Technical Paper #001.
+* **Cryptographic Configuration Fingerprinting**: The system instructions, guardrail policy set, and model version in use are hashed to produce a verifiable fingerprint, consistent with the baseline-hashing approach defined in CySA Study Notes #001.
 * **Cross-Node Configuration Reconciliation**: All inference nodes serving a given deployment are checked against the same configuration fingerprint, so that a request routed to any node receives a consistent system state.
 * **Session-Scoped Context Tracking**: The context window's accumulated content is tracked separately from the verified system-instruction baseline, so that persisted conversational content cannot be mistaken for part of the trusted configuration.
 
@@ -27,13 +27,13 @@ Capture, Compare, and Reset on Mismatch:
 
 * **Configuration Fingerprint Capture**: At deployment time, a fingerprint of the verified system instructions and guardrail configuration is generated and stored as the reference baseline.
 * **Per-Session Fingerprint Comparison**: At session start and at defined intervals, the active configuration fingerprint is compared against the stored baseline across all serving nodes.
-* **Automated Session Reset on Mismatch**: A session whose fingerprint no longer matches the baseline is terminated and reinitialized from the verified configuration, consistent with the automated-remediation approach defined in Technical Paper #016.
+* **Automated Session Reset on Mismatch**: A session whose fingerprint no longer matches the baseline is terminated and reinitialized from the verified configuration, consistent with the automated-remediation approach defined in CySA Study Notes #016.
 
 ### 4. Context Window Trust Boundaries
 Separating Verified Configuration From Accumulated Content:
 
 * **System Instructions Isolated From Retrieved Content**: The verified system-instruction baseline is kept structurally separate from retrieved documents and prior turns within the context window, so accumulated content cannot silently override verified configuration.
-* **Restricted Configuration Change Path**: Changes to system instructions or guardrail policy are applied only through the same version-controlled deployment process defined in Technical Paper #021, not through in-session modification.
+* **Restricted Configuration Change Path**: Changes to system instructions or guardrail policy are applied only through the same version-controlled deployment process defined in CySA Study Notes #021, not through in-session modification.
 * **Continuous Fingerprint Drift Auditing**: Ongoing review of fingerprint-mismatch events across nodes and sessions functions as a detective control, identifying deployments where configuration is drifting more frequently than expected.
 
 ### 5. Conclusion
@@ -42,7 +42,7 @@ A model's context window can accumulate influence from retrieved content and pri
 Verifying the underlying configuration fingerprint, consistent with CISSP Domain 3 and NIST AI RMF, catches that drift independently of whatever the visible conversation content contains.
 
 ---
-# テクニカルペーパーシリーズ #024
+# CySA学習ノート #024
 
 ## AI「ソウル」設計 — 認知同期とコンテキストウィンドウの整合性、構成ベースラインの保証、およびセッション状態のガバナンス
 
@@ -62,7 +62,7 @@ Verifying the underlying configuration fingerprint, consistent with CISSP Domain
 ### 2. ベースラインハッシュの基盤
 構成のフィンガープリント化とノード間の一貫性:
 
-* **暗号学的な構成フィンガープリント化**: 使用中のシステム指示、ガードレールポリシーセット、モデルバージョンをハッシュ化して検証可能なフィンガープリントを生成します。これは テクニカルペーパーシリーズ #001 で定義したベースラインハッシュのアプローチと整合します。
+* **暗号学的な構成フィンガープリント化**: 使用中のシステム指示、ガードレールポリシーセット、モデルバージョンをハッシュ化して検証可能なフィンガープリントを生成します。これは CySA学習ノート #001 で定義したベースラインハッシュのアプローチと整合します。
 * **ノード間での構成の突き合わせ**: あるデプロイを提供するすべての推論ノードを同一の構成フィンガープリントと照合し、どのノードへルーティングされたリクエストも一貫したシステム状態を受け取れるようにします。
 * **セッション単位でのコンテキスト追跡**: コンテキストウィンドウに蓄積された内容は、検証済みのシステム指示ベースラインとは別に追跡され、蓄積された会話内容が信頼済み構成の一部と誤認されないようにします。
 
@@ -71,13 +71,13 @@ Verifying the underlying configuration fingerprint, consistent with CISSP Domain
 
 * **構成フィンガープリントの取得**: デプロイ時に、検証済みのシステム指示とガードレール構成のフィンガープリントを生成し、参照ベースラインとして保存します。
 * **セッションごとのフィンガープリント比較**: セッション開始時および定義済みの間隔で、稼働中の構成フィンガープリントを、提供中の全ノードにわたって保存済みのベースラインと比較します。
-* **不一致時の自動セッションリセット**: フィンガープリントがベースラインと一致しなくなったセッションは終了され、検証済み構成から再初期化されます。これは テクニカルペーパーシリーズ #016 で定義した自動修復アプローチと整合します。
+* **不一致時の自動セッションリセット**: フィンガープリントがベースラインと一致しなくなったセッションは終了され、検証済み構成から再初期化されます。これは CySA学習ノート #016 で定義した自動修復アプローチと整合します。
 
 ### 4. コンテキストウィンドウの信頼境界
 検証済み構成と蓄積されたコンテンツの分離:
 
 * **取得コンテンツからのシステム指示の隔離**: 検証済みのシステム指示ベースラインは、コンテキストウィンドウ内の取得文書や過去のやり取りとは構造的に分離されており、蓄積されたコンテンツが検証済み構成を気づかぬうちに上書きすることはありません。
-* **構成変更経路の制限**: システム指示やガードレールポリシーの変更は、セッション内での修正ではなく、テクニカルペーパーシリーズ #021 で定義したものと同一のバージョン管理されたデプロイプロセスを通じてのみ適用されます。
+* **構成変更経路の制限**: システム指示やガードレールポリシーの変更は、セッション内での修正ではなく、CySA学習ノート #021 で定義したものと同一のバージョン管理されたデプロイプロセスを通じてのみ適用されます。
 * **フィンガープリントドリフトの継続的監査**: ノードおよびセッション全体にわたるフィンガープリント不一致イベントを継続的にレビューすることは検知的統制として機能し、想定より頻繁に構成がドリフトしているデプロイを特定します。
 
 ### 5. 結論

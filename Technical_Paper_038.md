@@ -1,4 +1,4 @@
-# Koki's Technical Paper #038
+# CySA Study Notes #038
 
 ## 2030 Engineer Vision — Leveraging Unique Specs for Leadership, Visionary Security Governance, and Adaptive System Specifications
 
@@ -20,7 +20,7 @@ Individualized Accommodation and Detection-Strength Principles:
 
 * **Recognizing Pattern-Recognition Strengths**: Certain neurodivergent cognitive styles are associated in cybersecurity workforce literature with strong pattern-recognition and anomaly-detection abilities, which governance design treats as a documented strength rather than an outlier to normalize away.
 * **Individualized Workflow Accommodation**: Analysts are supported with individualized tooling, environment, and workflow adjustments rather than a single mandated process, consistent with reasonable-accommodation principles in workplace governance.
-* **Alignment with Existing Boundary Controls**: Individualized workflows still operate within the same baseline boundary controls defined in Technical Paper #001, so flexibility in process does not create a gap in technical security posture.
+* **Alignment with Existing Boundary Controls**: Individualized workflows still operate within the same baseline boundary controls defined in CySA Study Notes #001, so flexibility in process does not create a gap in technical security posture.
 
 ### 3. Accommodation and Integration Sequence
 Role Design, Tooling Adjustment, and Outcome Review:
@@ -32,7 +32,7 @@ Role Design, Tooling Adjustment, and Outcome Review:
 ### 4. Governance Consistency and Outcome Auditing
 Standard Maintenance and Accommodation Review:
 
-* **Consistent Technical Standards Across Roles**: Individualized workflow accommodation applies to process and tooling, not to the underlying technical security requirements, which remain consistent with the baseline defined in Technical Paper #001.
+* **Consistent Technical Standards Across Roles**: Individualized workflow accommodation applies to process and tooling, not to the underlying technical security requirements, which remain consistent with the baseline defined in CySA Study Notes #001.
 * **Documented Accommodation Rationale**: Adjustments made for a given role are documented with their rationale, distinguishing individualized accommodation from undocumented inconsistency in practice.
 * **Continuous Detection-Outcome Auditing**: Detection and response outcomes across differently-accommodated analysts are reviewed on a defined cadence to confirm the approach continues to support, rather than compromise, overall security performance.
 
@@ -42,7 +42,7 @@ Treating a non-standard analytical style as a deficiency, rather than a document
 Pairing individualized accommodation with a consistent technical baseline, consistent with CISSP Domain 1, keeps flexibility in process from becoming a gap in actual security posture.
 
 ---
-# テクニカルペーパーシリーズ #038
+# CySA学習ノート #038
 
 ## 2030年のエンジニア像 — リーダーシップのための独自の強みの活用、先見的セキュリティガバナンス、および適応型システム仕様
 
@@ -64,7 +64,7 @@ Pairing individualized accommodation with a consistent technical baseline, consi
 
 * **パターン認識の強みの認識**: 特定の神経多様性を持つ認知スタイルは、サイバーセキュリティの人材研究において強力なパターン認識・異常検知能力と関連付けられており、ガバナンス設計ではこれを是正すべき外れ値ではなく文書化された強みとして扱います。
 * **個別化されたワークフロー配慮**: アナリストは単一の義務的なプロセスではなく、個々に応じたツール・環境・ワークフローの調整によって支援されます。これは職場ガバナンスにおける合理的配慮の原則と整合します。
-* **既存の境界統制との整合**: 個別化されたワークフローも、テクニカルペーパーシリーズ #001 で定義したものと同一のベースライン境界統制の範囲内で運用されるため、プロセス上の柔軟性が技術的セキュリティ態勢の隙間を生むことはありません。
+* **既存の境界統制との整合**: 個別化されたワークフローも、CySA学習ノート #001 で定義したものと同一のベースライン境界統制の範囲内で運用されるため、プロセス上の柔軟性が技術的セキュリティ態勢の隙間を生むことはありません。
 
 ### 3. 配慮と統合の手順
 役割設計・ツール調整・成果レビュー:
@@ -76,7 +76,7 @@ Pairing individualized accommodation with a consistent technical baseline, consi
 ### 4. ガバナンスの一貫性と成果監査
 標準の維持と配慮のレビュー:
 
-* **役割を超えた一貫した技術基準**: 個別化されたワークフロー配慮はプロセスとツールに適用されるものであり、テクニカルペーパーシリーズ #001 で定義したベースラインと整合する基盤となる技術的セキュリティ要件には適用されません。
+* **役割を超えた一貫した技術基準**: 個別化されたワークフロー配慮はプロセスとツールに適用されるものであり、CySA学習ノート #001 で定義したベースラインと整合する基盤となる技術的セキュリティ要件には適用されません。
 * **文書化された配慮の根拠**: ある役割に対して行われた調整はその根拠とともに文書化され、個別配慮を、実務における文書化されていない不整合と区別します。
 * **検知成果の継続的監査**: 異なる配慮を受けたアナリスト間の検知・対応成果は、この取り組みが全体のセキュリティ成果を損なうのではなく引き続き支えているかを確認するため、定められた周期でレビューされます。
 

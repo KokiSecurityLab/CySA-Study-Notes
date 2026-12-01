@@ -1,4 +1,4 @@
-# Koki's Technical Paper #062
+# CySA Study Notes #062
 
 ## Formal Security Models — Bell-LaPadula and Biba Model Application, Multilevel Security Enforcement, and Confidentiality-Integrity Trade-offs
 
@@ -20,14 +20,14 @@ Confidentiality and Integrity Model Principles:
 
 * **Bell-LaPadula Simple and Star Property**: The simple security property prevents a subject from reading data at a higher classification level, and the star property prevents a subject from writing data to a lower classification level, together preventing high-to-low information leakage.
 * **Biba Simple and Star Integrity Property**: The simple integrity property prevents a subject from reading data at a lower integrity level, and the star integrity property prevents a subject from writing to a higher integrity level, together preventing low-integrity data from contaminating higher-integrity processes.
-* **Model Selection by Primary Concern**: The applicable model is selected based on whether confidentiality or integrity is the primary security concern for the specific system, consistent with the classification tiers defined in Technical Paper #027.
+* **Model Selection by Primary Concern**: The applicable model is selected based on whether confidentiality or integrity is the primary security concern for the specific system, consistent with the classification tiers defined in CySA Study Notes #027.
 
 ### 3. Level Assignment and Enforcement Sequence
 Subject-Object Labeling, Rule Application, and Verification:
 
 * **Security Level Assignment**: Subjects and objects are formally assigned a security or integrity level, providing the labeled basis the model's rules require.
 * **Access Rule Enforcement**: Read and write requests are evaluated against the applicable model's rules, Bell-LaPadula for confidentiality-focused systems or Biba for integrity-focused systems, before being permitted.
-* **Cross-Level Request Logging**: Requests denied due to a level-crossing violation are logged for review, consistent with the audit-logging approach defined in Technical Paper #002, rather than silently discarded.
+* **Cross-Level Request Logging**: Requests denied due to a level-crossing violation are logged for review, consistent with the audit-logging approach defined in CySA Study Notes #002, rather than silently discarded.
 
 ### 4. Model Governance and Level Assignment Auditing
 Level Currency and Enforcement Exception Review:
@@ -42,7 +42,7 @@ Confidentiality and integrity are different properties enforced by different rul
 Choosing the model matching a system's primary concern, consistent with CISSP Domain 3, is what makes formal access control enforce the property the system was built to protect.
 
 ---
-# テクニカルペーパーシリーズ #062
+# CySA学習ノート #062
 
 ## 形式的セキュリティモデル — ベル・ラパドゥラモデルとビバモデルの適用、マルチレベルセキュリティの執行、および機密性と完全性のトレードオフ
 
@@ -64,14 +64,14 @@ Choosing the model matching a system's primary concern, consistent with CISSP Do
 
 * **ベル・ラパドゥラの単純性質とスター性質**: 単純セキュリティ性質は主体がより高い分類レベルのデータを読み取ることを防ぎ、スター性質は主体がより低い分類レベルへデータを書き込むことを防ぎ、両者が合わさって高から低への情報漏えいを防ぎます。
 * **ビバの単純完全性性質とスター完全性性質**: 単純完全性性質は主体がより低い完全性レベルのデータを読み取ることを防ぎ、スター完全性性質は主体がより高い完全性レベルへ書き込むことを防ぎ、両者が合わさって低完全性データがより高い完全性のプロセスを汚染することを防ぎます。
-* **主な懸念事項に基づくモデル選択**: 適用すべきモデルは、テクニカルペーパーシリーズ #027 で定義した分類ティアと整合する形で、その特定のシステムにとって機密性と完全性のどちらが主な懸念事項かに基づいて選択されます。
+* **主な懸念事項に基づくモデル選択**: 適用すべきモデルは、CySA学習ノート #027 で定義した分類ティアと整合する形で、その特定のシステムにとって機密性と完全性のどちらが主な懸念事項かに基づいて選択されます。
 
 ### 3. レベル割り当てと執行の手順
 主体・客体のラベル付け・ルール適用・検証:
 
 * **セキュリティレベルの割り当て**: 主体と客体には正式にセキュリティレベルまたは完全性レベルが割り当てられ、モデルのルールが必要とするラベル付けされた基盤を提供します。
 * **アクセスルールの執行**: 読み取り・書き込み要求は、許可される前に、機密性重視のシステムであればベル・ラパドゥラ、完全性重視のシステムであればビバという該当するモデルのルールと照合して評価されます。
-* **レベル越境要求のログ記録**: レベル越境の違反により拒否された要求は、黙って破棄されるのではなく、テクニカルペーパーシリーズ  #002 で定義した監査ログのアプローチと整合する形でレビュー対象として記録されます。
+* **レベル越境要求のログ記録**: レベル越境の違反により拒否された要求は、黙って破棄されるのではなく、CySA学習ノート #002 で定義した監査ログのアプローチと整合する形でレビュー対象として記録されます。
 
 ### 4. モデルガバナンスとレベル割り当ての監査
 レベルの鮮度と適用除外のレビュー:

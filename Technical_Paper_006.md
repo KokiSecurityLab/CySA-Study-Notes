@@ -1,4 +1,4 @@
-# Koki's Technical Paper #006
+# CySA Study Notes #006
 
 ## Post-Analysis — Failure-Based Defensive Optimization, Post-Incident Auditing, and Infrastructure Hardening Update Protocols
 
@@ -20,7 +20,7 @@ Root Cause Analysis and Infrastructure Hardening Metrics:
 
 * **Quantifying Deviation from Expected Behavior**: The analysis process measures the gap between expected system behavior and observed runtime telemetry, replacing speculative troubleshooting with a defined verification process.
 * **Updating Firewall and Detection Rules**: Techniques identified during root-cause analysis of a past incident are used to update firewall rules and detection signatures so that similar methods are blocked at the perimeter.
-* **Alignment with Baseline Controls**: Post-analysis findings are reconciled with the baseline boundary controls defined in Technical Paper #001, so that defensive updates are grounded in the same configuration baseline.
+* **Alignment with Baseline Controls**: Post-analysis findings are reconciled with the baseline boundary controls defined in CySA Study Notes #001, so that defensive updates are grounded in the same configuration baseline.
 
 ### 3. Patch Generation and Access-Control Tuning
 Tactical Patch Deployment and Optimization Strategies:
@@ -42,7 +42,7 @@ Post-incident findings become most useful when they are systematically converted
 This process, aligned with CISSP Domain 7 and the NIST incident-response lifecycle, reduces the likelihood that a previously exploited technique succeeds again.
 
 ---
-# テクニカルペーパーシリーズ #006
+# CySA学習ノート #006
 
 ## 事後分析 — 失敗に基づく防御最適化、ポストインシデント監査、およびインフラ強化アップデートプロトコル
 
@@ -64,7 +64,7 @@ This process, aligned with CISSP Domain 7 and the NIST incident-response lifecyc
 
 * **想定挙動からの逸脱の定量化**: 分析プロセスは想定されるシステム挙動と観測されたランタイムテレメトリとの差分を測定し、推測的なトラブルシューティングを定義済みの検証プロセスに置き換えます。
 * **ファイアウォールおよび検知ルールの更新**: 過去のインシデントに対する根本原因分析で特定された手法をもとにファイアウォールルールと検知シグネチャを更新し、同様の手口を境界で遮断します。
-* **ベースライン統制との整合**: 事後分析の知見を テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、防御策の更新が同一の構成ベースラインに基づくようにします。
+* **ベースライン統制との整合**: 事後分析の知見を CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、防御策の更新が同一の構成ベースラインに基づくようにします。
 
 ### 3. パッチ生成とアクセス制御の調整
 戦術的パッチ展開と最適化の戦略:

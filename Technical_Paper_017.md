@@ -1,4 +1,4 @@
-# Koki's Technical Paper #017
+# CySA Study Notes #017
 
 ## Entanglement Firewall — Zero Latency & Swarm Awareness Unity, Distributed Threat Intelligence Sharing, and Automated Node Quarantine
 
@@ -20,7 +20,7 @@ Standards-Based Threat Intelligence Sharing:
 
 * **STIX-Formatted Indicator Exchange**: Threat indicators are structured using the Structured Threat Information Expression (STIX) format, providing a consistent, machine-readable structure for sharing across different security tools.
 * **TAXII-Based Automated Distribution**: Indicators are distributed between nodes using the Trusted Automated Exchange of Intelligence Information (TAXII) protocol, allowing new indicators to reach subscribed nodes without manual intervention.
-* **Alignment with Self-Healing and Baseline Controls**: Distributed firewall configuration is reconciled with the automated remediation approach defined in Technical Paper #016 and the baseline boundary controls defined in Technical Paper #001.
+* **Alignment with Self-Healing and Baseline Controls**: Distributed firewall configuration is reconciled with the automated remediation approach defined in CySA Study Notes #016 and the baseline boundary controls defined in CySA Study Notes #001.
 
 ### 3. Indicator Distribution and Node Quarantine
 Indicator Propagation and Node Isolation:
@@ -42,7 +42,7 @@ Sharing threat indicators only helps if the sharing happens before, not after, m
 Structuring that sharing around STIX and TAXII, consistent with CISSP Domain 4, gives this propagation a standard format rather than one tied to a single vendor's tools.
 
 ---
-# テクニカルペーパーシリーズ #017
+# CySA学習ノート #017
 
 ## エンタングルメント・ファイアウォール — ゼロレイテンシとスウォーム警戒の統合、分散型脅威インテリジェンス共有、および自動ノード隔離
 
@@ -64,7 +64,7 @@ Structuring that sharing around STIX and TAXII, consistent with CISSP Domain 4, 
 
 * **STIX形式での指標交換**: 脅威指標をStructured Threat Information Expression（STIX）形式で構造化し、異なるセキュリティツール間で共有するための一貫した機械可読な形式を提供します。
 * **TAXIIに基づく自動配信**: Trusted Automated Exchange of Intelligence Information（TAXII）プロトコルを用いてノード間で指標を配信し、手動介入なしに新しい指標が購読中のノードへ到達できるようにします。
-* **自己修復およびベースライン統制との整合**: 分散ファイアウォールの構成を、テクニカルペーパーシリーズ #016 で定義した自動修復アプローチおよび テクニカルペーパーシリーズ #001 で定義したベースライン境界統制と突き合わせます。
+* **自己修復およびベースライン統制との整合**: 分散ファイアウォールの構成を、CySA学習ノート #016 で定義した自動修復アプローチおよび CySA学習ノート #001 で定義したベースライン境界統制と突き合わせます。
 
 ### 3. 指標配信とノード隔離
 指標の伝播とノードの隔離:

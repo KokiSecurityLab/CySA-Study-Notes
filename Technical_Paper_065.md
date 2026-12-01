@@ -1,11 +1,11 @@
-# Koki's Technical Paper #065
+# CySA Study Notes #065
 
 ## Trusted Computing Base — Reference Monitor Concept Application, Security Kernel Design, and TCB Boundary Verification
 
 ### Summary Digest
 This paper defines the Trusted Computing Base (TCB) and reference monitor concept, aligned with CISSP Domain 3, requiring the security kernel to be tamperproof, always invoked, and verifiable.
 
-Everything outside the documented TCB boundary is treated as unable to bypass enforcement, consistent with the least-common-mechanism principle in Technical Paper #061.
+Everything outside the documented TCB boundary is treated as unable to bypass enforcement, consistent with the least-common-mechanism principle in CySA Study Notes #061.
 ---
 
 ### 1. Unbounded TCB Risk
@@ -18,9 +18,9 @@ Structural Vulnerabilities of an Undefined Trust Boundary:
 ### 2. Reference Monitor Property Foundation
 Tamperproof, Always-Invoked, and Verifiable Design Principles:
 
-* **Tamperproof Enforcement**: The security kernel implementing the reference monitor concept is protected from unauthorized modification, consistent with the integrity-verification approach defined in Technical Paper #001.
+* **Tamperproof Enforcement**: The security kernel implementing the reference monitor concept is protected from unauthorized modification, consistent with the integrity-verification approach defined in CySA Study Notes #001.
 * **Always Invoked, No Bypass Path**: Every access request to a protected resource passes through the reference monitor without exception, eliminating alternate paths that could reach the resource unchecked.
-* **Small Enough to Verify**: The security kernel is kept as small and simple as its function allows, consistent with the economy-of-mechanism principle defined in Technical Paper #061, so its correctness can actually be independently assessed.
+* **Small Enough to Verify**: The security kernel is kept as small and simple as its function allows, consistent with the economy-of-mechanism principle defined in CySA Study Notes #061, so its correctness can actually be independently assessed.
 
 ### 3. TCB Boundary Definition and Verification Sequence
 Scope Documentation, Enforcement Testing, and Independent Review:
@@ -32,7 +32,7 @@ Scope Documentation, Enforcement Testing, and Independent Review:
 ### 4. TCB Governance and Boundary Change Review
 Boundary Currency and Modification Control:
 
-* **Controlled TCB Modification Process**: Any change to a component within the documented TCB boundary follows a stricter change-control process than changes outside it, consistent with the deployment-approval process defined in Technical Paper #021.
+* **Controlled TCB Modification Process**: Any change to a component within the documented TCB boundary follows a stricter change-control process than changes outside it, consistent with the deployment-approval process defined in CySA Study Notes #021.
 * **Boundary Drift Detection**: The actual system configuration is periodically compared against the documented TCB boundary to detect components that have drifted into or out of the trust boundary without formal review.
 * **Continuous Reference Monitor Property Auditing**: The tamperproof, always-invoked, and verifiable properties are periodically re-assessed as the system evolves, rather than assumed to hold indefinitely from initial design.
 
@@ -42,14 +42,14 @@ A security kernel that can be bypassed, modified undetected, or is too complex t
 Documenting the TCB boundary and testing all three reference monitor properties, consistent with CISSP Domain 3, turns the concept into something verifiable rather than assumed.
 
 ---
-# テクニカルペーパーシリーズ #065
+# CySA学習ノート #065
 
 ## 信頼できるコンピューティングベース — リファレンスモニタ概念の適用、セキュリティカーネル設計、およびTCB境界の検証
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン3に準拠した信頼できるコンピューティングベース（TCB）とリファレンスモニタの概念を定義し、セキュリティカーネルが改ざん耐性を持ち、常に呼び出され、検証可能であることを要求します。
 
-文書化されたTCB境界の外側にあるものはすべて、テクニカルペーパーシリーズ #061 で定義した最小共通機構の原則と整合する形で、その執行を回避できないものとして扱われます。
+文書化されたTCB境界の外側にあるものはすべて、CySA学習ノート #061 で定義した最小共通機構の原則と整合する形で、その執行を回避できないものとして扱われます。
 
 ---
 ### 1. 境界未確定のTCBリスク
@@ -62,9 +62,9 @@ Documenting the TCB boundary and testing all three reference monitor properties,
 ### 2. リファレンスモニタ特性の基盤
 改ざん耐性・常時呼び出し・検証可能性の設計原則:
 
-* **改ざん耐性のある執行**: リファレンスモニタの概念を実装するセキュリティカーネルは、テクニカルペーパーシリーズ #001 で定義した整合性検証アプローチと整合する形で、不正な変更から保護されます。
+* **改ざん耐性のある執行**: リファレンスモニタの概念を実装するセキュリティカーネルは、CySA学習ノート #001 で定義した整合性検証アプローチと整合する形で、不正な変更から保護されます。
 * **常時呼び出しと回避経路の不在**: 保護対象リソースへのすべてのアクセス要求は例外なくリファレンスモニタを経由し、チェックされずにそのリソースへ到達し得る代替経路を排除します。
-* **検証できるほどの小ささ**: セキュリティカーネルは、テクニカルペーパーシリーズ #061 で定義した機構の経済性の原則と整合する形で、その機能が許す範囲で可能な限り小さく単純に保たれ、その正しさを実際に独立して評価できるようにします。
+* **検証できるほどの小ささ**: セキュリティカーネルは、CySA学習ノート #061 で定義した機構の経済性の原則と整合する形で、その機能が許す範囲で可能な限り小さく単純に保たれ、その正しさを実際に独立して評価できるようにします。
 
 ### 3. TCB境界の定義と検証の手順
 範囲の文書化・執行テスト・独立レビュー:
@@ -76,7 +76,7 @@ Documenting the TCB boundary and testing all three reference monitor properties,
 ### 4. TCBガバナンスと境界変更のレビュー
 境界の鮮度と変更管理:
 
-* **統制されたTCB変更プロセス**: 文書化されたTCB境界内のコンポーネントへの変更は、テクニカルペーパーシリーズ #021 で定義したデプロイ承認プロセスと整合する形で、境界外の変更よりも厳格な変更管理プロセスに従います。
+* **統制されたTCB変更プロセス**: 文書化されたTCB境界内のコンポーネントへの変更は、CySA学習ノート #021 で定義したデプロイ承認プロセスと整合する形で、境界外の変更よりも厳格な変更管理プロセスに従います。
 * **境界ドリフトの検知**: 実際のシステム構成は、正式なレビューを経ずに信頼境界の内外へドリフトしたコンポーネントを検知するため、文書化されたTCB境界と定期的に比較されます。
 * **リファレンスモニタ特性の継続的監査**: 改ざん耐性・常時呼び出し・検証可能性という各特性は、初期設計から無期限に維持されると想定するのではなく、システムが進化する中で定期的に再評価されます。
 

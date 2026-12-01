@@ -1,4 +1,4 @@
-# Koki's Technical Paper #018
+# CySA Study Notes #018
 
 ## Human-in-the-Loop — Ethical Leadership in the AI Era, Continuous Ingestion Audit Protocols, and Manual Intervention Governance
 
@@ -20,14 +20,14 @@ Confidence-Based Escalation and Oversight Principles:
 
 * **Confidence-Threshold Escalation**: Automated outputs that fall below a defined confidence threshold are routed to a human reviewer rather than being executed automatically, consistent with human-oversight requirements described in EU AI Act Article 14.
 * **Category-Based Mandatory Review**: Certain categories of decisions, defined in advance as high-impact, require human review regardless of model confidence, reducing reliance on confidence scores alone for high-stakes cases.
-* **Alignment with Awareness Program Findings**: Escalation criteria are informed by the incident patterns and human-factor findings described in Technical Paper #010, keeping oversight triggers grounded in observed conditions rather than assumptions.
+* **Alignment with Awareness Program Findings**: Escalation criteria are informed by the incident patterns and human-factor findings described in CySA Study Notes #010, keeping oversight triggers grounded in observed conditions rather than assumptions.
 
 ### 3. Escalation Tagging and Reviewer Assignment
 Review Routing and Accountability Logging:
 
 * **Confidence and Category Tagging**: Each automated output is tagged with its confidence score and decision category at the point of generation, before any escalation logic is applied.
 * **Routing to a Designated Reviewer**: Outputs requiring review are routed to a designated human reviewer with the relevant context, rather than a general queue lacking supporting information.
-* **Signed Decision Logging**: The reviewer's decision, along with their identity and the rationale provided, is logged for accountability and later audit, consistent with the logging approach in Technical Paper #002.
+* **Signed Decision Logging**: The reviewer's decision, along with their identity and the rationale provided, is logged for accountability and later audit, consistent with the logging approach in CySA Study Notes #002.
 
 ### 4. Independent Pause Mechanism Design
 Override Authority and Escalation Review:
@@ -42,7 +42,7 @@ Human-in-the-loop oversight only functions if the escalation criteria route the 
 Aligning those criteria with CISSP Domain 1 and EU AI Act human-oversight expectations gives this review process a documented basis, not an ad hoc one.
 
 ---
-# テクニカルペーパーシリーズ #018
+# CySA学習ノート #018
 
 ## ヒューマン・イン・ザ・ループ — AI時代における倫理的リーダーシップ、継続的入力監査プロトコル、および手動介入ガバナンス
 
@@ -64,14 +64,14 @@ Aligning those criteria with CISSP Domain 1 and EU AI Act human-oversight expect
 
 * **信頼度しきい値によるエスカレーション**: 定義済みの信頼度しきい値を下回る自動出力は、自動的に実行されるのではなく人間のレビュー担当者へ回されます。これはEU AI法第14条に定められる人的監視要件と整合します。
 * **カテゴリに基づく必須レビュー**: あらかじめ高影響と定義された特定のカテゴリの判断は、モデルの信頼度にかかわらず人間によるレビューを必要とし、重大な事案において信頼度スコアのみに依存することを避けます。
-* **意識向上プログラムの知見との整合**: エスカレーション基準は、テクニカルペーパーシリーズ #010 で述べたインシデントパターンや人的要因の知見を踏まえて策定され、監視のトリガーを想定ではなく観測された状況に根ざしたものにします。
+* **意識向上プログラムの知見との整合**: エスカレーション基準は、CySA学習ノート #010 で述べたインシデントパターンや人的要因の知見を踏まえて策定され、監視のトリガーを想定ではなく観測された状況に根ざしたものにします。
 
 ### 3. エスカレーションのタグ付けとレビュー担当者の割り当て
 レビューへの振り分けと説明責任のログ記録:
 
 * **信頼度およびカテゴリのタグ付け**: 各自動出力は、エスカレーションロジックが適用される前の生成時点で、信頼度スコアと判断カテゴリのタグを付与されます。
 * **指定レビュー担当者への振り分け**: レビューが必要な出力は、補足情報のない一般的なキューではなく、関連する文脈情報とともに指定されたレビュー担当者へ振り分けられます。
-* **署名付きの判断ログ記録**: レビュー担当者の判断は、その担当者の識別情報および判断理由とともに、説明責任と後の監査のために記録されます。これは テクニカルペーパーシリーズ #002 で述べたログ記録の考え方と整合します。
+* **署名付きの判断ログ記録**: レビュー担当者の判断は、その担当者の識別情報および判断理由とともに、説明責任と後の監査のために記録されます。これは CySA学習ノート #002 で述べたログ記録の考え方と整合します。
 
 ### 4. 独立した一時停止機構の設計
 上書き権限とエスカレーションレビュー:

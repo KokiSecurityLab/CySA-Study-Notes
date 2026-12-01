@@ -1,11 +1,11 @@
-# Koki's Technical Paper #066
+# CySA Study Notes #066
 
 ## OSI Layered Security — Layer-Specific Control Mapping, 802.1X Port-Based Access Control, and Cross-Layer Defense Coordination
 
 ### Summary Digest
 This paper defines layer-specific security controls, aligned with CISSP Domain 4 and the OSI model, mapping controls to physical, network, transport, and application layers.
 
-802.1X access control at the data link layer complements the boundary controls in Technical Paper #001, since a control at one layer does not cover another.
+802.1X access control at the data link layer complements the boundary controls in CySA Study Notes #001, since a control at one layer does not cover another.
 
 ---
 ### 1. Single-Layer Control Gap Risk
@@ -19,7 +19,7 @@ Structural Vulnerabilities of Layer-Blind Security Design:
 OSI Model Mapping and Port-Based Authentication Principles:
 
 * **Physical and Data Link Layer Controls**: Physical cabling security and 802.1X port-based network access control authenticate a device before it can transmit data-link-layer frames, preventing unauthorized devices from joining the network at the port level.
-* **Network and Transport Layer Controls**: IP-layer access control lists and TLS at the transport layer, consistent with the approach defined in Technical Paper #043, address routing-based and connection-based threats respectively.
+* **Network and Transport Layer Controls**: IP-layer access control lists and TLS at the transport layer, consistent with the approach defined in CySA Study Notes #043, address routing-based and connection-based threats respectively.
 * **Application Layer Controls**: Application-layer input validation and web application firewall rules address threats that lower-layer controls, by design, cannot inspect or understand.
 
 ### 3. Cross-Layer Deployment Sequence
@@ -34,7 +34,7 @@ Layer Coverage Mapping Currency and Control Effectiveness Review:
 
 * **Maintained Layer Coverage Map**: The mapping of controls to OSI layers is kept current as new controls are added or network architecture changes, rather than documented once and left static.
 * **Layer-Specific Incident Correlation**: Incidents are analyzed to identify which OSI layer the initial compromise occurred at, informing whether that layer's controls need strengthening.
-* **Continuous Cross-Layer Penetration Testing**: Layer-boundary assumptions are re-tested on a defined cadence, consistent with the testing approach defined in Technical Paper #039, as new controls or architecture changes are introduced.
+* **Continuous Cross-Layer Penetration Testing**: Layer-boundary assumptions are re-tested on a defined cadence, consistent with the testing approach defined in CySA Study Notes #039, as new controls or architecture changes are introduced.
 
 ### 5. Conclusion
 A firewall rule at the network layer says nothing about the data link layer below it, which is why layer-specific gaps persist even where other controls are strong.
@@ -42,14 +42,14 @@ A firewall rule at the network layer says nothing about the data link layer belo
 Mapping controls explicitly to each OSI layer, consistent with CISSP Domain 4, surfaces the layer nobody addressed rather than leaving it undiscovered.
 
 ---
-# テクニカルペーパーシリーズ #066
+# CySA学習ノート #066
 
 ## OSI層別セキュリティ — 層固有の統制マッピング、802.1Xポートベースアクセス制御、および層横断的な防御連携
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン4およびOSIモデルに準拠した層固有のセキュリティ統制を定義し、物理層・ネットワーク層・トランスポート層・アプリケーション層それぞれに統制をマッピングします。
 
-データリンク層における802.1Xアクセス制御は、テクニカルペーパーシリーズ #001 で定義した境界統制を補完します。ある層で有効な統制が別の層をカバーするとは限らないためです。
+データリンク層における802.1Xアクセス制御は、CySA学習ノート #001 で定義した境界統制を補完します。ある層で有効な統制が別の層をカバーするとは限らないためです。
 
 ---
 ### 1. 単一層統制の隙間リスク
@@ -63,7 +63,7 @@ Mapping controls explicitly to each OSI layer, consistent with CISSP Domain 4, s
 OSIモデルのマッピングとポートベース認証の原則:
 
 * **物理層とデータリンク層の統制**: 物理ケーブル配線のセキュリティと802.1Xポートベースのネットワークアクセス制御は、デバイスがデータリンク層のフレームを送信できるようになる前にそれを認証し、未承認のデバイスがポートレベルでネットワークへ参加することを防ぎます。
-* **ネットワーク層とトランスポート層の統制**: テクニカルペーパーシリーズ #043 で定義したアプローチと整合するIP層のアクセス制御リストとトランスポート層のTLSは、それぞれルーティングベースの脅威と接続ベースの脅威に対処します。
+* **ネットワーク層とトランスポート層の統制**: CySA学習ノート #043 で定義したアプローチと整合するIP層のアクセス制御リストとトランスポート層のTLSは、それぞれルーティングベースの脅威と接続ベースの脅威に対処します。
 * **アプリケーション層の統制**: アプリケーション層の入力検証とWebアプリケーションファイアウォールルールは、設計上、下位層の統制では検査・理解できない脅威に対処します。
 
 ### 3. 層横断的な展開の手順
@@ -78,7 +78,7 @@ OSIモデルのマッピングとポートベース認証の原則:
 
 * **維持されている層カバレッジマップ**: 統制とOSI層のマッピングは、一度文書化されたまま放置されるのではなく、新しい統制が追加されたりネットワークアーキテクチャが変化したりする中で最新の状態に保たれます。
 * **層固有のインシデント相関分析**: インシデントは、最初の侵害がどのOSI層で発生したかを特定するため分析され、その層の統制を強化すべきかどうかの判断に活用されます。
-* **層横断的な継続的ペネトレーションテスト**: 層の境界に関する想定は、テクニカルペーパーシリーズ #039 で定義したテストアプローチと整合する形で、新しい統制やアーキテクチャの変化が導入されるたびに定められた周期で再テストされます。
+* **層横断的な継続的ペネトレーションテスト**: 層の境界に関する想定は、CySA学習ノート #039 で定義したテストアプローチと整合する形で、新しい統制やアーキテクチャの変化が導入されるたびに定められた周期で再テストされます。
 
 ### 5. 結論
 ネットワーク層のファイアウォールルールは、その下層にあるデータリンク層で何が起きているかについては何も語りません。だからこそ、他の統制が強固なネットワークであっても層固有の隙間が残り続けます。

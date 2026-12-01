@@ -1,4 +1,4 @@
-# Koki's Technical Paper #020
+# CySA Study Notes #020
 
 ## Binary Ethics — Programming "Good Intent" into AI, Secure Development Lifecycle Guardrails, and Prompt Injection Mitigation
 
@@ -20,14 +20,14 @@ Layered Guardrail and Policy Enforcement Principles:
 
 * **Runtime Classifier Enforcement**: A dedicated classifier evaluates both incoming prompts and generated output against a defined policy, operating independently of the underlying model's own training-time alignment.
 * **Defense-in-Depth Guardrail Layering**: Multiple, independently maintained guardrail checks are applied in sequence, so that a bypass of one check does not automatically result in an unfiltered output.
-* **Alignment with Human-Oversight Controls**: Content flagged by the guardrail layer as ambiguous or high-risk is escalated according to the human-review process defined in Technical Paper #018, rather than being resolved automatically.
+* **Alignment with Human-Oversight Controls**: Content flagged by the guardrail layer as ambiguous or high-risk is escalated according to the human-review process defined in CySA Study Notes #018, rather than being resolved automatically.
 
 ### 3. Bidirectional Policy Screening
 Prompt and Output Screening Workflow:
 
 * **Inbound Prompt Screening**: Incoming prompts are evaluated against the policy classifier before being passed to the underlying model, flagging requests that clearly violate policy prior to generation.
 * **Outbound Output Screening**: Generated output is evaluated against the same policy classifier before being returned to the requester, catching policy violations that were not present in the original prompt.
-* **Logged Escalation for Ambiguous Cases**: Content that the classifier flags as ambiguous, rather than clearly compliant or clearly violating, is logged and routed to human review consistent with Technical Paper #018.
+* **Logged Escalation for Ambiguous Cases**: Content that the classifier flags as ambiguous, rather than clearly compliant or clearly violating, is logged and routed to human review consistent with CySA Study Notes #018.
 
 ### 4. Decoupled Policy Update Path
 Policy Update and Bypass Review:
@@ -42,7 +42,7 @@ A model's training-time alignment and a runtime guardrail layer catch different 
 Keeping guardrail updates independent of model retraining, consistent with CISSP Domain 8 and NIST AI RMF, lets policy changes reach production without a full redeployment.
 
 ---
-# テクニカルペーパーシリーズ #020
+# CySA学習ノート #020
 
 ## バイナリ・エシックス — AIへの「善意」のプログラミング、セキュアな開発ライフサイクルのガードレール、およびプロンプトインジェクション対策
 
@@ -64,14 +64,14 @@ Keeping guardrail updates independent of model retraining, consistent with CISSP
 
 * **実行時分類器による適用**: 専用の分類器が、着信プロンプトと生成出力の両方を定義済みのポリシーと照合して評価し、モデル自体の学習時アライメントとは独立して動作します。
 * **多層防御によるガードレールの重ね合わせ**: 独立して維持される複数のガードレールチェックを順に適用し、いずれか1つの回避が自動的に未フィルタリングの出力につながらないようにします。
-* **人的監視統制との整合**: ガードレール層が曖昧または高リスクと判定したコンテンツは、自動的に解決するのではなく、テクニカルペーパーシリーズ #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
+* **人的監視統制との整合**: ガードレール層が曖昧または高リスクと判定したコンテンツは、自動的に解決するのではなく、CySA学習ノート #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
 
 ### 3. 双方向のポリシースクリーニング
 プロンプトと出力のスクリーニングワークフロー:
 
 * **入力プロンプトのスクリーニング**: 着信プロンプトは基盤モデルへ渡される前にポリシー分類器と照合され、生成前の時点で明確にポリシーへ違反するリクエストにフラグを立てます。
 * **出力のスクリーニング**: 生成された出力は要求元へ返される前に同じポリシー分類器と照合され、元のプロンプトには存在しなかったポリシー違反を検出します。
-* **曖昧な事案のログ記録とエスカレーション**: 分類器が明確な準拠・違反のいずれとも判定できず曖昧と判定したコンテンツは記録され、テクニカルペーパーシリーズ #018 と整合する形で人的レビューへ回されます。
+* **曖昧な事案のログ記録とエスカレーション**: 分類器が明確な準拠・違反のいずれとも判定できず曖昧と判定したコンテンツは記録され、CySA学習ノート #018 と整合する形で人的レビューへ回されます。
 
 ### 4. モデルから切り離されたポリシー更新経路
 ポリシー更新と回避事例のレビュー:

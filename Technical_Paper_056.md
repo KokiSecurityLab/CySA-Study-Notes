@@ -1,11 +1,11 @@
-# Koki's Technical Paper #056
+# CySA Study Notes #056
 
 ## Data Ownership Roles — Data Lifecycle Stage Controls, Data Owner and Custodian Responsibilities, and Privacy Role Alignment
 
 ### Summary Digest
 This paper defines a data-ownership and lifecycle framework, aligned with CISSP Domain 2, assigning each asset an owner, custodian, and steward across create, store, use, and destroy stages.
 
-Data-owner classification decisions determine the controls a custodian implements at each stage, consistent with the classification tiers defined in Technical Paper #027.
+Data-owner classification decisions determine the controls a custodian implements at each stage, consistent with the classification tiers defined in CySA Study Notes #027.
 
 ---
 ### 1. Undefined Ownership Risk
@@ -26,7 +26,7 @@ Owner, Custodian, and Steward Role Definitions:
 Stage Identification, Control Assignment, and Verification:
 
 * **Lifecycle Stage Identification**: Each data asset is mapped to its current lifecycle stage, create, store, use, share, archive, or destroy, as the basis for determining applicable controls.
-* **Stage-Specific Control Assignment**: Controls appropriate to each stage, such as encryption at rest for storage or the sanitization approach defined in Technical Paper #027 for destruction, are assigned and documented.
+* **Stage-Specific Control Assignment**: Controls appropriate to each stage, such as encryption at rest for storage or the sanitization approach defined in CySA Study Notes #027 for destruction, are assigned and documented.
 * **Owner Sign-Off on Control Adequacy**: The data owner confirms that the assigned controls satisfy the classification requirement before the asset is considered adequately protected at that stage.
 
 ### 4. Ownership Governance and Lifecycle Auditing
@@ -42,14 +42,14 @@ Data that is protected at creation but unaccounted for during sharing or archiva
 Assigning a documented owner and custodian to each lifecycle stage, per CISSP Domain 2, closes the gaps a single point-in-time classification decision leaves open.
 
 ---
-# テクニカルペーパーシリーズ #056
+# CySA学習ノート #056
 
 ## データ所有権の役割 — データライフサイクル段階別統制、データオーナーとカストディアンの責務、およびプライバシー上の役割との整合
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン2に準拠したデータ所有権・ライフサイクルフレームワークを定義し、生成・保管・利用・破棄の各段階にわたって各資産にオーナー・カストディアン・スチュワードを割り当てます。
 
-データオーナーによる分類判断が各段階でカストディアンが実装する統制を決定し、テクニカルペーパーシリーズ #027 で定義した分類ティアと整合します。
+データオーナーによる分類判断が各段階でカストディアンが実装する統制を決定し、CySA学習ノート #027 で定義した分類ティアと整合します。
 
 ---
 ### 1. 未定義の所有権リスク
@@ -70,7 +70,7 @@ Assigning a documented owner and custodian to each lifecycle stage, per CISSP Do
 段階特定・統制割り当て・検証:
 
 * **ライフサイクル段階の特定**: 各データ資産は、適用すべき統制を判断する基礎として、生成・保管・利用・共有・保管（アーカイブ）・破棄のうち現在の段階にマッピングされます。
-* **段階ごとの統制割り当て**: 保管時の保管時暗号化や、破棄時の テクニカルペーパーシリーズ #027 で定義したサニタイジングアプローチなど、各段階に適した統制が割り当てられ文書化されます。
+* **段階ごとの統制割り当て**: 保管時の保管時暗号化や、破棄時の CySA学習ノート #027 で定義したサニタイジングアプローチなど、各段階に適した統制が割り当てられ文書化されます。
 * **統制の妥当性に対するオーナーの承認**: データオーナーは、その段階で資産が十分に保護されているとみなされる前に、割り当てられた統制が分類要件を満たしていることを確認します。
 
 ### 4. 所有権ガバナンスとライフサイクル監査

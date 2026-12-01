@@ -1,4 +1,4 @@
-# Koki's Technical Paper #059
+# CySA Study Notes #059
 
 ## Data State Encryption — At-Rest, In-Transit, and In-Use Protection, Confidential Computing, and Key Management Alignment
 
@@ -18,8 +18,8 @@ Structural Vulnerabilities of Incomplete State Coverage:
 ### 2. Three-State Protection Foundation
 State-Specific Mechanisms and Confidential Computing Principles:
 
-* **At-Rest Protection**: Data stored on disk is protected using full-disk or database-level transparent data encryption (TDE), with keys managed consistent with the key-management approach defined in Technical Paper #049.
-* **In-Transit Protection**: Data moving across a network is protected using TLS, consistent with the hybrid post-quantum approach defined in Technical Paper #043.
+* **At-Rest Protection**: Data stored on disk is protected using full-disk or database-level transparent data encryption (TDE), with keys managed consistent with the key-management approach defined in CySA Study Notes #049.
+* **In-Transit Protection**: Data moving across a network is protected using TLS, consistent with the hybrid post-quantum approach defined in CySA Study Notes #043.
 * **In-Use Protection via Confidential Computing**: Data actively being processed is protected within a hardware-based trusted execution environment (TEE), keeping it encrypted in memory even from a compromised operating system or hypervisor.
 
 ### 3. State Transition Protection Sequence
@@ -27,7 +27,7 @@ Storage, Transmission, and Processing Coverage Verification:
 
 * **At-Rest Coverage Verification**: All storage locations, including backups and temporary files, are verified to have encryption applied consistently, not only primary storage.
 * **In-Transit Coverage Verification**: Network paths are verified to use current TLS configuration for all data transmission, including internal service-to-service traffic.
-* **In-Use Coverage for Sensitive Processing**: Processing of the most sensitive data categories, as classified under Technical Paper #027, is routed through a trusted execution environment rather than standard unprotected memory.
+* **In-Use Coverage for Sensitive Processing**: Processing of the most sensitive data categories, as classified under CySA Study Notes #027, is routed through a trusted execution environment rather than standard unprotected memory.
 
 ### 4. Encryption Coverage Governance and Gap Auditing
 State Coverage Mapping and Residual Gap Review:
@@ -42,7 +42,7 @@ Encrypting data at rest and in transit protects it everywhere except the moment 
 Extending protection into that state with confidential computing, consistent with CISSP Domain 2, closes the gap at-rest and in-transit encryption were never designed to cover.
 
 ---
-# テクニカルペーパーシリーズ #059
+# CySA学習ノート #059
 
 ## データ状態別暗号化 — 保管時・転送時・使用時の保護、機密計算、および鍵管理との整合
 
@@ -62,8 +62,8 @@ Extending protection into that state with confidential computing, consistent wit
 ### 2. 3状態保護の基盤
 状態別の機構と機密計算の原則:
 
-* **保管時の保護**: ディスクに保存されたデータは、フルディスクまたはデータベースレベルの透過的データ暗号化（TDE）で保護され、鍵はTechnical Paper #049で定義した鍵管理アプローチと整合する形で管理されます。
-* **転送時の保護**: ネットワークを移動するデータは、テクニカルペーパーシリーズ #043で定義したハイブリッド耐量子アプローチと整合するTLSで保護されます。
+* **保管時の保護**: ディスクに保存されたデータは、フルディスクまたはデータベースレベルの透過的データ暗号化（TDE）で保護され、鍵はCySA学習ノート #049 で定義した鍵管理アプローチと整合する形で管理されます。
+* **転送時の保護**: ネットワークを移動するデータは、CySA学習ノート #043で定義したハイブリッド耐量子アプローチと整合するTLSで保護されます。
 * **機密計算による使用時の保護**: 能動的に処理されているデータは、ハードウェアに基づく信頼実行環境（TEE）内で保護され、侵害されたオペレーティングシステムやハイパーバイザーからも、メモリ内で暗号化された状態が保たれます。
 
 ### 3. 状態遷移保護の手順
@@ -71,7 +71,7 @@ Extending protection into that state with confidential computing, consistent wit
 
 * **保管時カバレッジの検証**: バックアップや一時ファイルを含むすべての保管場所について、主要ストレージのみでなく暗号化が一貫して適用されていることが検証されます。
 * **転送時カバレッジの検証**: 内部のサービス間トラフィックを含むすべてのデータ伝送について、ネットワーク経路が最新のTLS構成を使用していることが検証されます。
-* **機微な処理に対する使用時カバレッジ**: テクニカルペーパーシリーズ #027 で分類された最も機微なデータカテゴリの処理は、標準的な無防備なメモリではなく信頼実行環境を経由させられます。
+* **機微な処理に対する使用時カバレッジ**: CySA学習ノート #027 で分類された最も機微なデータカテゴリの処理は、標準的な無防備なメモリではなく信頼実行環境を経由させられます。
 
 ### 4. 暗号化カバレッジガバナンスと隙間監査
 状態カバレッジマッピングと残存する隙間のレビュー:

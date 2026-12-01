@@ -1,4 +1,4 @@
-# Koki's Technical Paper #023
+# CySA Study Notes #023
 
 ## AI Hallucinations — Theory of Information Gravity via Grounding, Generative Output Governance, and RAG Integrity Verification
 
@@ -20,7 +20,7 @@ Retrieval Grounding and Claim-Support Measurement:
 
 * **Mandatory Retrieval Before Generation**: The language model is required to retrieve relevant source passages before generating a response, consistent with the Retrieval-Augmented Generation (RAG) approach.
 * **Information-Gravity Scoring**: Each generated claim is scored for how directly it is supported by the retrieved passages, using entailment-based comparison between the claim and the source text rather than the model's own stated confidence.
-* **Alignment with Human-Escalation Controls**: Claims that score below a defined support threshold are escalated according to the human-review process defined in Technical Paper #018, rather than being returned to the user unmodified.
+* **Alignment with Human-Escalation Controls**: Claims that score below a defined support threshold are escalated according to the human-review process defined in CySA Study Notes #018, rather than being returned to the user unmodified.
 
 ### 3. Retrieval, Scoring, and Filtering Sequence
 Three-Stage Fact-Checking Pipeline:
@@ -32,7 +32,7 @@ Three-Stage Fact-Checking Pipeline:
 ### 4. Retrieval Pipeline Governance
 Knowledge-Base Integrity and Scoring Model Review:
 
-* **Restricting Generation to Authenticated Sources**: The retrieval step draws only from a defined, access-controlled knowledge base, consistent with the source-verification approach defined in Technical Paper #011, rather than an open-ended external search.
+* **Restricting Generation to Authenticated Sources**: The retrieval step draws only from a defined, access-controlled knowledge base, consistent with the source-verification approach defined in CySA Study Notes #011, rather than an open-ended external search.
 * **Logged Retrieval-to-Claim Mapping**: The specific passages used to support each claim are logged alongside the response, providing an audit trail that connects generated text back to its source material.
 * **Continuous Scoring-Model Calibration**: The information-gravity scoring model is periodically reviewed against manually verified examples to confirm it still distinguishes supported from unsupported claims accurately.
 
@@ -42,7 +42,7 @@ A model's fluency says nothing about whether a specific claim is actually suppor
 Scoring claims against retrieved passages, per CISSP Domain 8 and NIST AI RMF, gives grounds to withhold a claim rather than present it as fact.
 
 ---
-# テクニカルペーパーシリーズ #023
+# CySA学習ノート #023
 
 ## AIハルシネーション — グラウンディングによる情報重力理論、生成出力ガバナンス、およびRAG完全性検証
 
@@ -64,7 +64,7 @@ Scoring claims against retrieved passages, per CISSP Domain 8 and NIST AI RMF, g
 
 * **生成前の検索の必須化**: 言語モデルは、応答を生成する前に関連する情報源を検索することを義務付けられます。これはRAG（検索拡張生成）のアプローチと整合します。
 * **情報重力スコアリング**: 生成された各主張は、モデル自身が述べる確信度ではなく、主張と情報源テキストとの含意関係に基づく比較を用いて、取得済み文書によってどれだけ直接的に裏付けられているかでスコアリングされます。
-* **人的エスカレーション統制との整合**: 定義済みの裏付けしきい値を下回る主張は、無修正のままユーザーへ返されるのではなく、テクニカルペーパーシリーズ #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
+* **人的エスカレーション統制との整合**: 定義済みの裏付けしきい値を下回る主張は、無修正のままユーザーへ返されるのではなく、CySA学習ノート #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
 
 ### 3. 検索・スコアリング・フィルタリングの手順
 3段階のファクトチェックパイプライン:
@@ -76,7 +76,7 @@ Scoring claims against retrieved passages, per CISSP Domain 8 and NIST AI RMF, g
 ### 4. 検索パイプラインのガバナンス
 ナレッジベースの完全性とスコアリングモデルのレビュー:
 
-* **生成対象を認証済みソースに限定**: 検索ステップは、無制限な外部検索ではなく、テクニカルペーパーシリーズ #011 で定義したソース検証アプローチと整合する、定義済みでアクセス制御されたナレッジベースのみを参照します。
+* **生成対象を認証済みソースに限定**: 検索ステップは、無制限な外部検索ではなく、CySA学習ノート #011 で定義したソース検証アプローチと整合する、定義済みでアクセス制御されたナレッジベースのみを参照します。
 * **検索結果と主張の対応関係の記録**: 各主張を裏付けるために使用された具体的な文書は応答とともに記録され、生成テキストを情報源まで遡って追跡できる監査証跡を提供します。
 * **スコアリングモデルの継続的な較正**: 情報重力スコアリングモデルは、手動で検証済みの事例と照合して定期的にレビューされ、裏付けのある主張とない主張を引き続き正確に区別できているかを確認します。
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #004
+# CySA Study Notes #004
 
 ## Vulnerability Management — Proactive Threat Modeling, Continuous Scanning, and Risk Prioritization and Mitigation Protocols
 
@@ -25,8 +25,8 @@ Predictive Data Refinement and Signature Recognition Metrics:
 ### 3. Hardening, Segmentation, and Verification
 Tactical System Hardening and Infrastructure Isolation Strategies:
 
-* **Automated Configuration Hardening**: Scan findings trigger predefined hardening profiles that adjust affected configuration settings, closing identified gaps before they can be leveraged (see Technical Paper #003 for related reverse-proxy controls).
-* **Segmentation of Affected Assets**: Systems with unresolved high-severity findings are isolated from broader network segments until remediation is confirmed, limiting unnecessary exposure to external networks (see Technical Paper #001 for related boundary controls).
+* **Automated Configuration Hardening**: Scan findings trigger predefined hardening profiles that adjust affected configuration settings, closing identified gaps before they can be leveraged (see CySA Study Notes #003 for related reverse-proxy controls).
+* **Segmentation of Affected Assets**: Systems with unresolved high-severity findings are isolated from broader network segments until remediation is confirmed, limiting unnecessary exposure to external networks (see CySA Study Notes #001 for related boundary controls).
 * **Verification of Remediation**: Rescanning confirms that identified vulnerabilities have been resolved before affected systems are returned to normal network segmentation.
 
 ### 4. Preventive Posture and Coverage Verification
@@ -42,7 +42,7 @@ Scanning alone does not reduce risk until findings are prioritized and acted on.
 Scoring vulnerabilities with CVSS and routing high-severity findings through the hardening pipeline defined here, consistent with CISSP Domain 1 and CASP+ guidance, converts a scan report into an actual reduction in exposure.
 
 ---
-# テクニカルペーパーシリーズ #004
+# CySA学習ノート #004
 
 ## 脆弱性管理 — 先行的な脅威モデリング、定常スキャン、およびリスクの優先順位付けと緩和プロトコル
 
@@ -69,8 +69,8 @@ Scoring vulnerabilities with CVSS and routing high-severity findings through the
 ### 3. 強化・セグメント化・検証
 戦術的システム強化とインフラ隔離の戦略:
 
-* **自動化された構成強化**: スキャン結果に応じて定義済みの強化プロファイルが適用され、該当する構成設定を調整して悪用される前に既知のギャップを解消します（リバースプロキシ関連の統制は テクニカルペーパーシリーズ #003 を参照）。　
-* **該当資産のセグメント化**: 未解決の高深刻度事案を抱えるシステムは、修復が確認されるまで広範なネットワークセグメントから隔離され、外部ネットワークへの不要な露出を制限します（境界統制の詳細は テクニカルペーパーシリーズ #001 を参照）。
+* **自動化された構成強化**: スキャン結果に応じて定義済みの強化プロファイルが適用され、該当する構成設定を調整して悪用される前に既知のギャップを解消します（リバースプロキシ関連の統制は CySA学習ノート #003 を参照）。　
+* **該当資産のセグメント化**: 未解決の高深刻度事案を抱えるシステムは、修復が確認されるまで広範なネットワークセグメントから隔離され、外部ネットワークへの不要な露出を制限します（境界統制の詳細は CySA学習ノート #001 を参照）。
 * **修復状況の検証**: 再スキャンにより、対象システムが通常のネットワークセグメントに復帰する前に、特定された脆弱性が解消されていることを確認します。
 
 ### 4. 予防的姿勢と検出網羅性の検証

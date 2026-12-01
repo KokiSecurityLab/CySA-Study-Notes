@@ -1,4 +1,4 @@
-# Koki's Technical Paper #001
+# CySA Study Notes #001
 
 ## FIM & Tripwires — File Integrity Monitoring, Ingestion Auditing, and Perimeter Intrusion Detection Systems
 
@@ -42,7 +42,7 @@ Continuous file-integrity monitoring, tied to SHA-256 baseline hashing, gives CI
 Default-deny access control at the perimeter keeps that signal meaningful by limiting how much unauthenticated traffic ever reaches the monitored files, so each alert is more likely to reflect a real problem, consistent with CySA+ practice.
 
 ---
-# テクニカルペーパーシリーズ #001
+# CySA学習ノート #001
 
 ## FIM＆トリップワイヤー — ファイル整合性監視、取り込み監査、および境界侵入検知
 

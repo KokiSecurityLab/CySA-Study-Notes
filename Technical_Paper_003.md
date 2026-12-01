@@ -1,4 +1,4 @@
-# Koki's Technical Paper #003
+# CySA Study Notes #003
 
 ## CASB Essentials — Multi-Cloud Security Control, Reverse Proxy Deflection, and Data Tokenization Protocols
 
@@ -19,7 +19,7 @@ The Structural Framework of Non-Absorption Ingestion Strategies:
 Response Minimization and Tokenization Controls:
 
 * **Minimal Response Disclosure**: Withholding non-essential response data from unauthenticated sources limits the information available to automated scanning and reconnaissance tools.
-* **Session Isolation on Repeated Failure**: Nodes that repeatedly fail authentication are routed to an isolated handling path, preventing them from consuming resources allocated to verified sessions (see Technical Paper #013 for related response-timing controls).
+* **Session Isolation on Repeated Failure**: Nodes that repeatedly fail authentication are routed to an isolated handling path, preventing them from consuming resources allocated to verified sessions (see CySA Study Notes #013 for related response-timing controls).
 * **Inline Data Tokenization**: Sensitive data fields are replaced with non-reversible tokens before leaving the trust boundary, limiting exposure if a downstream system is compromised.
 
 ### 3. Policy Configuration, Inspection, and Rejection
@@ -27,7 +27,7 @@ Three-Stage Deployment for Reverse Proxy Enforcement:
 
 * **Baseline Policy Configuration**: Define allow-lists, authentication requirements, and tokenization rules for each cloud service integrated with the CASB.
 * **Real-Time Traffic Inspection**: Inspect inbound and outbound traffic against the configured policy, flagging requests that do not meet authentication or data-handling requirements.
-* **Automated Request Rejection and Logging**: Reject non-compliant requests at the perimeter and log the rejection for correlation with related security events (see Technical Paper #002 for SIEM integration).
+* **Automated Request Rejection and Logging**: Reject non-compliant requests at the perimeter and log the rejection for correlation with related security events (see CySA Study Notes #002 for SIEM integration).
 
 ### 4. Reconnaissance Cost and Propagation Control
 Resource Preservation and Threat Containment:
@@ -42,7 +42,7 @@ Rejecting unauthenticated traffic at the proxy, rather than absorbing it into ba
 Inline tokenization adds a second layer, so that traffic which does pass inspection carries no data of direct value if intercepted downstream.
 
 ---
-# テクニカルペーパーシリーズ #003
+# CySA学習ノート #003
 
 ## CASBの基本概念 — マルチクラウドセキュリティ制御、リバースプロキシによる脅威遮断、およびデータトークン化プロトコル
 
@@ -63,7 +63,7 @@ Inline tokenization adds a second layer, so that traffic which does pass inspect
 応答の最小化とトークン化による制御:
 
 * **応答内容の最小開示**: 未認証の送信元に対して不要な応答情報を返さないことで、自動スキャンや偵察ツールが利用できる情報を制限します。
-* **認証失敗時のセッション分離**: 認証に繰り返し失敗するノードを分離された処理経路へルーティングし、検証済みセッションに割り当てられたリソースを消費させないようにします（応答タイミング制御の詳細は テクニカルペーパーシリーズ #013 を参照）。
+* **認証失敗時のセッション分離**: 認証に繰り返し失敗するノードを分離された処理経路へルーティングし、検証済みセッションに割り当てられたリソースを消費させないようにします（応答タイミング制御の詳細は CySA学習ノート #013 を参照）。
 * **インライン型データトークン化**: 機密データフィールドは信頼境界を離れる前に復元不能なトークンへ置き換えられ、下流システムが侵害された場合の露出を制限します。
 
 ### 3. ポリシー設定・検査・拒否
@@ -71,7 +71,7 @@ Inline tokenization adds a second layer, so that traffic which does pass inspect
 
 * **ベースラインポリシーの設定**: CASBと連携する各クラウドサービスについて、許可リスト、認証要件、トークン化ルールを定義します。
 * **リアルタイムトラフィック検査**: 着信・発信トラフィックを設定済みポリシーと照合し、認証またはデータ取り扱い要件を満たさないリクエストを検出します。
-* **自動拒否とログ記録**: 非準拠のリクエストを境界で拒否し、関連するセキュリティイベントとの相関分析のためにログを記録します（SIEM連携の詳細は テクニカルペーパーシリーズ #002 参照）。
+* **自動拒否とログ記録**: 非準拠のリクエストを境界で拒否し、関連するセキュリティイベントとの相関分析のためにログを記録します（SIEM連携の詳細は CySA学習ノート #002 参照）。
 
 ### 4. 偵察コストと伝播の制御
 リソース保全と脅威の封じ込め:

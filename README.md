@@ -1,4 +1,4 @@
-# CySA Study Notes (CSN) — Koki's Technical Paper Series
+# CySA Study Notes (CSN) — From SOC Operations to CISSP Governance
 
 ## Technical Papers & Frameworks for Advanced Information Security Governance
 
@@ -15,7 +15,7 @@ This research is also driven by rapid changes in AI safety and autonomous system
 * **People as the Strategic Perimeter**: Strong security depends on skilled professionals at every level, and organizations that train and value their people build lasting resilience.
 
 ### 3. How the Series Is Numbered
-* **#001, #002, …**: Technical papers of CySA Study Notes, 100 papers in total.
+* **#001, #002, …**: Main papers of CySA Study Notes, 100 papers in total.
 * **#051 and Later**: Papers organized around the eight CISSP domains.
 * Papers in the Space Cyber Defense Series use the SCD prefix (e.g., SCD-001), and papers in the AI Guardian Series use the AIG prefix (e.g., AIG-001), so a plain number always identifies a paper from this series.
 
@@ -27,7 +27,7 @@ The enterprise security foundations in this series, from SIEM and incident respo
 👉 [AI Guardian Series (AIG) — Guardian AI Versus Criminal AI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
 ---
-# CySA学習ノート（CSN） — Kokiの技術論文シリーズ
+# CySA学習ノート（CSN） — SOCの運用からCISSPの統治まで
 
 ## 高度情報セキュリティガバナンスにおける技術論文およびフレームワーク
 
@@ -44,7 +44,7 @@ The enterprise security foundations in this series, from SIEM and incident respo
 * **戦略的な境界としての人材**: 強いセキュリティは、あらゆる段階の熟練した専門家にかかっており、人を育て大切にする組織が、長く続くレジリエンスを築きます。
 
 ### 3. シリーズの番号の付け方
-* **#001、#002 …**: CySA学習ノートの技術論文です（全100本）。
+* **#001、#002 …**: CySA学習ノートの本編です（全100本）。
 * **#051以降**: CISSPの8つのドメインに沿って構成した論文です。
 * 宇宙サイバー防衛シリーズの論文には「SCD-001」のように「SCD-」が、AIガーディアン・シリーズの論文には「AIG-001」のように「AIG-」が付くため、番号だけの論文は必ず本シリーズの論文です。
 

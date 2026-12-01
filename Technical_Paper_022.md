@@ -1,4 +1,4 @@
-# Koki's Technical Paper #022
+# CySA Study Notes #022
 
 ## Adversarial ML — Overcoming Algorithmic Biases with Patterns, Pattern Integrity Verification, and Input Perturbation Deflection
 
@@ -20,7 +20,7 @@ Adversarial Training and Statistical Anomaly Screening:
 
 * **Adversarial Training**: The model is retrained on a dataset that includes adversarially perturbed examples, consistent with published adversarial-training techniques, so the decision boundary becomes less sensitive to small, targeted perturbations.
 * **Input Preprocessing Defenses**: Techniques such as feature squeezing or compression-based transformation are applied to incoming inputs before classification, reducing the effectiveness of perturbations that rely on fine-grained pixel manipulation.
-* **Alignment with Human-Escalation Controls**: Inputs flagged as statistically anomalous are escalated according to the human-review process defined in Technical Paper #018, rather than being auto-classified without further check.
+* **Alignment with Human-Escalation Controls**: Inputs flagged as statistically anomalous are escalated according to the human-review process defined in CySA Study Notes #018, rather than being auto-classified without further check.
 
 ### 3. Evaluation and Hardening Cycle
 Adversarial Robustness Testing and Escalation Sequencing:
@@ -32,7 +32,7 @@ Adversarial Robustness Testing and Escalation Sequencing:
 ### 4. Model Integrity Governance
 Retraining Oversight and Detection Threshold Review:
 
-* **Controlled Retraining Approval**: Updates to the model, including retraining on new adversarial examples, follow the same deployment-approval process defined in Technical Paper #021, rather than being pushed without review.
+* **Controlled Retraining Approval**: Updates to the model, including retraining on new adversarial examples, follow the same deployment-approval process defined in CySA Study Notes #021, rather than being pushed without review.
 * **Separation of Detection Logic from the Classifier**: The statistical anomaly-detection layer operates independently of the primary classifier, so a successful evasion of the classifier does not automatically disable the detection layer as well.
 * **Continuous Detection Threshold Auditing**: Detection thresholds are reviewed on a defined cadence against false-positive and false-negative rates, adjusting sensitivity rather than treating the original configuration as permanently correct.
 
@@ -42,7 +42,7 @@ Adversarial robustness has to be tested for directly; a model's accuracy on ordi
 Combining adversarial training with statistical detection at inference time, consistent with CISSP Domain 3 and MITRE ATLAS, covers cases neither approach catches alone.
 
 ---
-# テクニカルペーパーシリーズ  #022
+# CySA学習ノート #022
 
 ## 敵対的機械学習 — パターンによるアルゴリズムのバイアス克服、パターン完全性検証、および入力摂動への防御
 
@@ -64,7 +64,7 @@ Combining adversarial training with statistical detection at inference time, con
 
 * **敵対的学習**: モデルは敵対的に摂動を加えた事例を含むデータセットで再学習され、公表されている敵対的学習技術と整合する形で、小規模かつ標的化された摂動に対する決定境界の感度を下げます。
 * **入力前処理による防御**: フィーチャースクイージングや圧縮処理などの手法を分類前の着信入力に適用し、微細なピクセル操作に依存する摂動の効果を低減します。
-* **人的エスカレーション統制との整合**: 統計的に異常と判定された入力は、それ以上の確認なしに自動分類されるのではなく、テクニカルペーパーシリーズ #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
+* **人的エスカレーション統制との整合**: 統計的に異常と判定された入力は、それ以上の確認なしに自動分類されるのではなく、CySA学習ノート #018 で定義した人的レビュープロセスに沿ってエスカレーションされます。
 
 ### 3. 評価と強化のサイクル
 敵対的頑健性テストとエスカレーションの手順:
@@ -76,7 +76,7 @@ Combining adversarial training with statistical detection at inference time, con
 ### 4. モデル整合性ガバナンス
 再学習の監督と検知しきい値のレビュー:
 
-* **統制された再学習の承認**: 新たな敵対的事例による再学習を含むモデルの更新は、レビューなしに展開されるのではなく、テクニカルペーパーシリーズ #021 で定義した同一のデプロイ承認プロセスに従います。
+* **統制された再学習の承認**: 新たな敵対的事例による再学習を含むモデルの更新は、レビューなしに展開されるのではなく、CySA学習ノート #021 で定義した同一のデプロイ承認プロセスに従います。
 * **検知ロジックと分類器の分離**: 統計的異常検知層は主要な分類器から独立して動作するため、分類器に対する回避が成功しても検知層まで同時に無効化されることはありません。
 * **検知しきい値の継続的監査**: 検知しきい値は、偽陽性率・偽陰性率に照らして定められた周期でレビューされ、当初の設定を恒久的に正しいものとして扱うのではなく感度が調整されます。
 

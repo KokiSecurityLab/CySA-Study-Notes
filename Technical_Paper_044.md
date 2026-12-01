@@ -1,11 +1,11 @@
-# Koki's Technical Paper #044
+# CySA Study Notes #044
 
 ## Zero-Trust Mesh — Service Mesh mTLS Enforcement, Mesh-Wide Authorization Policy, and Anomaly-Triggered Quarantine
 
 ### Summary Digest
-This paper defines a service-mesh security architecture, aligned with CISSP Domain 4 and the workload-identity approach in Technical Paper #035, enforcing mutual TLS through a sidecar proxy rather than application code.
+This paper defines a service-mesh security architecture, aligned with CISSP Domain 4 and the workload-identity approach in CySA Study Notes #035, enforcing mutual TLS through a sidecar proxy rather than application code.
 
-Mesh-wide authorization policies and anomaly-triggered quarantine, consistent with Technical Paper #008, contain lateral movement without a single centralized gatekeeper.
+Mesh-wide authorization policies and anomaly-triggered quarantine, consistent with CySA Study Notes #008, contain lateral movement without a single centralized gatekeeper.
 
 ---
 ### 1. Centralized Mesh Control Risk
@@ -18,16 +18,16 @@ Structural Vulnerabilities of Single-Point Mesh Authority:
 ### 2. Sidecar Proxy and Mesh Policy Foundation
 mTLS Sidecar Enforcement and Authorization Policy Principles:
 
-* **Sidecar Proxy mTLS Termination**: A sidecar proxy deployed alongside each service handles mutual TLS negotiation and certificate presentation, consistent with the workload identities issued under the approach defined in Technical Paper #035, without requiring changes to application code.
+* **Sidecar Proxy mTLS Termination**: A sidecar proxy deployed alongside each service handles mutual TLS negotiation and certificate presentation, consistent with the workload identities issued under the approach defined in CySA Study Notes #035, without requiring changes to application code.
 * **Mesh-Wide Authorization Policy**: Access between services is governed by centrally defined but locally enforced authorization policies, specifying exactly which services may call which others, consistent with the least-privilege principle in CISSP Domain 5.
-* **Alignment with Micro-Segmentation Controls**: Mesh authorization boundaries are reconciled with the micro-segmentation approach defined in Technical Paper #008, keeping service-to-service policy consistent with the wider zero-trust architecture.
+* **Alignment with Micro-Segmentation Controls**: Mesh authorization boundaries are reconciled with the micro-segmentation approach defined in CySA Study Notes #008, keeping service-to-service policy consistent with the wider zero-trust architecture.
 
 ### 3. Policy Enforcement and Quarantine Sequence
 Sidecar Injection, Policy Evaluation, and Isolation:
 
-* **Automatic Sidecar Injection**: Each service instance is automatically paired with a sidecar proxy at deployment time, consistent with the deployment-approval process defined in Technical Paper #021.
+* **Automatic Sidecar Injection**: Each service instance is automatically paired with a sidecar proxy at deployment time, consistent with the deployment-approval process defined in CySA Study Notes #021.
 * **Per-Request Policy Evaluation**: Each service-to-service request is evaluated against the applicable mesh authorization policy by the sidecar before being forwarded, rather than trusted based on network location alone.
-* **Anomaly-Triggered Quarantine**: A service exhibiting request patterns inconsistent with its established baseline is automatically isolated from the mesh pending review, consistent with the behavioral-anomaly approach defined in Technical Paper #013.
+* **Anomaly-Triggered Quarantine**: A service exhibiting request patterns inconsistent with its established baseline is automatically isolated from the mesh pending review, consistent with the behavioral-anomaly approach defined in CySA Study Notes #013.
 
 ### 4. Mesh Governance and Control-Plane Resilience
 Control-Plane Redundancy and Policy Audit Review:
@@ -39,17 +39,17 @@ Control-Plane Redundancy and Policy Audit Review:
 ### 5. Conclusion
 Enforcing mutual TLS through a sidecar proxy, rather than in each service's own code, makes consistent mesh-wide coverage achievable across independently developed services.
 
-Pairing that with anomaly-triggered quarantine, consistent with CISSP Domain 4 and Technical Papers #008 and #013, contains lateral movement without a single centralized authority.
+Pairing that with anomaly-triggered quarantine, consistent with CISSP Domain 4 and CySA Study Notes #008 and #013, contains lateral movement without a single centralized authority.
 
 ---
-# テクニカルペーパーシリーズ #044
+# CySA学習ノート #044
 
 ## ゼロトラスト・メッシュ — サービスメッシュにおけるmTLS適用、メッシュ全体の認可ポリシー、および異常検知に基づく隔離
 
 ### サマリー・ダイジェスト
-本論文は、CISSPドメイン4および テクニカルペーパーシリーズ #035 のワークロードアイデンティティに準拠したサービスメッシュアーキテクチャを定義し、アプリケーションコードではなくサイドカープロキシで相互TLSを適用します。
+本論文は、CISSPドメイン4および CySA学習ノート #035 のワークロードアイデンティティに準拠したサービスメッシュアーキテクチャを定義し、アプリケーションコードではなくサイドカープロキシで相互TLSを適用します。
 
-メッシュ全体の認可ポリシーと異常検知に基づく隔離は、テクニカルペーパーシリーズ #008 と整合し、単一の中央集権的なゲートキーパーに頼らず横方向の移動を封じ込めます。
+メッシュ全体の認可ポリシーと異常検知に基づく隔離は、CySA学習ノート #008 と整合し、単一の中央集権的なゲートキーパーに頼らず横方向の移動を封じ込めます。
 
 ---
 ### 1. 中央集権的メッシュ制御のリスク
@@ -62,16 +62,16 @@ Pairing that with anomaly-triggered quarantine, consistent with CISSP Domain 4 a
 ### 2. サイドカープロキシとメッシュポリシーの基盤
 mTLSサイドカー適用と認可ポリシーの原則:
 
-* **サイドカープロキシによるmTLS終端**: 各サービスに併設されたサイドカープロキシが相互TLSのネゴシエーションと証明書提示を処理します。これは テクニカルペーパーシリーズ #035 で定義したアプローチに基づいて発行されたワークロードアイデンティティと整合し、アプリケーションコードの変更を必要としません。
+* **サイドカープロキシによるmTLS終端**: 各サービスに併設されたサイドカープロキシが相互TLSのネゴシエーションと証明書提示を処理します。これは CySA学習ノート #035 で定義したアプローチに基づいて発行されたワークロードアイデンティティと整合し、アプリケーションコードの変更を必要としません。
 * **メッシュ全体の認可ポリシー**: サービス間のアクセスは、中央で定義されローカルで適用される認可ポリシーによって統治され、どのサービスがどの他サービスを呼び出せるかを正確に規定します。これはCISSPドメイン5の最小権限原則と整合します。
-* **マイクロセグメンテーション統制との整合**: メッシュの認可境界は テクニカルペーパーシリーズ #008 で定義したマイクロセグメンテーションアプローチと突き合わされ、サービス間ポリシーをより広いゼロトラストアーキテクチャと一貫させます。
+* **マイクロセグメンテーション統制との整合**: メッシュの認可境界は CySA学習ノート #008 で定義したマイクロセグメンテーションアプローチと突き合わされ、サービス間ポリシーをより広いゼロトラストアーキテクチャと一貫させます。
 
 ### 3. ポリシー適用と隔離の手順
 サイドカー注入・ポリシー評価・隔離:
 
-* **自動サイドカー注入**: 各サービスインスタンスは、テクニカルペーパーシリーズ #021 で定義したデプロイ承認プロセスと整合する形で、デプロイ時に自動的にサイドカープロキシと組み合わされます。
+* **自動サイドカー注入**: 各サービスインスタンスは、CySA学習ノート #021 で定義したデプロイ承認プロセスと整合する形で、デプロイ時に自動的にサイドカープロキシと組み合わされます。
 * **リクエスト単位のポリシー評価**: サービス間の各リクエストは、単にネットワーク上の所在地に基づいて信頼されるのではなく、転送前にサイドカーによって該当するメッシュ認可ポリシーと照合されます。
-* **異常検知に基づく隔離**: 確立されたベースラインと整合しないリクエストパターンを示すサービスは、テクニカルペーパーシリーズ #013 で定義した行動異常アプローチと整合する形で、レビューを待つ間メッシュから自動的に隔離されます。
+* **異常検知に基づく隔離**: 確立されたベースラインと整合しないリクエストパターンを示すサービスは、CySA学習ノート #013 で定義した行動異常アプローチと整合する形で、レビューを待つ間メッシュから自動的に隔離されます。
 
 ### 4. メッシュガバナンスとコントロールプレーンの耐障害性
 コントロールプレーンの冗長性とポリシー監査レビュー:
@@ -83,4 +83,4 @@ mTLSサイドカー適用と認可ポリシーの原則:
 ### 5. 結論
 各サービス自身のコードにではなく、サイドカープロキシを通じて相互TLSを適用することが、独立して開発された多数のサービス全体で一貫したメッシュ全体のカバレッジを実現可能にします。
 
-これに異常検知に基づく隔離を組み合わせることは、CISSPドメイン4 および テクニカルペーパーシリーズ #008・#013 に沿いつつ、単一の中央集権的な権限に依存せずに横方向の移動を封じ込めます。
+これに異常検知に基づく隔離を組み合わせることは、CISSPドメイン4 および CySA学習ノート #008・#013 に沿いつつ、単一の中央集権的な権限に依存せずに横方向の移動を封じ込めます。

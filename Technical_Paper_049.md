@@ -1,4 +1,4 @@
-# Koki's Technical Paper #049
+# CySA Study Notes #049
 
 ## Cognitive Root Key — Ultimate Human-Anchored Trust Origin, Multi-Party Key Ceremony, and Threshold Cryptography
 
@@ -13,14 +13,14 @@ Structural Vulnerabilities of Individually-Held Root Keys:
 
 * **Single Point of Compromise or Loss**: A root key held or controlled entirely by one individual creates both a compromise risk if that person is coerced and an availability risk if that person becomes unreachable.
 * **Undetectable Unilateral Key Use**: Without a requirement for multiple parties to act together, a single compromised custodian could use the root key without any independent check on that action.
-* **Biometric-Only Protection Limitations**: Protecting a root key with a single individual's biometric trait alone inherits the entropy and irrevocability limitations described in Technical Paper #042, without the additional safeguard multi-party control provides.
+* **Biometric-Only Protection Limitations**: Protecting a root key with a single individual's biometric trait alone inherits the entropy and irrevocability limitations described in CySA Study Notes #042, without the additional safeguard multi-party control provides.
 
 ### 2. Threshold Cryptography and Key Ceremony Foundation
 M-of-N Secret Sharing and Custodian Governance Principles:
 
 * **Shamir's Secret Sharing**: The root key is split into multiple shares using Shamir's Secret Sharing scheme, requiring a defined minimum number of shares (M of N) to reconstruct the original key, so no single share holder can act alone.
 * **Documented Key Ceremony Procedure**: Root-key generation and any reconstruction event follow a documented, witnessed key-ceremony procedure, consistent with industry practice for protecting root certificate authority keys.
-* **Alignment with Baseline Boundary Controls**: Key-ceremony facilities and procedures are reconciled with the physical and access controls defined in Technical Paper #027, keeping root-key protection consistent with the wider classification framework.
+* **Alignment with Baseline Boundary Controls**: Key-ceremony facilities and procedures are reconciled with the physical and access controls defined in CySA Study Notes #027, keeping root-key protection consistent with the wider classification framework.
 
 ### 3. Share Distribution and Reconstruction Sequence
 Share Generation, Custodian Distribution, and Verified Reconstruction:
@@ -42,7 +42,7 @@ A root key protected by one person's presence, biometric or otherwise, is only a
 Splitting control across custodians through threshold cryptography, consistent with CISSP Domain 3 and NIST SP 800-57, makes a root key resistant to coercion or loss of any one individual.
 
 ---
-# テクニカルペーパーシリーズ #049
+# CySA学習ノート #049
 
 ## コグニティブ・ルートキー — 究極の人間アンカー型信頼の起点、複数当事者による鍵儀式、およびしきい値暗号方式
 
@@ -57,14 +57,14 @@ Splitting control across custodians through threshold cryptography, consistent w
 
 * **侵害または喪失の単一障害点**: 一人の個人が完全に保有・管理するルート鍵は、その人物が強要された場合の侵害リスクと、その人物に連絡が取れなくなった場合の可用性リスクの両方を生み出します。
 * **検知できない単独での鍵使用**: 複数当事者が協働することを要求する仕組みがなければ、侵害された単独のカストディアンが独立したチェックなしにルート鍵を使用できてしまいます。
-* **生体情報のみによる保護の限界**: 単一個人の生体特徴のみでルート鍵を保護すると、複数当事者による統制が提供する追加の安全策を欠いたまま、テクニカルペーパーシリーズ #042 で述べたエントロピーと取り消し不可能性の限界を引き継いでしまいます。
+* **生体情報のみによる保護の限界**: 単一個人の生体特徴のみでルート鍵を保護すると、複数当事者による統制が提供する追加の安全策を欠いたまま、CySA学習ノート #042 で述べたエントロピーと取り消し不可能性の限界を引き継いでしまいます。
 
 ### 2. しきい値暗号方式と鍵儀式の基盤
 M-of-N秘密分散とカストディアンガバナンスの原則:
 
 * **シャミアの秘密分散法**: ルート鍵はシャミアの秘密分散法を用いて複数のシェアに分割され、元の鍵を再構成するには定義済みの最低限のシェア数（M of N）が必要となるため、単独のシェア保有者が単独で行動することはできません。
 * **文書化された鍵儀式の手順**: ルート鍵の生成および再構成イベントは、ルート認証局の鍵保護に関する業界実務と整合する、文書化され立会人のもとで行われる鍵儀式の手順に従います。
-* **ベースライン境界統制との整合**: 鍵儀式の施設と手順は、テクニカルペーパーシリーズ #027 で定義した物理・アクセス統制と突き合わされ、ルート鍵保護をより広い分類フレームワークと一貫させます。
+* **ベースライン境界統制との整合**: 鍵儀式の施設と手順は、CySA学習ノート #027 で定義した物理・アクセス統制と突き合わされ、ルート鍵保護をより広い分類フレームワークと一貫させます。
 
 ### 3. シェア配布と再構成の手順
 シェア生成・カストディアン配布・立会いのもとでの再構成:

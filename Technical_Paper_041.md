@@ -1,11 +1,11 @@
-# Koki's Technical Paper #041
+# CySA Study Notes #041
 
 ## Swarm Decoy Systems — Deceptive Threat Deflection, Active Cyber Deception Frameworks, and Automated Honeypot Topologies
 
 ### Summary Digest
 This paper defines a deception-based defense framework, aligned with CISSP Domain 7 and MITRE Engage, redirecting reconnaissance and exploitation attempts toward monitored decoys instead of production assets.
 
-Honeypot interactions are logged as verified threat intelligence, consistent with the SIEM correlation approach in Technical Paper #002, rather than treated as noise.
+Honeypot interactions are logged as verified threat intelligence, consistent with the SIEM correlation approach in CySA Study Notes #002, rather than treated as noise.
 
 ---
 ### 1. Static-Perimeter Exposure
@@ -25,14 +25,14 @@ Honeypot Design and Engagement Principles:
 ### 3. Decoy Deployment and Redirection Sequence
 Asset Placement, Traffic Redirection, and Containment:
 
-* **Decoy Asset Placement**: Simulated high-value assets are placed at ingress points and internal network segments, consistent with the boundary controls defined in Technical Paper #001, positioned where reconnaissance activity is likely to encounter them.
+* **Decoy Asset Placement**: Simulated high-value assets are placed at ingress points and internal network segments, consistent with the boundary controls defined in CySA Study Notes #001, positioned where reconnaissance activity is likely to encounter them.
 * **Automated Traffic Redirection**: Traffic matching known reconnaissance or exploitation patterns is redirected to the decoy environment in real time rather than reaching production systems.
 * **Isolated Interaction Logging**: Attacker interaction with the decoy is logged and contained within an isolated environment, generating threat-intelligence data without exposing genuine infrastructure.
 
 ### 4. Deception Program Governance and Intelligence Review
 Engagement Data Handling and Decoy Currency Review:
 
-* **Structured Intelligence Handoff**: Data captured from decoy interactions is processed through the same correlation and escalation approach defined in Technical Paper #002, rather than reviewed as a separate, disconnected data source.
+* **Structured Intelligence Handoff**: Data captured from decoy interactions is processed through the same correlation and escalation approach defined in CySA Study Notes #002, rather than reviewed as a separate, disconnected data source.
 * **Decoy Realism Maintenance**: Decoy configurations are updated on a defined cadence to remain consistent with current production patterns, since a decoy that grows visibly outdated loses its value as a plausible target.
 * **Continuous Engagement Outcome Auditing**: The rate at which decoys successfully divert or delay reconnaissance is tracked and reviewed to determine whether decoy placement or configuration needs adjustment.
 
@@ -42,14 +42,14 @@ A decoy only has value if an attacker cannot tell it apart from a real asset, so
 Structuring that upkeep around the MITRE Engage framework, consistent with CISSP Domain 7, turns deception into a maintained program rather than a one-time deployment.
 
 ---
-# テクニカルペーパーシリーズ #041
+# CySA学習ノート #041
 
 ## スウォーム・デコイ・システムズ — 欺瞞的な脅威誘導、能動的サイバー欺瞞フレームワーク、および自動化されたハニーポットトポロジ
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン7およびMITRE Engageに準拠した欺瞞ベースの防御フレームワークを定義し、偵察・悪用行為を本番資産ではなく監視対象のデコイシステムへとリダイレクトします。
 
-ハニーポットとのやり取りは、テクニカルペーパーシリーズ #002 で定義したSIEM相関分析アプローチと整合する形で、ノイズとして扱われるのではなく検証済みの脅威インテリジェンスとして記録されます。
+ハニーポットとのやり取りは、CySA学習ノート #002 で定義したSIEM相関分析アプローチと整合する形で、ノイズとして扱われるのではなく検証済みの脅威インテリジェンスとして記録されます。
 
 ---
 ### 1. 静的境界への露出
@@ -69,14 +69,14 @@ Structuring that upkeep around the MITRE Engage framework, consistent with CISSP
 ### 3. デコイ展開とリダイレクトの手順
 資産配置・トラフィックリダイレクト・封じ込め:
 
-* **デコイ資産の配置**: シミュレートされた高価値資産は、テクニカルペーパーシリーズ 001 で定義した境界統制と整合する形で、入力ポイントおよび内部ネットワークセグメントのうち、偵察活動が遭遇しやすい箇所に配置されます。
+* **デコイ資産の配置**: シミュレートされた高価値資産は、CySA学習ノート #001 で定義した境界統制と整合する形で、入力ポイントおよび内部ネットワークセグメントのうち、偵察活動が遭遇しやすい箇所に配置されます。
 * **自動化されたトラフィックリダイレクト**: 既知の偵察または悪用パターンに一致するトラフィックは、本番システムに到達するのではなくリアルタイムでデコイ環境へリダイレクトされます。
 * **隔離された対話のログ記録**: 攻撃者とデコイとのやり取りは隔離環境内で記録・封じ込められ、正規のインフラを露出させることなく脅威インテリジェンスデータを生成します。
 
 ### 4. 欺瞞プログラムのガバナンスとインテリジェンスレビュー
 エンゲージメントデータの取り扱いとデコイ鮮度のレビュー:
 
-* **構造化されたインテリジェンスの引き継ぎ**: デコイとのやり取りから取得されたデータは、切り離された別個のデータソースとしてレビューされるのではなく、テクニカルペーパーシリーズ #002 で定義したものと同一の相関分析・エスカレーションアプローチを通じて処理されます。
+* **構造化されたインテリジェンスの引き継ぎ**: デコイとのやり取りから取得されたデータは、切り離された別個のデータソースとしてレビューされるのではなく、CySA学習ノート #002 で定義したものと同一の相関分析・エスカレーションアプローチを通じて処理されます。
 * **デコイのリアリズム維持**: デコイの構成は、現行の本番パターンと整合し続けるよう定められた周期で更新されます。目に見えて古くなったデコイは、もっともらしい標的としての価値を失うためです。
 * **エンゲージメント成果の継続的監査**: デコイが偵察を successfully迂回または遅延させた割合は追跡・レビューされ、デコイの配置や構成の調整が必要かを判断します。
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #035
+# CySA Study Notes #035
 
 ## Zero Trust Life — Sovereignty Through Verification, Cryptographic Identity Assertion, and Context-Aware Ingestion Perimeters
 
@@ -20,7 +20,7 @@ SPIFFE/SPIRE Identity Issuance and Mutual Authentication:
 
 * **SPIFFE-Based Workload Identity**: Each service is issued a cryptographically verifiable identity document consistent with the SPIFFE (Secure Production Identity Framework For Everyone) standard, rather than being identified only by network address.
 * **Mutual TLS Between Services**: Service-to-service connections require both parties to present and verify a valid identity certificate, consistent with mutual TLS (mTLS), rather than authenticating only the server side of the connection.
-* **Alignment with Zero-Trust Session Verification**: Workload identity verification is reconciled with the continuous, per-request verification approach defined in Technical Paper #008, extending zero-trust principles from user sessions to service-to-service traffic.
+* **Alignment with Zero-Trust Session Verification**: Workload identity verification is reconciled with the continuous, per-request verification approach defined in CySA Study Notes #008, extending zero-trust principles from user sessions to service-to-service traffic.
 
 ### 3. Identity Issuance and Rotation Sequence
 Certificate Issuance, Short-Lived Rotation, and Verification:
@@ -32,7 +32,7 @@ Certificate Issuance, Short-Lived Rotation, and Verification:
 ### 4. Service Identity Governance and Segmentation
 Communication Policy and Certificate Lifecycle Review:
 
-* **Default-Deny Service Communication Policy**: Services are permitted to communicate only with explicitly authorized peers under a default-deny policy, consistent with the default-deny approach defined in Technical Paper #001.
+* **Default-Deny Service Communication Policy**: Services are permitted to communicate only with explicitly authorized peers under a default-deny policy, consistent with the default-deny approach defined in CySA Study Notes #001.
 * **Segmented Failure Domains**: Services are grouped into isolated segments so that a compromise of one service's identity does not automatically grant reach into unrelated segments.
 * **Continuous Certificate and Policy Auditing**: Issued identities and communication policies are reviewed on a defined cadence to revoke unused identities and correct overly broad communication permissions.
 
@@ -42,7 +42,7 @@ A service that trusts a caller based on network location, rather than a cryptogr
 Replacing network location with SPIFFE-based workload identity and mutual TLS, per CISSP Domain 4 and NIST SP 800-207, extends zero-trust verification to service-to-service traffic.
 
 ---
-# テクニカルペーパーシリーズ #035
+# CySA学習ノート #035
 
 ## ゼロトラスト・ライフ — 検証による主権確立、暗号学的アイデンティティアサーション、およびコンテキスト認識型データ取込境界
 
@@ -64,7 +64,7 @@ SPIFFE/SPIREによるアイデンティティ発行と相互認証:
 
 * **SPIFFEに基づくワークロードアイデンティティ**: 各サービスには、ネットワークアドレスのみで識別されるのではなく、SPIFFE（Secure Production Identity Framework For Everyone）標準に準拠した暗号学的に検証可能なアイデンティティ文書が発行されます。
 * **サービス間の相互TLS**: サービス間通信では、接続の一方のみを認証するのではなく、相互TLS（mTLS）に準拠して双方が有効なアイデンティティ証明書を提示・検証することが求められます。
-* **ゼロトラストのセッション検証との整合**: ワークロードアイデンティティ検証を テクニカルペーパーシリーズ #008 で定義した継続的なリクエスト単位の検証アプローチと突き合わせ、ゼロトラストの原則をユーザーセッションからサービス間通信にまで拡張します。
+* **ゼロトラストのセッション検証との整合**: ワークロードアイデンティティ検証を CySA学習ノート #008 で定義した継続的なリクエスト単位の検証アプローチと突き合わせ、ゼロトラストの原則をユーザーセッションからサービス間通信にまで拡張します。
 
 ### 3. アイデンティティ発行とローテーションの手順
 証明書発行・短命ローテーション・検証:
@@ -76,7 +76,7 @@ SPIFFE/SPIREによるアイデンティティ発行と相互認証:
 ### 4. サービスアイデンティティのガバナンスとセグメント化
 通信ポリシーと証明書ライフサイクルのレビュー:
 
-* **デフォルト拒否型のサービス通信ポリシー**: サービスは、テクニカルペーパーシリーズ #001 で定義したデフォルト拒否アプローチと整合する形で、明示的に許可された通信相手とのみ通信を許されます。
+* **デフォルト拒否型のサービス通信ポリシー**: サービスは、CySA学習ノート #001 で定義したデフォルト拒否アプローチと整合する形で、明示的に許可された通信相手とのみ通信を許されます。
 * **セグメント化された障害ドメイン**: サービスは隔離されたセグメントにグループ化され、あるサービスのアイデンティティが侵害されても、無関係なセグメントへの到達が自動的に許されることはありません。
 * **証明書とポリシーの継続的監査**: 発行済みのアイデンティティと通信ポリシーは定められた周期でレビューされ、未使用のアイデンティティを失効させ、過度に広範な通信許可を是正します。
 

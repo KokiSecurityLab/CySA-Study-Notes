@@ -1,4 +1,4 @@
-# Koki's Technical Paper #019
+# CySA Study Notes #019
 
 ## AI: Ally or Adversary? — Information Integrity and AI Ethics, Synthetic Content Disclosure, and Overreliance Mitigation
 
@@ -20,13 +20,13 @@ Disclosure Standards and Verification Principles:
 
 * **Synthetic Content Labeling**: AI-generated content intended for public distribution is labeled as such, consistent with the transparency obligations described in EU AI Act Article 50.
 * **Content Provenance Credentials**: Where feasible, AI-generated media is tagged with content credentials, such as those defined by the Coalition for Content Provenance and Authenticity (C2PA), to preserve a verifiable record of its origin.
-* **Alignment with Source-Verification Controls**: Information-integrity checks are reconciled with the source-provenance verification approach defined in Technical Paper #011, keeping AI-content review consistent with the wider data-integrity architecture.
+* **Alignment with Source-Verification Controls**: Information-integrity checks are reconciled with the source-provenance verification approach defined in CySA Study Notes #011, keeping AI-content review consistent with the wider data-integrity architecture.
 
 ### 3. Content Tagging and Pre-Publication Review
 Review and Disclosure Workflow:
 
 * **Generation-Time Tagging**: Content produced by an AI system is tagged with its generation source and confidence indicators at the point of creation, before any human review step.
-* **Human Review Prior to Publication**: AI-generated content intended for external audiences is reviewed by a designated human reviewer before publication, consistent with the escalation approach defined in Technical Paper #018.
+* **Human Review Prior to Publication**: AI-generated content intended for external audiences is reviewed by a designated human reviewer before publication, consistent with the escalation approach defined in CySA Study Notes #018.
 * **Disclosure Application**: Approved content is published with the required synthetic-content disclosure applied, and the review decision is logged for later audit.
 
 ### 4. Advisory Status and Publication Separation
@@ -42,7 +42,7 @@ An AI system's usefulness for detecting misinformation does not offset the risk 
 Disclosure requirements under EU AI Act Article 50, combined with human review before publication, keep that distinction visible rather than left to guess.
 
 ---
-# テクニカルペーパーシリーズ #019
+# CySA学習ノート #019
 
 ## AI：味方か、それとも敵か？ — 情報の完全性とAI倫理、合成コンテンツの開示、および過信リスクの緩和
 
@@ -64,13 +64,13 @@ Disclosure requirements under EU AI Act Article 50, combined with human review b
 
 * **合成コンテンツのラベル付け**: 公開配布を意図したAI生成コンテンツには、EU AI法第50条が定める透明性義務に沿ってその旨のラベルを付与します。
 * **コンテンツの出自証明**: 可能な場合、AI生成メディアにはCoalition for Content Provenance and Authenticity（C2PA）が定めるようなコンテンツ来歴情報を付与し、発信元の検証可能な記録を保持します。
-* **ソース検証統制との整合**: 情報完全性のチェックを、テクニカルペーパーシリーズ #011 で定義したソース出自検証アプローチと突き合わせ、AIコンテンツのレビューをより広いデータ完全性アーキテクチャと一貫させます。
+* **ソース検証統制との整合**: 情報完全性のチェックを、CySA学習ノート #011 で定義したソース出自検証アプローチと突き合わせ、AIコンテンツのレビューをより広いデータ完全性アーキテクチャと一貫させます。
 
 ### 3. コンテンツのタグ付けと公開前レビュー
 レビューと開示のワークフロー:
 
 * **生成時点でのタグ付け**: AIシステムが生成したコンテンツには、人間によるレビュー工程の前に、生成元と信頼度指標のタグが付与されます。
-* **公開前の人的レビュー**: 外部向けのAI生成コンテンツは、公開前に指定されたレビュー担当者によるレビューを受けます。これは テクニカルペーパーシリーズ #018 で定義したエスカレーションの考え方と整合します。
+* **公開前の人的レビュー**: 外部向けのAI生成コンテンツは、公開前に指定されたレビュー担当者によるレビューを受けます。これは CySA学習ノート #018 で定義したエスカレーションの考え方と整合します。
 * **開示の適用**: 承認済みのコンテンツは必要な合成コンテンツ開示を付与された上で公開され、レビュー判断は後の監査のために記録されます。
 
 ### 4. 参考情報としての位置づけと公開承認の分離

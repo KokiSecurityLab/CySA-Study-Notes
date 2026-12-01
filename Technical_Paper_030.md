@@ -1,4 +1,4 @@
-# Koki's Technical Paper #030
+# CySA Study Notes #030
 
 ## Access Control — Implementing Least Privilege in Life, Identity and Access Management, and Ingestion Governance
 
@@ -25,15 +25,15 @@ Role Definitions and Attribute-Based Refinement:
 ### 3. Access List and Session Control Sequence
 ACL Configuration, Request Evaluation, and Isolation:
 
-* **Access Control List Configuration**: Permitted roles and their associated permissions are compiled into access control lists, consistent with the baseline boundary controls defined in Technical Paper #001.
+* **Access Control List Configuration**: Permitted roles and their associated permissions are compiled into access control lists, consistent with the baseline boundary controls defined in CySA Study Notes #001.
 * **Per-Request Authorization Evaluation**: Each incoming request is evaluated against the applicable role and attribute policy before access is granted, rather than relying on a single session-level check.
-* **Endpoint Segregation and Air-Gapping**: Internal administrative logs are structurally separated from externally facing endpoints, consistent with the human-oversight boundaries defined in Technical Paper #018.
+* **Endpoint Segregation and Air-Gapping**: Internal administrative logs are structurally separated from externally facing endpoints, consistent with the human-oversight boundaries defined in CySA Study Notes #018.
 
 ### 4. Session Governance and Revocation Review
 Token Lifecycle and Continuous Policy Auditing:
 
 * **Automated Session Token Revocation**: Access tokens are automatically invalidated when an anomaly is detected or a defined session duration expires, rather than remaining valid indefinitely once issued.
-* **Migration from Static to Continuous Checks**: Access enforcement moves from a single point-in-time grant toward inline validation at each request, consistent with the continuous-verification approach defined in Technical Paper #008.
+* **Migration from Static to Continuous Checks**: Access enforcement moves from a single point-in-time grant toward inline validation at each request, consistent with the continuous-verification approach defined in CySA Study Notes #008.
 * **Continuous RBAC and ACL Auditing**: Role definitions and access control lists are reviewed on a defined cadence to identify permissions that no longer match a role's actual current responsibilities.
 
 ### 5. Conclusion
@@ -42,7 +42,7 @@ An access-control model only works if roles stay current, since a role that no l
 Reviewing RBAC assignments and access lists on a defined schedule, per CISSP Domain 5 and NIST SP 800-53, keeps least privilege from eroding over time.
 
 ---
-# テクニカルペーパーシリーズ #030
+# CySA学習ノート #030
 
 ## アクセス制御 — 最小権限原則の実装、アイデンティティ・アクセス管理、およびデータ取込統制ガバナンス
 
@@ -69,15 +69,15 @@ Reviewing RBAC assignments and access lists on a defined schedule, per CISSP Dom
 ### 3. アクセスリストとセッション制御の手順
 ACL設定・リクエスト評価・隔離:
 
-* **アクセス制御リストの設定**: 許可されたロールとそれに紐づく権限は、テクニカルペーパーシリーズ #001 で定義したベースライン境界統制と整合する形でアクセス制御リストへ集約されます。
+* **アクセス制御リストの設定**: 許可されたロールとそれに紐づく権限は、CySA学習ノート #001 で定義したベースライン境界統制と整合する形でアクセス制御リストへ集約されます。
 * **リクエスト単位での認可評価**: 着信する各リクエストは、単一のセッションレベルのチェックに頼るのではなく、アクセスが許可される前に該当するロールおよび属性ポリシーと照合されます。
-* **エンドポイントの分離とエアギャップ化**: 内部の管理ログは、テクニカルペーパーシリーズ #018 で定義した人的監視の境界と整合する形で、外部向けのエンドポイントから構造的に分離されます。
+* **エンドポイントの分離とエアギャップ化**: 内部の管理ログは、CySA学習ノート #018 で定義した人的監視の境界と整合する形で、外部向けのエンドポイントから構造的に分離されます。
 
 ### 4. セッションガバナンスと失効レビュー
 トークンのライフサイクルと継続的なポリシー監査:
 
 * **自動化されたセッショントークンの失効**: アクセストークンは、発行後に無期限で有効であり続けるのではなく、異常が検知された場合や定義済みのセッション期間が経過した場合に自動的に無効化されます。
-* **静的チェックから継続的チェックへの移行**: アクセス適用は、単一時点での許可からリクエストごとのインライン検証へと移行します。これは、テクニカルペーパーシリーズ #008 で定義した継続的検証アプローチと整合します。
+* **静的チェックから継続的チェックへの移行**: アクセス適用は、単一時点での許可からリクエストごとのインライン検証へと移行します。これは、CySA学習ノート #008 で定義した継続的検証アプローチと整合します。
 * **RBACおよびACLの継続的監査**: ロール定義とアクセス制御リストは定められた周期でレビューされ、そのロールの実際の現在の職責と一致しなくなった権限を特定します。
 
 ### 5. 結論

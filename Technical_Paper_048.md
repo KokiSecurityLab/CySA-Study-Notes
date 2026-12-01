@@ -1,11 +1,11 @@
-# Koki's Technical Paper #048
+# CySA Study Notes #048
 
 ## Deep-Space Firewalls — Decoupled Cross-Border Traffic Governance, Data Residency Enforcement, and Multi-Region Architecture Compliance
 
 ### Summary Digest
 This paper defines a multi-region traffic-governance architecture, aligned with CISSP Domain 1 and data-residency requirements such as GDPR Chapter V, enforcing where data may be processed and transferred.
 
-Deep packet inspection at each regional boundary verifies outbound traffic against residency policy, consistent with the filtering approach in Technical Paper #043.
+Deep packet inspection at each regional boundary verifies outbound traffic against residency policy, consistent with the filtering approach in CySA Study Notes #043.
 
 ---
 ### 1. Unenforced Residency Policy Risk
@@ -19,8 +19,8 @@ Structural Vulnerabilities of Undifferentiated Cross-Region Traffic:
 Cross-Border Compliance and Deep Packet Inspection Principles:
 
 * **Mapped Residency Requirements by Region**: Applicable data-residency and cross-border transfer requirements, such as those under GDPR Chapter V, are mapped to each deployment region to establish a concrete technical policy rather than a general compliance statement.
-* **Deep Packet Inspection at Regional Boundaries**: Outbound traffic crossing a regional boundary is inspected against the mapped residency policy, consistent with the filtering approach defined in Technical Paper #043, before it is permitted to leave the region.
-* **Alignment with Continuous Authorization Controls**: Regional traffic-governance rules are reconciled with the continuous authorization approach defined in Technical Paper #030, keeping data-residency enforcement consistent with the wider access-control architecture.
+* **Deep Packet Inspection at Regional Boundaries**: Outbound traffic crossing a regional boundary is inspected against the mapped residency policy, consistent with the filtering approach defined in CySA Study Notes #043, before it is permitted to leave the region.
+* **Alignment with Continuous Authorization Controls**: Regional traffic-governance rules are reconciled with the continuous authorization approach defined in CySA Study Notes #030, keeping data-residency enforcement consistent with the wider access-control architecture.
 
 ### 3. Regional Enforcement and Verification Sequence
 Policy Mapping, Boundary Inspection, and Drift Correction:
@@ -39,17 +39,17 @@ Policy Currency and Cross-Region Audit Review:
 ### 5. Conclusion
 A data-residency policy in a compliance document alone does not stop a cross-border transfer; only a technical control at the regional boundary does.
 
-Enforcing that boundary with deep packet inspection, consistent with CISSP Domain 1 and Technical Paper #043, turns a documented requirement into something infrastructure itself upholds.
+Enforcing that boundary with deep packet inspection, consistent with CISSP Domain 1 and CySA Study Notes #043, turns a documented requirement into something infrastructure itself upholds.
 
 ---
-# テクニカルペーパーシリーズ #048
+# CySA学習ノート #048
 
 ## ディープスペース・ファイアウォール — 分離型国境間トラフィック統治、データレジデンシーの適用、およびマルチリージョンアーキテクチャのコンプライアンス
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン1、およびGDPR第5章のようなデータレジデンシー要件に準拠したマルチリージョン型トラフィック統治アーキテクチャを定義し、データがどこで処理・転送され得るかを適用します。
 
-各リージョン境界でのディープパケットインスペクションは、テクニカルペーパーシリーズ #043 のフィルタリングアプローチと整合し、発信トラフィックをレジデンシーポリシーと照合します。
+各リージョン境界でのディープパケットインスペクションは、CySA学習ノート #043 のフィルタリングアプローチと整合し、発信トラフィックをレジデンシーポリシーと照合します。
 
 ---
 ### 1. 未執行のレジデンシーポリシーリスク
@@ -63,8 +63,8 @@ Enforcing that boundary with deep packet inspection, consistent with CISSP Domai
 国境間コンプライアンスとディープパケットインスペクションの原則:
 
 * **リージョンごとにマッピングされたレジデンシー要件**: GDPR第5章に基づくものなど、適用されるデータレジデンシーおよび国境間転送要件は、一般的なコンプライアンス声明ではなく具体的な技術ポリシーを確立するため、各デプロイリージョンにマッピングされます。
-* **リージョン境界でのディープパケットインスペクション**: リージョン境界を越えようとする発信トラフィックは、テクニカルペーパーシリーズ #043 で定義したフィルタリングアプローチと整合する形で、そのリージョンを離れることが許可される前にマッピングされたレジデンシーポリシーと照合して検査されます。
-* **継続的認可統制との整合**: リージョンのトラフィック統治ルールは、テクニカルペーパーシリーズ #030 で定義した継続的認可アプローチと突き合わされ、データレジデンシーの適用をより広いアクセス制御アーキテクチャと一貫させます。
+* **リージョン境界でのディープパケットインスペクション**: リージョン境界を越えようとする発信トラフィックは、CySA学習ノート #043 で定義したフィルタリングアプローチと整合する形で、そのリージョンを離れることが許可される前にマッピングされたレジデンシーポリシーと照合して検査されます。
+* **継続的認可統制との整合**: リージョンのトラフィック統治ルールは、CySA学習ノート #030 で定義した継続的認可アプローチと突き合わされ、データレジデンシーの適用をより広いアクセス制御アーキテクチャと一貫させます。
 
 ### 3. リージョン適用と検証の手順
 ポリシーマッピング・境界検査・ドリフト是正:
@@ -83,4 +83,4 @@ Enforcing that boundary with deep packet inspection, consistent with CISSP Domai
 ### 5. 結論
 コンプライアンス文書上のデータレジデンシーポリシーだけでは、国境を越えたデータ転送を実際に止めることはできません。それを止められるのは、リージョン境界における技術的統制だけです。
 
-その境界をディープパケットインスペクションで適用することは、CISSPドメイン1および テクニカルペーパーシリーズ #043 のアプローチに沿いつつ、文書化された要件をインフラ自体が遵守するものへと変えます。
+その境界をディープパケットインスペクションで適用することは、CISSPドメイン1および CySA学習ノート #043 のアプローチに沿いつつ、文書化された要件をインフラ自体が遵守するものへと変えます。

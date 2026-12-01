@@ -1,4 +1,4 @@
-# Koki's Technical Paper #015
+# CySA Study Notes #015
 
 ## Autonomous Protocol — Independent Logic Validation, Ingress Command Sanitization, and Decentralized Access Control Governance
 
@@ -20,14 +20,14 @@ Allow-List Verification and Code-Signing Principles:
 
 * **Command Allow-Listing**: Only commands matching a predefined, reviewed allow-list are eligible for execution, reducing the set of possible actions available to an attacker who bypasses perimeter controls.
 * **Digital Signature Verification**: Scripts and commands are verified against a digital signature before execution, consistent with code-signing practices such as those used in CI/CD pipeline security and OS-level execution controls.
-* **Alignment with Baseline Boundary Controls**: Command-validation rules are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping ingress filtering consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Command-validation rules are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping ingress filtering consistent with the wider security architecture.
 
 ### 3. Signature Configuration and Real-Time Matching
 Tactical Input Rejection and Signature Verification:
 
 * **Allow-List and Signature Configuration**: An allow-list of approved commands and their associated digital signatures is compiled and maintained as the reference for all subsequent verification.
 * **Real-Time Signature Matching**: Incoming instructions are checked against the allow-list and signature database in real time, before any command is passed to internal processing logic.
-* **Automated Rejection and Logging**: Instructions that fail allow-list or signature verification are rejected and logged for correlation with related security events (see Technical Paper #002 for SIEM integration).
+* **Automated Rejection and Logging**: Instructions that fail allow-list or signature verification are rejected and logged for correlation with related security events (see CySA Study Notes #002 for SIEM integration).
 
 ### 4. Multi-Point Authorization Enforcement
 Distributed Authorization and Command Review:
@@ -42,7 +42,7 @@ An allow-list only provides protection if it is actually smaller than the set of
 Pairing that allow-list with digital signature verification, consistent with OWASP Top 10 and CISSP Domain 1, closes the gap session-metadata-only trust would otherwise leave open.
 
 ---
-# テクニカルペーパーシリーズ #015
+# CySA学習ノート #015
 
 ## 自律型プロトコル — 独立した論理検証、入力コマンドのサニタイズ、および分散型アクセス制御ガバナンス
 
@@ -64,14 +64,14 @@ Pairing that allow-list with digital signature verification, consistent with OWA
 
 * **コマンドのアローリスト化**: 事前に定義・レビューされたアローリストに一致するコマンドのみが実行対象となり、境界統制を回避した攻撃者が取り得る行動の範囲を狭めます。
 * **デジタル署名の検証**: スクリプトやコマンドは実行前にデジタル署名と照合されます。これはCI/CDパイプラインのセキュリティやOSレベルの実行制御で用いられているコード署名の実務と整合します。
-* **ベースライン境界統制との整合**: コマンド検証のルールを テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、入力フィルタリングをより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: コマンド検証のルールを CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、入力フィルタリングをより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. 署名設定とリアルタイム照合
 戦術的な入力拒否と署名検証:
 
 * **アローリストと署名の設定**: 承認済みコマンドとそれに対応するデジタル署名のアローリストを作成・維持し、以降のすべての検証における参照元とします。
 * **リアルタイムの署名照合**: 着信する命令はアローリストおよび署名データベースとリアルタイムで照合され、内部処理ロジックへ渡される前に検証されます。
-* **自動拒否とログ記録**: アローリストまたは署名検証に失敗した命令は拒否・記録され、関連するセキュリティイベントとの相関分析に用いられます（SIEM連携の詳細は テクニカルペーパーシリーズ #002 を参照）。
+* **自動拒否とログ記録**: アローリストまたは署名検証に失敗した命令は拒否・記録され、関連するセキュリティイベントとの相関分析に用いられます（SIEM連携の詳細は CySA学習ノート #002 を参照）。
 
 ### 4. 複数地点での認可適用
 分散型認可とコマンドレビュー:

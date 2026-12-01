@@ -1,11 +1,11 @@
-# Koki's Technical Paper #026
+# CySA Study Notes #026
 
 ## The AI Sanctuary — Data Provenance Integrity, Supply Chain Risk Management, and Data Poisoning Mitigation Frameworks
 
 ### Summary Digest
 This paper defines an ML supply-chain integrity framework, aligned with CISSP Domain 8, NIST SP 800-218, and the SLSA provenance framework, verifying training-data origin before ingestion.
 
-Cryptographic hashing and source authentication, consistent with the baseline approach in Technical Paper #001, reject unverified or altered data before it reaches the pipeline.
+Cryptographic hashing and source authentication, consistent with the baseline approach in CySA Study Notes #001, reject unverified or altered data before it reaches the pipeline.
 
 ---
 ### 1. Training-Data Ingestion Risk
@@ -19,13 +19,13 @@ Structural Vulnerabilities of Unverified Pipeline Inputs:
 Source Authentication and Build Provenance Standards:
 
 * **Cryptographic Source Verification**: Data ingestion is restricted to authenticated repositories, and each accepted dataset is mapped to a recorded, verifiable point of origin.
-* **File-Integrity Hashing at Ingestion**: Incoming data blocks are hashed and compared against expected values before integration, consistent with the file-integrity approach defined in Technical Paper #001.
+* **File-Integrity Hashing at Ingestion**: Incoming data blocks are hashed and compared against expected values before integration, consistent with the file-integrity approach defined in CySA Study Notes #001.
 * **SLSA-Aligned Build Provenance**: Model-build artifacts are accompanied by provenance attestations consistent with the Supply-chain Levels for Software Artifacts (SLSA) framework, documenting how and from what inputs each build was produced.
 
 ### 3. Ingestion Filtering and Attestation Sequence
 Verified-Source Selection, Scanning, and Registry Sync:
 
-* **Verified-Source Data Selection**: Training inputs are drawn only from datasets that pass source-verification checks defined in Technical Paper #011, rather than from unauthenticated external feeds.
+* **Verified-Source Data Selection**: Training inputs are drawn only from datasets that pass source-verification checks defined in CySA Study Notes #011, rather than from unauthenticated external feeds.
 * **Backdoor Pattern Scanning**: Trained models are evaluated against known backdoor-trigger patterns before deployment, flagging behavior consistent with documented data-poisoning outcomes for further review.
 * **Software Bill of Materials (SBOM) Synchronization**: Dependency and dataset provenance records are synchronized into a maintained SBOM, giving downstream teams a current record of what each model build actually contains.
 
@@ -42,14 +42,14 @@ A model is only as trustworthy as the data and dependencies used to build it, mo
 Aligning that record with SLSA and NIST SP 800-218, consistent with CISSP Domain 8, turns supply-chain risk into something that can actually be checked.
 
 ---
-# テクニカルペーパーシリーズ #026
+# CySA学習ノート #026
 
 ## AIサンクチュアリ — データプロベナンスの完全性、サプライチェーンリスク管理、およびデータポイズニング緩和フレームワーク
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン8、NIST SP 800-218、およびSLSA出自証明の枠組みに準拠した機械学習サプライチェーンの完全性フレームワークを定義し、学習データの発生元を取り込み前に検証します。
 
-暗号学的ハッシュとソース認証は、テクニカルペーパーシリーズ #001のベースラインの考え方と整合しつつ、未検証または改ざんされたデータがパイプラインに到達する前に拒否します。
+暗号学的ハッシュとソース認証は、CySA学習ノート #001のベースラインの考え方と整合しつつ、未検証または改ざんされたデータがパイプラインに到達する前に拒否します。
 
 ---
 ### 1. 学習データ取り込みリスク
@@ -63,13 +63,13 @@ Aligning that record with SLSA and NIST SP 800-218, consistent with CISSP Domain
 ソース認証とビルド出自証明の標準:
 
 * **暗号学的なソース検証**: データの取り込みは認証済みのリポジトリに限定され、受け入れられた各データセットは記録された検証可能な発生元に対応付けられます。
-* **取り込み時のファイル整合性ハッシュ**: 着信データブロックはハッシュ化され、統合される前に想定値と照合されます。これは、テクニカルペーパーシリーズ #001 で定義したファイル整合性のアプローチと整合します。
+* **取り込み時のファイル整合性ハッシュ**: 着信データブロックはハッシュ化され、統合される前に想定値と照合されます。これは、CySA学習ノート #001 で定義したファイル整合性のアプローチと整合します。
 * **SLSAに準拠したビルド出自証明**: モデルビルドの成果物には、Supply-chain Levels for Software Artifacts（SLSA）フレームワークに準拠した出自証明が付随し、各ビルドがどの入力からどのように生成されたかを文書化します。
 
 ### 3. 取り込みフィルタリングと出自証明の手順
 検証済みソースの選定・スキャン・レジストリ同期:
 
-* **検証済みソースからのデータ選定**: 学習入力は、未認証の外部フィードからではなく、テクニカルペーパーシリーズ #011 で定義したソース検証チェックを通過したデータセットのみから選定されます。
+* **検証済みソースからのデータ選定**: 学習入力は、未認証の外部フィードからではなく、CySA学習ノート #011 で定義したソース検証チェックを通過したデータセットのみから選定されます。
 * **バックドアパターンのスキャン**: 学習済みモデルは、デプロイ前に既知のバックドアトリガーパターンと照合され、文書化されたデータポイズニングの結果と整合する挙動を追加レビュー対象としてフラグ付けします。
 * **ソフトウェア部品構成表（SBOM）の同期**: 依存関係とデータセットの出自記録は維持管理されたSBOMへ同期され、下流のチームに各モデルビルドが実際に含む内容の最新の記録を提供します。
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #042
+# CySA Study Notes #042
 
 ## Cognitive Cryptography — Biometric-Derived Key Generation, Fuzzy Extractor Cryptosystems, and Template Protection Standards
 
@@ -20,7 +20,7 @@ Error-Tolerant Key Derivation and Cancelable Biometrics:
 
 * **Fuzzy Extractor Key Derivation**: A fuzzy extractor scheme, consistent with established biometric cryptosystem research, tolerates small variations in repeated biometric measurements while still reliably reproducing the same derived key.
 * **Cancelable Biometric Transforms**: The biometric trait is transformed before key derivation using a revocable, non-invertible transform, consistent with ISO/IEC 24745 biometric information protection, so a compromised transform can be revoked and reissued without discarding the underlying trait.
-* **Alignment with Continuous Authentication Signals**: Key-derivation inputs are drawn from the same behavioral-biometric baseline defined in Technical Paper #013, keeping the two systems consistent rather than maintaining separate, conflicting behavioral profiles.
+* **Alignment with Continuous Authentication Signals**: Key-derivation inputs are drawn from the same behavioral-biometric baseline defined in CySA Study Notes #013, keeping the two systems consistent rather than maintaining separate, conflicting behavioral profiles.
 
 ### 3. Enrollment and Derivation Sequence
 Baseline Enrollment, Transform Application, and Key Extraction:
@@ -42,7 +42,7 @@ A biometric trait is a poor password substitute because it cannot be changed, so
 Combining fuzzy extractors with cancelable biometrics, consistent with CISSP Domain 3 and ISO/IEC 24745, makes biometric-derived keys practical rather than a permanent liability once compromised.
 
 ---
-# テクニカルペーパーシリーズ #042
+# CySA学習ノート #042
 
 ## 認知暗号学 — 生体情報からの鍵導出、ファジーエクストラクタ暗号システム、およびテンプレート保護標準
 
@@ -64,7 +64,7 @@ Combining fuzzy extractors with cancelable biometrics, consistent with CISSP Dom
 
 * **ファジーエクストラクタによる鍵導出**: 確立された生体暗号システム研究と整合するファジーエクストラクタ方式は、繰り返される生体測定のわずかな変動を許容しつつ、同じ導出鍵を確実に再現します。
 * **キャンセラブル・バイオメトリクス変換**: 生体特徴は、鍵導出前にISO/IEC 24745の生体情報保護と整合する取り消し可能かつ非可逆な変換を経ており、変換が侵害されても元の特徴を破棄することなく取り消し・再発行できます。
-* **継続的認証の信号との整合**: 鍵導出の入力は、テクニカルペーパーシリーズ #013 で定義した行動生体ベースラインと同じものから取得され、別々の矛盾した行動プロファイルを維持するのではなく2つのシステムを整合させます。
+* **継続的認証の信号との整合**: 鍵導出の入力は、CySA学習ノート #013 で定義した行動生体ベースラインと同じものから取得され、別々の矛盾した行動プロファイルを維持するのではなく2つのシステムを整合させます。
 
 ### 3. 登録と導出の手順
 ベースライン登録・変換適用・鍵抽出:

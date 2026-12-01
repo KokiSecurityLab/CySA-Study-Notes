@@ -1,4 +1,4 @@
-# Koki's Technical Paper #029
+# CySA Study Notes #029
 
 ## Disaster Recovery — Re-Deploying the Sanctuary Anywhere, Portable Infrastructure Topology, and Data Restoration Metrics
 
@@ -20,13 +20,13 @@ Hot Site, Cold Site, and Infrastructure-as-Code Principles:
 
 * **Hot Site Readiness**: A hot site maintains a continuously running, synchronized replica of production infrastructure, enabling near-immediate failover consistent with an aggressive RTO.
 * **Cold Site Provisioning via IaC**: A cold site holds no pre-running infrastructure but can be provisioned on demand using Infrastructure as Code definitions, trading a longer RTO for lower ongoing cost.
-* **Alignment with Baseline Boundary Controls**: Recovery-site configuration is reconciled with the baseline boundary controls defined in Technical Paper #001, so that a redeployed environment inherits the same security posture as the original.
+* **Alignment with Baseline Boundary Controls**: Recovery-site configuration is reconciled with the baseline boundary controls defined in CySA Study Notes #001, so that a redeployed environment inherits the same security posture as the original.
 
 ### 3. Failover and Re-Provisioning Sequence
 Backup Isolation, Redeployment, and Verification Stages:
 
 * **Encrypted Backup Isolation**: Configuration data and system state backups are stored in an encrypted, geographically separate location, isolated from the risks affecting the primary site.
-* **IaC-Based Environment Redeployment**: The environment is redeployed to the designated recovery site using the same infrastructure-as-code definitions and deployment-approval process defined in Technical Paper #021, rather than manual reconstruction.
+* **IaC-Based Environment Redeployment**: The environment is redeployed to the designated recovery site using the same infrastructure-as-code definitions and deployment-approval process defined in CySA Study Notes #021, rather than manual reconstruction.
 * **Post-Migration Integrity Verification**: Following redeployment, configuration integrity is verified against the pre-disruption baseline before the recovery site is confirmed ready to handle production traffic.
 
 ### 4. Multi-Region Governance and Recovery Testing
@@ -42,7 +42,7 @@ A recovery site is only as useful as the last time its actual failover procedure
 Defining the environment through Infrastructure as Code, consistent with CISSP Domain 1 DRP principles, makes redeployment to a hot or cold site a repeatable procedure rather than an improvised one.
 
 ---
-# テクニカルペーパーシリーズ #029
+# CySA学習ノート #029
 
 ## ディザスタリカバリ — 聖域をどこへでも再展開する、ポータブルインフラトポロジ、およびデータ復旧指標
 
@@ -64,13 +64,13 @@ Defining the environment through Infrastructure as Code, consistent with CISSP D
 
 * **ホットサイトの即応性**: ホットサイトは本番インフラと同期した稼働中のレプリカを継続的に維持し、積極的なRTOと整合するほぼ即時のフェイルオーバーを可能にします。
 * **IaCによるコールドサイトのプロビジョニング**: コールドサイトは事前稼働中のインフラを持ちませんが、Infrastructure as Codeの定義を用いてオンデマンドでプロビジョニングでき、RTOを長くする代わりに運用コストを抑えます。
-* **ベースライン境界統制との整合**: 復旧サイトの構成をテクニカルペーパーシリーズ #001 で定義したベースライン境界統制と突き合わせ、再展開された環境が元の環境と同一のセキュリティ態勢を引き継ぐようにします。
+* **ベースライン境界統制との整合**: 復旧サイトの構成をCySA学習ノート #001 で定義したベースライン境界統制と突き合わせ、再展開された環境が元の環境と同一のセキュリティ態勢を引き継ぐようにします。
 
 ### 3. フェイルオーバーと再プロビジョニングの手順
 バックアップ隔離・再展開・検証の各段階:
 
 * **暗号化バックアップの隔離**: 構成データとシステム状態のバックアップは、暗号化され地理的に分離された場所に保管され、主拠点に影響するリスクから隔離されます。
-* **IaCに基づく環境の再展開**: 手作業での再構築ではなく、テクニカルペーパーシリーズ #021 で定義したものと同一のInfrastructure as Code定義とデプロイ承認プロセスを用いて、環境が指定復旧サイトへ再展開されます。
+* **IaCに基づく環境の再展開**: 手作業での再構築ではなく、CySA学習ノート #021 で定義したものと同一のInfrastructure as Code定義とデプロイ承認プロセスを用いて、環境が指定復旧サイトへ再展開されます。
 * **移行後の整合性検証**: 再展開後、復旧サイトが本番トラフィックの処理準備が整ったと確認される前に、構成の整合性が障害発生前のベースラインと照合されます。
 
 ### 4. マルチリージョンガバナンスと復旧テスト

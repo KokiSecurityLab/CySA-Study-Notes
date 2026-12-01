@@ -1,4 +1,4 @@
-# Koki's Technical Paper #013
+# CySA Study Notes #013
 
 ## The Silence Algorithm — Non-Verbal Strategic Analysis, Behavioral Biometrics, and Continuous Authentication
 
@@ -20,7 +20,7 @@ Behavioral Biometrics and Baseline Modeling:
 
 * **Keystroke and Mouse Dynamics**: Metrics such as typing rhythm, key-hold duration, and mouse movement patterns are recorded and compared against a user's established profile, consistent with behavioral-biometric approaches used in User and Entity Behavior Analytics (UEBA).
 * **Session Risk Scoring**: Interaction data is combined into a continuous risk score for the active session, rather than a single pass/fail decision made only at login.
-* **Alignment with Baseline Boundary Controls**: Behavioral-baseline configuration is reconciled with the baseline boundary controls defined in Technical Paper #001, keeping continuous-authentication protections consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Behavioral-baseline configuration is reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping continuous-authentication protections consistent with the wider security architecture.
 
 ### 3. Baseline Modeling and Step-Up Authentication
 Continuous Verification and Step-Up Authentication:
@@ -42,7 +42,7 @@ A stolen but technically valid credential still has to pass as the account's nor
 Keeping that behavioral check continuous, rather than confined to login, is what separates this approach from traditional single-point authentication under CISSP Domain 5.
 
 ---
-# テクニカルペーパーシリーズ #013
+# CySA学習ノート #013
 
 ## サイレンス・アルゴリズム — 非言語戦略分析、行動生体認証、および継続的認証
 
@@ -64,7 +64,7 @@ Keeping that behavioral check continuous, rather than confined to login, is what
 
 * **キーストロークとマウスのダイナミクス**: タイピングのリズム、キーを押している時間、マウスの動きのパターンといった指標を記録し、ユーザーごとに確立されたプロファイルと照合します。これはUEBA（User and Entity Behavior Analytics）で用いられる行動生体認証の手法と一致します。
 * **セッションリスクスコアリング**: 操作データはログイン時のみの合否判定ではなく、アクティブなセッション全体を通じた継続的なリスクスコアへと統合されます。
-* **ベースライン境界統制との整合**: 行動ベースラインの構成を テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、継続的認証の保護をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: 行動ベースラインの構成を CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、継続的認証の保護をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. ベースラインモデリングとステップアップ認証
 継続的検証とステップアップ認証:

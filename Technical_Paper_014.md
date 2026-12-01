@@ -1,4 +1,4 @@
-# Koki's Technical Paper #014
+# CySA Study Notes #014
 
 ## Multi-Dimensional Decoding — Multidimensional Visual Analysis, Network Topology Threat Hunting, and Obfuscated Payload Detection
 
@@ -20,7 +20,7 @@ Graph-Based Topology Mapping and Entropy-Based Obfuscation Detection:
 
 * **Graph-Based Dependency Mapping**: Infrastructure components and their dependencies are modeled as a graph rather than a flat list, allowing analysts to visualize multi-hop relationships and potential lateral-movement paths consistent with MITRE ATT&CK technique categories.
 * **Shannon Entropy Analysis**: Files and code sections with entropy values statistically consistent with packed or encrypted content are flagged for manual or automated malware analysis, a heuristic widely used in static malware detection.
-* **Alignment with Baseline Boundary Controls**: Topology and entropy-based findings are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping detection consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Topology and entropy-based findings are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping detection consistent with the wider security architecture.
 
 ### 3. Graph Construction and Entropy-Based Correlation
 Dependency Graph Rendering and Anomaly Correlation:
@@ -42,7 +42,7 @@ A dependency graph makes single points of failure visible in a way that a chrono
 Combining that graph view with entropy-based file screening, consistent with CISSP Domain 3 and MITRE ATT&CK-aligned analysis, gives threat hunters two independent signals instead of relying on either one alone.
 
 ---
-# テクニカルペーパーシリーズ #014
+# CySA学習ノート #014
 
 ## 多次元デコーディング — 多次元の視覚的分析、ネットワークトポロジによる脅威ハンティング、および難読化ペイロード検出
 
@@ -64,7 +64,7 @@ Combining that graph view with entropy-based file screening, consistent with CIS
 
 * **グラフベースの依存関係マッピング**: インフラのコンポーネントとその依存関係を平面的なリストではなくグラフとしてモデル化し、MITRE ATT&CKの技術カテゴリと整合する多段階の関係性や横方向移動の経路をアナリストが可視化できるようにします。
 * **シャノンエントロピー分析**: パックまたは暗号化されたコンテンツに統計的に一致するエントロピー値を持つファイルやコードセクションを、手動または自動のマルウェア分析対象としてフラグ付けします。これは静的マルウェア検知で広く用いられているヒューリスティックです。
-* **ベースライン境界統制との整合**: トポロジおよびエントロピーに基づく検知結果を テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、検知をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: トポロジおよびエントロピーに基づく検知結果を CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、検知をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. グラフ構築とエントロピーに基づく相関分析
 依存関係グラフの描画と異常の相関分析:

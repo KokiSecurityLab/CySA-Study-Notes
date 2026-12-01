@@ -1,4 +1,4 @@
-# Koki's Technical Paper #007
+# CySA Study Notes #007
 
 ## IPsec Architecture — Secure Tunnel Protocols, Encapsulating Security Payload, and Infrastructure Resilience Upgrades
 
@@ -20,7 +20,7 @@ Resilience Through Cryptographic Tunnel Integration:
 
 * **Signature-Based Traffic Filtering**: Verified historical intrusion patterns are stored as threat signatures within the gateway, allowing new traffic that matches past adversarial tactics to be flagged automatically.
 * **Encapsulating Security Payload (ESP) Implementation**: Strict packet-encapsulation rules separate the data payload from transport headers, limiting what internal metadata is observable to external monitoring.
-* **Alignment with Baseline Boundary Controls**: Tunnel configuration updates are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping cryptographic defenses consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Tunnel configuration updates are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping cryptographic defenses consistent with the wider security architecture.
 
 ### 3. Authentication and Integrity Verification for Tunnels
 Asynchronous Gateway Hardening and Authentication Strategies:
@@ -42,7 +42,7 @@ Encapsulating Security Payload and Authentication Header configurations give an 
 Deriving these configurations from documented connection-failure history, rather than generic defaults, keeps CISSP Domain 4 and CCSP-aligned tunnel hardening grounded in the environment's actual threat history.
 
 ---
-# テクニカルペーパーシリーズ #007
+# CySA学習ノート #007
 
 ## IPsecアーキテクチャ — 安全なトンネルプロトコル、カプセル化セキュリティペイロード、およびインフラレジリエンスの更新手順
 
@@ -64,7 +64,7 @@ Deriving these configurations from documented connection-failure history, rather
 
 * **シグネチャベースのトラフィックフィルタリング**: 検証済みの過去の侵入パターンをゲートウェイ内に脅威シグネチャとして保存し、過去の攻撃手口に一致する新規トラフィックを自動的に検出対象とします。
 * **カプセル化セキュリティペイロード（ESP）の実装**: データペイロードをトランスポートヘッダーから分離する厳格なパケットカプセル化ルールを適用し、外部の監視から観測可能な内部メタデータの範囲を制限します。
-* **ベースライン境界統制との整合**: トンネル構成の更新を テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、暗号による防御をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: トンネル構成の更新を CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、暗号による防御をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. トンネルにおける認証と整合性検証
 非同期ゲートウェイ強化と認証戦略:

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #011
+# CySA Study Notes #011
 
 ## Information Gravity — Logic-Based Anti-Misinformation, Source Provenance Verification, and Data Poisoning Detection
 
@@ -20,7 +20,7 @@ Source Corroboration and Provenance Verification Principles:
 
 * **Cross-Source Corroboration**: Information is treated as verified only when it is corroborated by multiple independent, previously authenticated sources, rather than being accepted from a single unverified input.
 * **Content Provenance Verification**: Cryptographic content-credential standards, such as those defined by the Coalition for Content Provenance and Authenticity (C2PA), are used to verify the origin and edit history of submitted media before it is trusted.
-* **Alignment with Baseline Boundary Controls**: Source-verification rules are reconciled with the baseline boundary controls defined in Technical Paper #001, keeping data-integrity protections consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Source-verification rules are reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping data-integrity protections consistent with the wider security architecture.
 
 ### 3. Source Authentication and Anomaly Screening
 Tactical Source Verification and Poisoning Detection:
@@ -42,7 +42,7 @@ Distinguishing verified from unverified content depends on corroboration and pro
 Applying C2PA-aligned provenance verification alongside CISSP Domain 2 data-integrity practices reduces the likelihood that fabricated or poisoned data reaches production systems undetected.
 
 ---
-# テクニカルペーパーシリーズ #011
+# CySA学習ノート #011
 
 ## 情報の重力 — 論理ベースの誤情報対策、ソース出自検証、およびデータポイズニング検出
 
@@ -64,7 +64,7 @@ Applying C2PA-aligned provenance verification alongside CISSP Domain 2 data-inte
 
 * **複数ソースによる裏付け**: 情報は単一の未検証な入力から受け入れるのではなく、複数の独立した、あらかじめ認証されたソースによって裏付けられて初めて検証済みとして扱われます。
 * **コンテンツの出自検証**: Coalition for Content Provenance and Authenticity（C2PA）が定めるような暗号学的なコンテンツ来歴標準を用いて、提出されたメディアの発信元と編集履歴を、信頼する前に検証します。
-* **ベースライン境界統制との整合**: ソース検証のルールを テクニカルペーパーシリーズ #001 で定義されたベースライン境界統制と突き合わせ、データ完全性の保護をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: ソース検証のルールを CySA学習ノート #001 で定義されたベースライン境界統制と突き合わせ、データ完全性の保護をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. ソース認証と異常スクリーニング
 戦術的ソース検証とポイズニング検出:

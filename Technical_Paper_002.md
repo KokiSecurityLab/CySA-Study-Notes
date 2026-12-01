@@ -1,4 +1,4 @@
-# Koki's Technical Paper #002
+# CySA Study Notes #002
 
 ## SIEM Concepts — Centralized Event Monitoring, Log Aggregation, and Security Governance
 
@@ -32,7 +32,7 @@ Resource Optimization and Failover Management:
 ### 4. Analytical Space Segregation
 Analytical Space Segregation and Ingestion Path Control:
 
-* **Preservation of Independent Analytical Space**: Log-management repositories are partitioned so that detection-baseline analysis and refinement can continue independently (see Technical Paper #001 for related baseline controls).
+* **Preservation of Independent Analytical Space**: Log-management repositories are partitioned so that detection-baseline analysis and refinement can continue independently (see CySA Study Notes #001 for related baseline controls).
 * **Rule-Bound Ingestion Pathing**: All incoming communications route through designated monitoring checkpoints, converting unstructured connection attempts into a controlled verification process.
 * **Perimeter Access Control Enforcement**: Administrative controls at the network boundary limit which external changes can affect monitoring-node configuration, reducing exposure to unplanned architectural changes.
 
@@ -42,7 +42,7 @@ Without centralization, event data scatters across sources faster than analysts 
 A dedicated SIEM layer, built on CISSP Domain 7 practice, keeps that correlation automated and keeps unconsolidated log volume from degrading the systems it is meant to protect.
 
 ---
-# テクニカルペーパーシリーズ #002
+# CySA学習ノート #002
 
 ## SIEMの概念 — 集中管理型イベント監視、ログ集約、およびセキュリティガバナンス
 
@@ -76,7 +76,7 @@ A dedicated SIEM layer, built on CISSP Domain 7 practice, keeps that correlation
 ### 4. 分析空間の分離
 分析空間の分離と入力経路の制御:
 
-* **独立した分析空間の保持**: ログ管理リポジトリを区画化し、検知ベースラインの分析と改善が独立して継続できるようにします（境界制御の詳細は テクニカルペーパーシリーズ #001 を参照）。
+* **独立した分析空間の保持**: ログ管理リポジトリを区画化し、検知ベースラインの分析と改善が独立して継続できるようにします（境界制御の詳細は CySA学習ノート #001 を参照）。
 * **規則に基づく入力経路の制御**: すべての着信通信を指定された監視チェックポイント経由に限定し、無秩序な接続要求を管理された検証プロセスへ変換します。
 * **境界アクセス制御の適用**: ネットワーク境界における管理者制御により、監視ノードの構成に影響し得る外部からの変更範囲を限定し、計画外のアーキテクチャ変更への露出を低減します。
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper #060
+# CySA Study Notes #060
 
 ## Security Baseline Tailoring — Control Scoping by Classification and Environment, NIST SP 800-53B Baseline Selection, and Compensating Control Justification
 
@@ -18,7 +18,7 @@ Structural Vulnerabilities of Untailored Control Baselines:
 ### 2. Baseline Selection and Tailoring Foundation
 NIST SP 800-53B Baselines and Compensating Control Principles:
 
-* **Classification-Driven Baseline Selection**: The applicable control baseline (low, moderate, or high impact) is selected based on the classification tier defined in Technical Paper #027, rather than applied uniformly across all systems.
+* **Classification-Driven Baseline Selection**: The applicable control baseline (low, moderate, or high impact) is selected based on the classification tier defined in CySA Study Notes #027, rather than applied uniformly across all systems.
 * **Scoping Guidance Application**: Controls not applicable to a given system's actual technology or environment, consistent with NIST SP 800-53B scoping guidance, are formally scoped out with documented justification rather than left ambiguous.
 * **Compensating Control Documentation**: Where a specified control cannot be implemented as written, an approved compensating control providing equivalent risk reduction is documented and justified.
 
@@ -42,7 +42,7 @@ A control baseline applied without tailoring wastes effort on low-risk systems o
 Scoping baselines to actual classification and environment, consistent with CISSP Domain 2 and NIST SP 800-53B, makes appropriate control something an auditor can verify rather than assume.
 
 ---
-# テクニカルペーパーシリーズ #060
+# CySA学習ノート #060
 
 ## セキュリティベースラインのテーラリング — 分類・環境に応じた統制の適用範囲決定、NIST SP 800-53Bベースライン選定、および代替統制の正当化
 
@@ -62,7 +62,7 @@ Scoping baselines to actual classification and environment, consistent with CISS
 ### 2. ベースライン選定とテーラリングの基盤
 NIST SP 800-53Bベースラインと代替統制の原則:
 
-* **分類に基づくベースライン選定**: 適用すべき統制ベースライン（低・中・高影響度）は、すべてのシステムに一律に適用されるのではなく、テクニカルペーパーシリーズ #027 で定義した分類ティアに基づいて選定されます。
+* **分類に基づくベースライン選定**: 適用すべき統制ベースライン（低・中・高影響度）は、すべてのシステムに一律に適用されるのではなく、CySA学習ノート #027 で定義した分類ティアに基づいて選定されます。
 * **適用範囲決定（スコーピング）ガイダンスの適用**: あるシステムの実際の技術や環境に該当しない統制は、曖昧なまま放置されるのではなく、NIST SP 800-53Bの適用範囲決定ガイダンスと整合する形で、文書化された正当性とともに正式に対象外とされます。
 * **代替統制の文書化**: 指定された統制を記載通りに実装できない場合、同等のリスク低減効果を提供する承認済みの代替統制が文書化・正当化されます。
 

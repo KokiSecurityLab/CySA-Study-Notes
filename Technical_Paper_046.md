@@ -1,4 +1,4 @@
-# Koki's Technical Paper #046
+# CySA Study Notes #046
 
 ## Orbital Link Hardening — Satellite Telemetry Encryption, CCSDS Space Data Link Security, and Anti-Jamming Frequency Hopping
 
@@ -20,13 +20,13 @@ Space Data Link Encryption and Anti-Jamming Principles:
 
 * **CCSDS Space Data Link Security Protocol**: Uplink and downlink traffic is encrypted and authenticated consistent with the CCSDS (Consultative Committee for Space Data Systems) Space Data Link Security Protocol, an internationally recognized standard for space communications.
 * **Frequency-Hopping Spread Spectrum**: Command and telemetry links use frequency-hopping spread-spectrum transmission, making sustained jamming of a single frequency substantially less effective against the overall link.
-* **Alignment with Ground-Segment Access Controls**: Ground-station access to command uplink capability is governed by the continuous authorization approach defined in Technical Paper #030, rather than relying on link encryption alone.
+* **Alignment with Ground-Segment Access Controls**: Ground-station access to command uplink capability is governed by the continuous authorization approach defined in CySA Study Notes #030, rather than relying on link encryption alone.
 
 ### 3. Command Authentication and Anomaly Sequence
 Uplink Verification, Telemetry Monitoring, and Isolation:
 
 * **Cryptographic Command Authentication**: Every uplink command is authenticated against the CCSDS security protocol keys before execution, rejecting commands that fail authentication regardless of apparent source.
-* **Continuous Downlink Telemetry Monitoring**: Telemetry integrity is monitored in real time, consistent with the integrity-verification approach defined in Technical Paper #001, flagging inconsistencies for review.
+* **Continuous Downlink Telemetry Monitoring**: Telemetry integrity is monitored in real time, consistent with the integrity-verification approach defined in CySA Study Notes #001, flagging inconsistencies for review.
 * **Isolation of a Compromised Ground Station**: A ground station exhibiting anomalous command patterns is isolated from uplink capability pending investigation, preventing it from issuing further commands to the satellite.
 
 ### 4. Space-Link Governance and Key Management
@@ -42,7 +42,7 @@ A satellite link is only as secure as its weakest ground-segment control, since 
 Applying CCSDS-standardized encryption and authentication, consistent with CISSP Domain 4, addresses that ground-to-orbit link directly rather than assuming distance alone provides protection.
 
 ---
-# テクニカルペーパーシリーズ #046
+# CySA学習ノート #046
 
 ## 軌道リンク強化 — 衛星テレメトリ暗号化、CCSDS宇宙データリンクセキュリティ、および周波数ホッピングによる妨害対策
 
@@ -64,13 +64,13 @@ Applying CCSDS-standardized encryption and authentication, consistent with CISSP
 
 * **CCSDS宇宙データリンクセキュリティプロトコル**: アップリンクおよびダウンリンクのトラフィックは、宇宙通信に関する国際的に認知された標準である**CCSDS（宇宙データシステム諮問委員会）宇宙データリンクセキュリティプロトコル**と整合する形で暗号化・認証されます。
 * **周波数ホッピング・スペクトラム拡散**: コマンドおよびテレメトリリンクは周波数ホッピング・スペクトラム拡散伝送を用いており、単一周波数への持続的な妨害をリンク全体に対して大幅に効果の低いものにします。
-* **地上セグメントアクセス制御との整合**: 地上局によるコマンドアップリンク能力へのアクセスは、リンク暗号化のみに依存するのではなく、テクニカルペーパーシリーズ #030 で定義した継続的認可アプローチによって統治されます。
+* **地上セグメントアクセス制御との整合**: 地上局によるコマンドアップリンク能力へのアクセスは、リンク暗号化のみに依存するのではなく、CySA学習ノート #030 で定義した継続的認可アプローチによって統治されます。
 
 ### 3. コマンド認証と異常検知の手順
 アップリンク検証・テレメトリ監視・隔離:
 
 * **暗号によるコマンド認証**: すべてのアップリンクコマンドは、実行前にCCSDSセキュリティプロトコルの鍵と照合して認証され、見かけ上の発信元にかかわらず認証に失敗したコマンドは拒否されます。
-* **継続的なダウンリンクテレメトリ監視**: テレメトリの整合性は、テクニカルペーパーシリーズ #001 で定義した整合性検証アプローチと整合する形でリアルタイムに監視され、不整合はレビュー対象としてフラグ付けされます。
+* **継続的なダウンリンクテレメトリ監視**: テレメトリの整合性は、CySA学習ノート #001 で定義した整合性検証アプローチと整合する形でリアルタイムに監視され、不整合はレビュー対象としてフラグ付けされます。
 * **侵害された地上局の隔離**: 異常なコマンドパターンを示す地上局は、調査を待つ間アップリンク能力から隔離され、衛星へのさらなるコマンド発行を防ぎます。
 
 ### 4. 宇宙リンクガバナンスと鍵管理

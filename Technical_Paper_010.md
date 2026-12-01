@@ -1,4 +1,4 @@
-# Koki's Technical Paper #010
+# CySA Study Notes #010
 
 ## Hacker Psychology — The Human Element in Defense, Social Engineering Countermeasures, and Security Awareness Training
 
@@ -42,7 +42,7 @@ Technical controls alone do not address attacks that succeed by manipulating a p
 Consistent phishing simulation, out-of-band verification procedures, and CISSP Domain 1-aligned awareness training reduce the likelihood that a social engineering attempt reaches a successful outcome.
 
 ---
-# テクニカルペーパーシリーズ #010
+# CySA学習ノート #010
 
 ## ハッカー心理学 — 人間要素と防御、ソーシャルエンジニアリング対策、およびセキュリティ意識向上教育
 

@@ -1,11 +1,11 @@
-# Koki's Technical Paper #063
+# CySA Study Notes #063
 
 ## Lattice Cryptography Architecture — Learning With Errors Problem Application, Module-LWE Parameter Selection, and Key Size Engineering Trade-offs
 
 ### Summary Digest
 This paper defines the mathematical basis for lattice cryptography, aligned with CISSP Domain 3, explaining why the Learning With Errors problem behind ML-KEM resists quantum attacks.
 
-Architects must account for larger key and ciphertext sizes than RSA or ECC, per Technical Paper #032, when integrating lattice algorithms into bandwidth-constrained systems.
+Architects must account for larger key and ciphertext sizes than RSA or ECC, per CySA Study Notes #032, when integrating lattice algorithms into bandwidth-constrained systems.
 
 ---
 ### 1. Parameter Misconfiguration Risk
@@ -20,7 +20,7 @@ Mathematical Basis and Standardized Parameter Principles:
 
 * **The Learning With Errors Problem**: Security rests on the computational difficulty of distinguishing noisy linear equations from random ones, a problem with no known efficient quantum algorithm, unlike the factoring and discrete-logarithm problems that Shor's algorithm breaks.
 * **Module-LWE Structuring**: Algorithms such as ML-KEM use the module-LWE variant, which introduces algebraic structure that improves efficiency while retaining a hardness reduction to the underlying LWE problem.
-* **NIST-Standardized Parameter Sets**: Lattice dimension and noise-distribution parameters follow the sets standardized by NIST in FIPS 203, consistent with the algorithm selection defined in Technical Paper #032, rather than custom-chosen values.
+* **NIST-Standardized Parameter Sets**: Lattice dimension and noise-distribution parameters follow the sets standardized by NIST in FIPS 203, consistent with the algorithm selection defined in CySA Study Notes #032, rather than custom-chosen values.
 
 ### 3. Integration and Validation Sequence
 Parameter Selection, Size Accommodation, and Side-Channel Testing:
@@ -39,17 +39,17 @@ Parameter Currency and Cryptanalytic Advance Monitoring:
 ### 5. Conclusion
 Lattice-based cryptography resists quantum attack because of the specific hardness of the underlying LWE problem, not because it is simply newer than RSA or ECC.
 
-Using NIST-standardized parameters and vetted implementations, consistent with CISSP Domain 3 and Technical Paper #032, keeps that theoretical resistance intact in actual deployed systems.
+Using NIST-standardized parameters and vetted implementations, consistent with CISSP Domain 3 and CySA Study Notes #032, keeps that theoretical resistance intact in actual deployed systems.
 
 ---
-# テクニカルペーパーシリーズ #063
+# CySA学習ノート #063
 
 ## 格子暗号アーキテクチャ — ラーニング・ウィズ・エラー問題の適用、Module-LWEパラメータ選定、および鍵サイズに関するエンジニアリング上のトレードオフ
 
 ### サマリー・ダイジェスト
 本論文は、CISSPドメイン3に準拠した格子暗号の数学的基盤を定義し、ML-KEMの基盤となるラーニング・ウィズ・エラー（LWE）問題がなぜ量子攻撃に耐性を持つのかを説明します。
 
-アーキテクトは、テクニカルペーパーシリーズ #032 と整合する形で、帯域幅の制約があるシステムに格子暗号アルゴリズムを統合する際、RSAやECCより大きな鍵・暗号文サイズを考慮する必要があります。
+アーキテクトは、CySA学習ノート #032 と整合する形で、帯域幅の制約があるシステムに格子暗号アルゴリズムを統合する際、RSAやECCより大きな鍵・暗号文サイズを考慮する必要があります。
 
 ---
 ### 1. パラメータ誤設定のリスク
@@ -64,7 +64,7 @@ Using NIST-standardized parameters and vetted implementations, consistent with C
 
 * **ラーニング・ウィズ・エラー問題**: セキュリティは、ノイズを含む線形方程式をランダムなものと区別することの計算上の困難性に基づいています。これは、ショアのアルゴリズムが破る素因数分解や離散対数問題とは異なり、既知の効率的な量子アルゴリズムが存在しない問題です。
 * **Module-LWEによる構造化**: ML-KEMなどのアルゴリズムはmodule-LWE変種を用いており、基盤となるLWE問題への困難性の帰着を維持しながら効率を向上させる代数的構造を導入しています。
-* **NIST標準化パラメータセット**: 格子次元とノイズ分布パラメータは、独自に選定された値ではなく、テクニカルペーパーシリーズ #032 で定義したアルゴリズム選定と整合する形で、NISTがFIPS 203で標準化したセットに従います。
+* **NIST標準化パラメータセット**: 格子次元とノイズ分布パラメータは、独自に選定された値ではなく、CySA学習ノート #032 で定義したアルゴリズム選定と整合する形で、NISTがFIPS 203で標準化したセットに従います。
 
 ### 3. 統合と検証の手順
 パラメータ選定・サイズ対応・サイドチャネルテスト:
@@ -83,4 +83,4 @@ Using NIST-standardized parameters and vetted implementations, consistent with C
 ### 5. 結論
 格子暗号が量子攻撃に耐性を持つのは、単にRSAやECCより新しいからではなく、基盤となるLWE問題の特有の困難性によるものです。
 
-NIST標準化済みのパラメータと十分に検証された実装を用いることは、CISSPドメイン3および テクニカルペーパーシリーズ #032 に沿いつつ、実際に運用されるシステムにおいてもその理論的な耐性を維持します。
+NIST標準化済みのパラメータと十分に検証された実装を用いることは、CISSPドメイン3および CySA学習ノート #032 に沿いつつ、実際に運用されるシステムにおいてもその理論的な耐性を維持します。

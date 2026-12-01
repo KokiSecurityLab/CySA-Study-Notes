@@ -1,4 +1,4 @@
-# Koki's Technical Paper #051
+# CySA Study Notes #051
 
 ## Security Governance — Policy Frameworks and Risk Metrics, Governance Infrastructure Engineering, and Quantitative Risk Analysis
 
@@ -42,7 +42,7 @@ A policy hierarchy only functions as governance if someone with accountability a
 Pairing that structure with quantitative risk metrics such as ALE, consistent with CISSP Domain 1, gives executives a comparable basis for risk decisions instead of a qualitative impression.
 
 ---
-# テクニカルペーパーシリーズ #051
+# CySA学習ノート #051
 
 ## セキュリティガバナンス — ポリシーフレームワークとリスク指標、ガバナンス基盤エンジニアリング、および定量的リスク分析
 

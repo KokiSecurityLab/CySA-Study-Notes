@@ -1,4 +1,4 @@
-# Koki's Technical Paper #061
+# CySA Study Notes #061
 
 ## Secure Design Principles — Saltzer and Schroeder Framework Application, Defense in Depth Architecture, and Fail-Safe Default Configuration
 
@@ -19,15 +19,15 @@ Structural Vulnerabilities of Ad Hoc Architecture Review:
 Saltzer and Schroeder Principle Definitions:
 
 * **Fail-Safe Defaults and Complete Mediation**: Access decisions default to denial absent explicit permission, and every access request is checked against current authorization rather than relying on a cached prior decision.
-* **Least Privilege and Least Common Mechanism**: Each component operates with only the access it requires, consistent with the least-privilege approach defined in Technical Paper #030, and shared mechanisms between components are minimized to reduce cross-component compromise paths.
+* **Least Privilege and Least Common Mechanism**: Each component operates with only the access it requires, consistent with the least-privilege approach defined in CySA Study Notes #030, and shared mechanisms between components are minimized to reduce cross-component compromise paths.
 * **Open Design and Psychological Acceptability**: Security depends on protecting keys and credentials rather than on the secrecy of the design itself, and controls are designed to be usable enough that legitimate users do not routinely circumvent them.
 
 ### 3. Principle-Based Review Sequence
 Architecture Mapping, Principle Checking, and Finding Documentation:
 
-* **Architecture Diagramming**: The system architecture is diagrammed showing components, trust boundaries, and access paths, consistent with the data flow diagramming approach defined in Technical Paper #055.
+* **Architecture Diagramming**: The system architecture is diagrammed showing components, trust boundaries, and access paths, consistent with the data flow diagramming approach defined in CySA Study Notes #055.
 * **Principle-by-Principle Evaluation**: Each Saltzer and Schroeder principle is evaluated against the diagrammed architecture in turn, documenting where the design satisfies or violates each one.
-* **Finding Remediation Planning**: Identified violations are documented as findings with a proposed remediation, prioritized consistent with the risk-scoring approach defined in Technical Paper #052.
+* **Finding Remediation Planning**: Identified violations are documented as findings with a proposed remediation, prioritized consistent with the risk-scoring approach defined in CySA Study Notes #052.
 
 ### 4. Design Review Governance and Recurrence Auditing
 Review Cadence and Principle-Violation Recurrence Tracking:
@@ -42,7 +42,7 @@ Secure architecture is not a single property a system either has or lacks; it is
 Applying the Saltzer and Schroeder framework systematically, consistent with CISSP Domain 3, turns "is this design secure" into a checklist someone can actually complete.
 
 ---
-# テクニカルペーパーシリーズ #061
+# CySA学習ノート #061
 
 ## セキュア設計原則 — サルツァー＝シュローダーの枠組みの適用、多層防御アーキテクチャ、およびフェイルセーフなデフォルト構成
 
@@ -63,15 +63,15 @@ Applying the Saltzer and Schroeder framework systematically, consistent with CIS
 サルツァー＝シュローダーの原則定義:
 
 * **フェイルセーフなデフォルトと完全な仲介**: アクセス判断は明示的な許可がない限り既定で拒否となり、キャッシュされた過去の判断に頼るのではなく、すべてのアクセス要求が現在の認可状態と照合されます。
-* **最小権限と最小共通機構**: 各コンポーネントは、テクニカルペーパーシリーズ #030 で定義した最小権限アプローチと整合する形で必要な範囲のアクセスのみで動作し、コンポーネント間で共有される機構は、コンポーネントをまたぐ侵害経路を減らすため最小限に抑えられます。
+* **最小権限と最小共通機構**: 各コンポーネントは、CySA学習ノート #030 で定義した最小権限アプローチと整合する形で必要な範囲のアクセスのみで動作し、コンポーネント間で共有される機構は、コンポーネントをまたぐ侵害経路を減らすため最小限に抑えられます。
 * **オープンな設計と心理的受容性**: セキュリティは設計自体の秘匿性ではなく鍵と資格情報の保護に依存し、統制は正規のユーザーが日常的にそれを回避しようとしない程度に使いやすく設計されます。
 
 ### 3. 原則に基づくレビューの手順
 アーキテクチャマッピング・原則の確認・所見の文書化:
 
-* **アーキテクチャの図式化**: テクニカルペーパーシリーズ #055 で定義したデータフロー図作成アプローチと整合する形で、システムアーキテクチャはコンポーネント、信頼境界、アクセス経路を示す形で図式化されます。
+* **アーキテクチャの図式化**: CySA学習ノート #055 で定義したデータフロー図作成アプローチと整合する形で、システムアーキテクチャはコンポーネント、信頼境界、アクセス経路を示す形で図式化されます。
 * **原則ごとの評価**: サルツァー＝シュローダーの各原則が図式化されたアーキテクチャに対して順に評価され、設計がどの原則を満たし、どの原則に違反しているかが文書化されます。
-* **所見の是正計画**: 特定された違反は、提案された是正策とともに所見として文書化され、テクニカルペーパーシリーズ #052で定義したリスクスコアリングアプローチと整合する形で優先順位付けされます。
+* **所見の是正計画**: 特定された違反は、提案された是正策とともに所見として文書化され、CySA学習ノート #052で定義したリスクスコアリングアプローチと整合する形で優先順位付けされます。
 
 ### 4. 設計レビューガバナンスと再発監査
 レビュー頻度と原則違反の再発追跡:

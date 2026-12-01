@@ -1,4 +1,4 @@
-# Koki's Technical Paper #047
+# CySA Study Notes #047
 
 ## Solar Flare Mitigation — Radiation-Driven Anomaly Isolation, Single Event Upset Correction, and Triple Modular Redundancy
 
@@ -20,14 +20,14 @@ Error-Correcting Memory and Redundant Voting Principles:
 
 * **Error-Correcting Code (ECC) Memory**: Memory hardware includes error-correcting code capable of detecting and correcting single-bit errors automatically, a standard technique for mitigating single event upsets.
 * **Triple Modular Redundancy (TMR)**: Critical computations are executed independently across three separate hardware modules, with a majority-voting mechanism resolving any disagreement, consistent with established aerospace fault-tolerance practice.
-* **Alignment with Baseline Integrity Controls**: Hardware health checks are reconciled with the integrity-verification approach defined in Technical Paper #001 before a node is allocated to a critical processing role.
+* **Alignment with Baseline Integrity Controls**: Hardware health checks are reconciled with the integrity-verification approach defined in CySA Study Notes #001 before a node is allocated to a critical processing role.
 
 ### 3. Detection and Isolation Sequence
 ECC Correction, Voting Comparison, and Segment Isolation:
 
 * **Real-Time ECC Correction**: Memory errors detected by ECC hardware are corrected automatically at the point of detection, without requiring the affected process to restart.
 * **TMR Output Comparison**: Outputs from the three redundant modules are compared, and a module producing a minority result is flagged as a candidate fault requiring further diagnostic review.
-* **Automated Segment Isolation**: A processing segment confirmed to have an uncorrectable fault is isolated from the active processing pool pending manual inspection, consistent with the baseline safeguards defined in Technical Paper #037.
+* **Automated Segment Isolation**: A processing segment confirmed to have an uncorrectable fault is isolated from the active processing pool pending manual inspection, consistent with the baseline safeguards defined in CySA Study Notes #037.
 
 ### 4. Hardware Reliability Governance
 Node Health Review and Redundancy Verification:
@@ -42,7 +42,7 @@ A single computing node cannot tell a genuine fault from a correct but unexpecte
 Pairing ECC memory with TMR voting, consistent with CISSP Domain 3 and established aerospace fault-tolerance practice, treats single event upsets as routine and correctable, not unpredictable.
 
 ---
-# テクニカルペーパーシリーズ #047
+# CySA学習ノート #047
 
 ## 太陽フレア緩和 — 放射線駆動型異常隔離、シングルイベントアップセット訂正、およびトリプルモジュラー冗長
 
@@ -64,14 +64,14 @@ ECCメモリとトリプルモジュラー冗長（TMR）投票という確立�
 
 * **誤り訂正符号（ECC）メモリ**: メモリハードウェアには、単一ビットエラーを自動的に検出・訂正できる誤り訂正符号が組み込まれており、これはシングルイベントアップセットを緩和する標準的な技術です。
 * **トリプルモジュラー冗長（TMR）**: 重要な計算は3つの独立したハードウェアモジュールで独立して実行され、不一致は多数決の仕組みによって解決されます。これは確立された航空宇宙分野の耐故障実務と整合します。
-* **ベースライン整合性統制との整合**: ハードウェアの健全性チェックは、重要な処理役割へノードが割り当てられる前に、テクニカルペーパーシリーズ #001 で定義した整合性検証アプローチと突き合わされます。
+* **ベースライン整合性統制との整合**: ハードウェアの健全性チェックは、重要な処理役割へノードが割り当てられる前に、CySA学習ノート #001 で定義した整合性検証アプローチと突き合わされます。
 
 ### 3. 検知と隔離の手順
 ECC訂正・投票比較・セグメント隔離:
 
 * **リアルタイムのECC訂正**: ECCハードウェアによって検知されたメモリエラーは、影響を受けたプロセスの再起動を必要とせず、検知された時点で自動的に訂正されます。
 * **TMR出力の比較**: 3つの冗長モジュールからの出力が比較され、少数派の結果を出したモジュールは、さらなる診断レビューを要する故障候補としてフラグ付けされます。
-* **自動化されたセグメント隔離**: 訂正不能な故障が確認された処理セグメントは、テクニカルペーパーシリーズ #037 で定義したベースラインの安全策と整合する形で、手動検査を待つ間アクティブな処理プールから隔離されます。
+* **自動化されたセグメント隔離**: 訂正不能な故障が確認された処理セグメントは、CySA学習ノート #037 で定義したベースラインの安全策と整合する形で、手動検査を待つ間アクティブな処理プールから隔離されます。
 
 ### 4. ハードウェア信頼性ガバナンス
 ノード健全性レビューと冗長性検証:

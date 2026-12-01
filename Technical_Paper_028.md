@@ -1,4 +1,4 @@
-# Koki's Technical Paper #028
+# CySA Study Notes #028
 
 ## Personal BCP — Ensuring Continuity Through Independence, Operations Continuity Planning, and Business Impact Analysis
 
@@ -19,20 +19,20 @@ Structural Vulnerabilities of Single-Administrator Environments:
 Impact Tiers and Recovery Prioritization Criteria:
 
 * **Tiered Recovery Prioritization**: Systems and tasks are ranked by business impact using a standard Business Impact Analysis (BIA) methodology, consistent with CISSP Domain 1, rather than being addressed in an arbitrary order during a disruption.
-* **Defined RTO per Priority Tier**: Each priority tier is assigned a Recovery Time Objective (RTO), consistent with the recovery-objective approach defined in Technical Paper #012, setting explicit expectations for how quickly each tier must be restored.
+* **Defined RTO per Priority Tier**: Each priority tier is assigned a Recovery Time Objective (RTO), consistent with the recovery-objective approach defined in CySA Study Notes #012, setting explicit expectations for how quickly each tier must be restored.
 * **Break-Glass Access Provisioning**: A designated backup administrator holds pre-provisioned, audited emergency access credentials, commonly referred to as break-glass access, usable only when the primary administrator is unavailable.
 
 ### 3. Documentation and Backup Readiness Sequence
 SOP Compilation, Cross-Training, and Access Testing:
 
-* **Standard Operating Procedure Documentation**: Recovery and routine maintenance procedures are documented as step-by-step SOPs, consistent with the integrity-verification approach defined in Technical Paper #001, so they can be followed by someone other than the primary administrator.
+* **Standard Operating Procedure Documentation**: Recovery and routine maintenance procedures are documented as step-by-step SOPs, consistent with the integrity-verification approach defined in CySA Study Notes #001, so they can be followed by someone other than the primary administrator.
 * **Backup Administrator Cross-Training**: The designated backup administrator is trained to execute documented SOPs independently, and this capability is periodically tested rather than assumed.
 * **Break-Glass Access Verification**: Emergency access credentials are tested on a defined schedule to confirm they remain valid and functional, rather than being verified for the first time during an actual incident.
 
 ### 4. Continuity Governance and Access Auditing
 RTO Compliance and Emergency Access Review:
 
-* **Logged Break-Glass Usage**: Any use of break-glass access is logged and reviewed after the fact, consistent with the accountability logging approach defined in Technical Paper #018, so emergency access remains auditable rather than untracked.
+* **Logged Break-Glass Usage**: Any use of break-glass access is logged and reviewed after the fact, consistent with the accountability logging approach defined in CySA Study Notes #018, so emergency access remains auditable rather than untracked.
 * **Automation to Reduce Manual Dependency**: Routine tasks are automated where feasible, reducing the number of actions that depend on manual execution by a specific individual.
 * **Continuous SOP and BIA Currency Review**: Documented SOPs and the underlying Business Impact Analysis are reviewed on a defined cadence to confirm they still reflect the current infrastructure and priorities.
 
@@ -42,7 +42,7 @@ A continuity plan that lives only in one administrator's head provides no actual
 Pairing documented SOPs with tested break-glass access and defined RTOs, consistent with CISSP Domain 1, is what makes a single-administrator environment survivable rather than merely convenient.
 
 ---
-# テクニカルペーパーシリーズ #028
+# CySA学習ノート #028
 
 ## パーソナルBCP — 独立性による業務継続の確保、業務継続計画、およびビジネス影響分析
 
@@ -63,20 +63,20 @@ Pairing documented SOPs with tested break-glass access and defined RTOs, consist
 影響ティアと復旧優先順位付けの基準:
 
 * **段階的な復旧優先順位付け**: システムやタスクは、混乱発生時に恣意的な順序で対応するのではなく、CISSPドメイン1に準拠した標準的なビジネス影響分析（BIA）手法を用いて事業影響度に基づきランク付けされます。
-* **優先度ティアごとのRTO設定**: 各優先度ティアには目標復旧時間（RTO）が設定されます。これは、テクニカルペーパーシリーズ #012 で定義した復旧目標のアプローチと整合し、各ティアをどれだけ迅速に復旧すべきかという明確な期待値を定めます。
+* **優先度ティアごとのRTO設定**: 各優先度ティアには目標復旧時間（RTO）が設定されます。これは、CySA学習ノート #012 で定義した復旧目標のアプローチと整合し、各ティアをどれだけ迅速に復旧すべきかという明確な期待値を定めます。
 * **ブレークグラス・アクセスの事前準備**: 指定バックアップ管理者は、一般に「ブレークグラス・アクセス」と呼ばれる、事前に権限付与され監査対象となる緊急アクセス資格情報を保有し、主管理者が対応不能な場合にのみ使用します。
 
 ### 3. 文書化とバックアップ体制準備の手順
 SOP作成・クロストレーニング・アクセステスト:
 
-* **標準作業手順書（SOP）の文書化**: 復旧および日常保守の手順は、テクニカルペーパーシリーズ #001 で定義した整合性検証のアプローチと整合する形で、主管理者以外の人物でも従うことができるよう、段階的なSOPとして文書化されます。
+* **標準作業手順書（SOP）の文書化**: 復旧および日常保守の手順は、CySA学習ノート #001 で定義した整合性検証のアプローチと整合する形で、主管理者以外の人物でも従うことができるよう、段階的なSOPとして文書化されます。
 * **バックアップ管理者のクロストレーニング**: 指定バックアップ管理者は文書化されたSOPを単独で実行できるよう訓練され、この能力は前提とするのではなく定期的にテストされます。
 * **ブレークグラス・アクセスの検証**: 緊急アクセス資格情報は、実際のインシデント発生時に初めて確認するのではなく、定められたスケジュールでテストされ、有効かつ機能することを確認します。
 
 ### 4. 継続性ガバナンスとアクセス監査
 RTO遵守と緊急アクセスのレビュー:
 
-* **ブレークグラス・アクセス利用のログ記録**: ブレークグラス・アクセスの利用は、テクニカルペーパーシリーズ #018 で定義した説明責任のログ記録アプローチと整合する形で記録され、事後にレビューされます。これにより緊急アクセスが追跡不能な状態にならないようにします。
+* **ブレークグラス・アクセス利用のログ記録**: ブレークグラス・アクセスの利用は、CySA学習ノート #018 で定義した説明責任のログ記録アプローチと整合する形で記録され、事後にレビューされます。これにより緊急アクセスが追跡不能な状態にならないようにします。
 * **手動依存を減らすための自動化**: 実現可能な範囲で日常的なタスクを自動化し、特定の個人による手動実行に依存する行動の数を減らします。
 * **SOPおよびBIAの鮮度に関する継続的レビュー**: 文書化されたSOPおよびその基盤となるビジネス影響分析は、現在のインフラと優先順位を引き続き反映しているかを確認するため、定められた周期でレビューされます。
 

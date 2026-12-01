@@ -1,4 +1,4 @@
-# Koki's Technical Paper #031
+# CySA Study Notes #031
 
 ## Supply Chain Risk Management — Managing External Dependencies, Software Composition Analysis, and Vendor Diversification
 
@@ -20,12 +20,12 @@ Third-Party Risk Scoring and Dependency Scanning Principles:
 
 * **Structured Vendor Risk Assessment**: Critical vendors are assessed against documented criteria before onboarding and on a recurring basis afterward, consistent with third-party risk management practices in CISSP Domain 1.
 * **Software Composition Analysis (SCA)**: Automated tooling scans application dependencies against known-vulnerability databases, flagging outdated or vulnerable library versions for remediation.
-* **Alignment with Build Provenance Controls**: Dependency risk scoring is reconciled with the SBOM and build-provenance approach defined in Technical Paper #026, connecting vendor risk to the actual components in use.
+* **Alignment with Build Provenance Controls**: Dependency risk scoring is reconciled with the SBOM and build-provenance approach defined in CySA Study Notes #026, connecting vendor risk to the actual components in use.
 
 ### 3. Dependency Mapping and Scanning Sequence
 Inventory, Scanning, and Alternative-Source Evaluation:
 
-* **Dependency Inventory Compilation**: A current inventory of external vendors, libraries, and infrastructure dependencies is compiled and reconciled with the boundary controls defined in Technical Paper #001.
+* **Dependency Inventory Compilation**: A current inventory of external vendors, libraries, and infrastructure dependencies is compiled and reconciled with the boundary controls defined in CySA Study Notes #001.
 * **Scheduled Vulnerability Scanning**: Dependencies are scanned against updated vulnerability databases on a defined schedule, rather than only at initial integration, to catch newly disclosed weaknesses.
 * **Alternative-Source Evaluation**: Where feasible, qualified alternative vendors or libraries are identified in advance, reducing the time needed to replace a dependency that is later found to be compromised or unmaintained.
 
@@ -42,7 +42,7 @@ Most supply-chain risk is invisible until someone actually inventories which ven
 Continuous scanning and vendor scoring, consistent with CISSP Domain 1 and NIST SP 800-161, replace a one-time procurement decision with an ongoing check.
 
 ---
-# テクニカルペーパーシリーズ #031
+# CySA学習ノート #031
 
 ## サプライチェーンリスク管理 — 外部依存関係の管理、ソフトウェア構成分析、およびベンダーの多様化
 
@@ -64,12 +64,12 @@ Continuous scanning and vendor scoring, consistent with CISSP Domain 1 and NIST 
 
 * **構造化されたベンダーリスク評価**: 重要なベンダーは、オンボーディング前および導入後も継続的に、文書化された基準に照らして評価されます。これはCISSPドメイン1のサードパーティリスク管理実務と整合します。
 * **ソフトウェア構成分析（SCA）**: 自動化ツールがアプリケーションの依存関係を既知の脆弱性データベースと照合してスキャンし、古くなった、または脆弱なライブラリバージョンを修復対象としてフラグ付けします。
-* **ビルド出自証明統制との整合**: 依存関係のリスクスコアリングを、テクニカルペーパーシリーズ #026 で定義したSBOMおよびビルド出自証明のアプローチと突き合わせ、ベンダーリスクを実際に使用中のコンポーネントと結びつけます。
+* **ビルド出自証明統制との整合**: 依存関係のリスクスコアリングを、CySA学習ノート #026 で定義したSBOMおよびビルド出自証明のアプローチと突き合わせ、ベンダーリスクを実際に使用中のコンポーネントと結びつけます。
 
 ### 3. 依存関係マッピングとスキャンの手順
 棚卸し・スキャン・代替ソースの評価:
 
-* **依存関係の棚卸し**: 外部ベンダー、ライブラリ、インフラ依存関係の最新の一覧を作成し、テクニカルペーパーシリーズ #001 で定義した境界統制と突き合わせます。
+* **依存関係の棚卸し**: 外部ベンダー、ライブラリ、インフラ依存関係の最新の一覧を作成し、CySA学習ノート #001 で定義した境界統制と突き合わせます。
 * **定期的な脆弱性スキャン**: 依存関係は、初回統合時のみでなく定められたスケジュールで更新済みの脆弱性データベースと照合してスキャンされ、新たに公表された弱点を捕捉します。
 * **代替ソースの評価**: 実現可能な場合、適格な代替ベンダーやライブラリをあらかじめ特定しておき、後に侵害または保守放棄が判明した依存関係を置き換えるまでの時間を短縮します。
 

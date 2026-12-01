@@ -1,4 +1,4 @@
-# Koki's Technical Paper #032
+# CySA Study Notes #032
 
 ## Quantum Defense — Protecting Memories from Future Threats, Post-Quantum Cryptography Migration, and Forward Secrecy Assurance
 
@@ -20,7 +20,7 @@ NIST-Standardized Algorithms and Forward Secrecy Principles:
 
 * **NIST FIPS 203/204/205 Algorithm Selection**: Migration prioritizes the algorithms formally standardized by NIST in FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA), rather than unstandardized or vendor-proprietary lattice constructions.
 * **Forward Secrecy for Session Keys**: Session keys are derived independently for each session, consistent with forward-secrecy design principles, so that compromise of a later key does not expose previously recorded traffic.
-* **Alignment with Baseline Boundary Controls**: Cryptographic migration is reconciled with the baseline boundary controls defined in Technical Paper #001, keeping algorithm changes consistent with the wider security architecture.
+* **Alignment with Baseline Boundary Controls**: Cryptographic migration is reconciled with the baseline boundary controls defined in CySA Study Notes #001, keeping algorithm changes consistent with the wider security architecture.
 
 ### 3. Hybrid Migration Sequence
 Algorithm Inventory, Hybrid Deployment, and Legacy Retirement:
@@ -33,7 +33,7 @@ Algorithm Inventory, Hybrid Deployment, and Legacy Retirement:
 Historical Data Re-Encryption and Transition Tracking:
 
 * **Re-Encryption of Sensitive Historical Archives**: Archived data still within its sensitivity or retention period is identified and re-encrypted using post-quantum algorithms, rather than left protected only by its original, now-vulnerable encryption.
-* **Isolation of Legacy-Encrypted Cold Storage**: Data that cannot yet be re-encrypted is isolated in access-restricted cold storage, consistent with the classification approach defined in Technical Paper #027, reducing its exposure while migration is completed.
+* **Isolation of Legacy-Encrypted Cold Storage**: Data that cannot yet be re-encrypted is isolated in access-restricted cold storage, consistent with the classification approach defined in CySA Study Notes #027, reducing its exposure while migration is completed.
 * **Continuous Migration Progress Auditing**: The proportion of systems and archives migrated to post-quantum algorithms is tracked and reviewed on a defined cadence against the overall migration plan.
 
 ### 5. Conclusion
@@ -42,7 +42,7 @@ Data encrypted today with a vulnerable algorithm can be exposed years from now, 
 Adopting the NIST FIPS 203/204/205 algorithms in hybrid configuration, consistent with CISSP Domain 3, moves that timeline ahead of the threat rather than behind it.
 
 ---
-# テクニカルペーパーシリーズ #032
+# CySA学習ノート #032
 
 ## 量子防衛 — 未来の脅威から記憶を守る、ポスト量子暗号への移行、および前方秘匿性の保証
 
@@ -64,7 +64,7 @@ NIST標準化アルゴリズムと前方秘匿性の原則:
 
 * **NIST FIPS 203/204/205アルゴリズムの選定**: 移行では、標準化されていない、またはベンダー独自の格子構成ではなく、NISTがFIPS 203（ML-KEM）、FIPS 204（ML-DSA）、FIPS 205（SLH-DSA）として正式に標準化したアルゴリズムを優先します。
 * **セッション鍵の前方秘匿性**: セッション鍵はセッションごとに独立して導出され、前方秘匿性の設計原則と整合するため、後の鍵が侵害されても以前に記録された通信が露出することはありません。
-* **ベースライン境界統制との整合**: 暗号移行を テクニカルペーパーシリーズ #001 で定義したベースライン境界統制と突き合わせ、アルゴリズムの変更をより広いセキュリティアーキテクチャと一貫させます。
+* **ベースライン境界統制との整合**: 暗号移行を CySA学習ノート #001 で定義したベースライン境界統制と突き合わせ、アルゴリズムの変更をより広いセキュリティアーキテクチャと一貫させます。
 
 ### 3. ハイブリッド移行の手順
 アルゴリズム棚卸し・ハイブリッド展開・レガシーの廃止:
@@ -77,7 +77,7 @@ NIST標準化アルゴリズムと前方秘匿性の原則:
 過去データの再暗号化と移行状況の追跡:
 
 * **機微な過去アーカイブの再暗号化**: 機密性・保持期間内にあるアーカイブデータは特定され、脆弱になった元の暗号化のみに保護を委ねるのではなく、ポスト量子アルゴリズムで再暗号化されます。
-* **レガシー暗号化されたコールドストレージの隔離**: まだ再暗号化できていないデータは、テクニカルペーパーシリーズ #027 で定義した分類アプローチと整合する形でアクセス制限されたコールドストレージに隔離され、移行完了までの露出を低減します。
+* **レガシー暗号化されたコールドストレージの隔離**: まだ再暗号化できていないデータは、CySA学習ノート #027 で定義した分類アプローチと整合する形でアクセス制限されたコールドストレージに隔離され、移行完了までの露出を低減します。
 * **移行進捗の継続的監査**: ポスト量子アルゴリズムへ移行済みのシステムおよびアーカイブの割合は、全体の移行計画に照らして定められた周期で追跡・レビューされます。
 
 ### 5. 結論
