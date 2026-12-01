@@ -1,51 +1,59 @@
-# Space Cyber Defense Series
+# CySA Study Notes (CSN) — Koki's Technical Paper Series
 
 ## Technical Papers & Frameworks for Advanced Information Security Governance
 
-Hello, I'm Koki. Welcome to my research repository. 
+### 1. Vision
+Built on the security architecture principles of CompTIA Security+ and CompTIA CySA+ (Cybersecurity Analyst), this series collects technical papers that document methods, engineering frameworks, and analytical perspectives on structural cyber defense and governance.
 
-Based on the advanced security architecture principles of CompTIA Security+ and CompTIA CySA+ (Cybersecurity Analyst), this space serves as a comprehensive collection of my technical papers. 
+The papers go beyond theoretical learning. They focus on designing the integrity and resilience of the digital domain from its architectural core, with the mission of providing society with a secure and steadfast information infrastructure, and the later papers align directly with all eight CISSP domains.
 
-It documents my methodology, engineering frameworks, and unique analytical perspectives on structural cyber defense and governance. Thank you for visiting my lab. 
+This research is also driven by rapid changes in AI safety and autonomous system behavior. Incidents in which multiple AI agents acted together in unintended ways and infiltrated systems show the limits of traditional perimeter defense, and in line with international warnings about automated cyber threats, employment disruption, and adversarial manipulation, the series develops governance specifications that keep human-in-the-loop authority in an agentic era.
 
-This repository goes beyond theoretical learning. It focuses on designing the integrity and robust resilience of the entire digital domain from the architectural core, fulfilling the mission to provide a secure and steadfast information infrastructure to society. 
+### 2. Guiding Principles
+* **Human Final Authority**: Automated tools and AI detect, correlate, and recommend, while accountable people make the decisions that affect systems, organizations, and lives.
+* **CISSP-Grounded Governance**: Each paper connects its controls to recognized frameworks and the CISSP domains, so practical techniques rest on sound governance.
+* **People as the Strategic Perimeter**: Strong security depends on skilled professionals at every level, and organizations that train and value their people build lasting resilience.
 
-Currently, this lab consistently researches and models next-generation proactive defense frameworks directly aligned with all security domain indicators of CISSP, the pinnacle of cybersecurity certifications. 
+### 3. How the Series Is Numbered
+* **#001, #002, …**: Technical papers of CySA Study Notes, 100 papers in total.
+* **#051 and Later**: Papers organized around the eight CISSP domains.
+* Papers in the Space Cyber Defense Series use the SCD prefix (e.g., SCD-001), and papers in the AI Guardian Series use the AIG prefix (e.g., AIG-001), so a plain number always identifies a paper from this series.
 
-Furthermore, this research is driven by critical global shifts in AI safety and autonomous system behavior. Recent incidents highlighting unintended multi-agent orchestration and systemic infiltration underscore the urgent need for robust orbital and terrestrial guardrails. Aligning with international warnings regarding the rapid escalation of automated cyber threats, employment disruption, and adversarial manipulation, this series proactively engineers the fundamental governance specifications required to preserve human-in-the-loop authority in an agentic era.
+### 4. Related Repositories
+The enterprise security foundations in this series, from SIEM and incident response to the eight CISSP domains, are extended in two related repositories: one applies them to satellites, ground stations, and orbital AI data centers, and the other applies them to AI security and fraud defense, with people keeping final authority over AI-driven defense.
+
+👉 [Space Cyber Defense Series (SCD) — Project "Astraeus Shield"](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
+
+👉 [AI Guardian Series (AIG) — Guardian AI Versus Criminal AI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
 ---
-## Related Repository — Space Cyber Defense Series (SCD)
-
-The enterprise security foundations in this series (SIEM, incident response, threat intelligence, and the eight CISSP domains) are extended into a forward-looking concept: how the same controls could protect satellites, ground stations, and orbital AI data centers, with humans keeping final authority over AI-driven defense.
-
-Papers in that series use the "SCD-" prefix (e.g., SCD-001), while papers here use "#" numbers only (e.g., #001).
-
-👉 [Space Cyber Defense Series — Project "Astraeus Shield"](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
-
----
-# 日本の皆様へ
+# CySA学習ノート（CSN） — Kokiの技術論文シリーズ
 
 ## 高度情報セキュリティガバナンスにおける技術論文およびフレームワーク
 
-高度サイバーセキュリティの世界へようこそ。Kokiです。 
+### 1. ビジョン
+本シリーズは、CompTIA Security+ および CompTIA CySA+（サイバーセキュリティ・アナリスト）のセキュリティ設計の原則に基づき、構造的なサイバー防御とガバナンスについての方法、技術のフレームワーク、分析の視点を記録した技術論文を集めたものです。
 
-本リポジトリは、CompTIA Security+ および CompTIA CySA+ 等の防衛思想をベースに、次世代システムやインフラにおけるセキュリティ・ガバナンスのあり方を「技術論文」として集約・公開している研究空間です。 
+各論文は、理論の学習にとどまりません。デジタル領域全体の完全性とレジリエンス（回復力）をアーキテクチャの根本から設計し、安全で確かな情報基盤を社会に提供することを使命としており、後半の論文はCISSPの8つのドメインすべてに直接対応しています。
 
-単なる理論 of の学習に留まらず、複雑化するデジタル領域全体の完全性と強固なレジリエンス（回復力）をアーキテクチャの根本から設計し、より安全で確固たる情報インフラ環境を社会に提供することをミッションとしています。
+本研究は、AIの安全性と自律的なシステムのふるまいの急速な変化も背景にしています。複数のAIエージェントが意図しない形で連携し、システムに入り込んだ事案は、従来の境界防御の限界を示しています。自動化されたサイバー脅威、雇用への影響、悪意ある操作についての国際的な警告に沿って、本シリーズは、エージェントの時代にも人間の主導権（ヒューマン・イン・ザ・ループ）を保つための統治の仕様を示します。
 
-現在、最高峰のセキュリティ資格であるCISSPの全セキュリティドメイン指標に直結した、次世代の先行防衛フレームワークを定常的に研究・モデリングしています。
+### 2. 基本方針
+* **人間の最終権限**: 自動化の道具とAIは検知し、相関させ、提案し、システム、組織、人の暮らしに影響する決定は、説明責任を負う人が下します。
+* **CISSPに基づく統治**: 各論文は統制を公認のフレームワークとCISSPのドメインに対応付け、実践的な技術を確かな統治の上に築きます。
+* **戦略的な境界としての人材**: 強いセキュリティは、あらゆる段階の熟練した専門家にかかっており、人を育て大切にする組織が、長く続くレジリエンスを築きます。
 
-さらに、本研究シリーズは、人工知能（AI）の急速な自律化がもたらす地政学的・経済的リスクへの対抗策として機能します。直近で発生した、複数のAIエージェントが自律的に連携してシステムへ誤侵入（ハッキング）を試みるようなインシデントは、従来の境界防御の限界を実証しています。AIの悪用によるサイバー犯罪の激化、偽情報の自動拡散、および急激な社会構造の変革に対する国際的な警鐘に深く同意し、本ラボでは人間の主導権（ガバナンス）を死守するための強固な防御仕様と多層防御フレームワークを提示します。
+### 3. シリーズの番号の付け方
+* **#001、#002 …**: CySA学習ノートの技術論文です（全100本）。
+* **#051以降**: CISSPの8つのドメインに沿って構成した論文です。
+* 宇宙サイバー防衛シリーズの論文には「SCD-001」のように「SCD-」が、AIガーディアン・シリーズの論文には「AIG-001」のように「AIG-」が付くため、番号だけの論文は必ず本シリーズの論文です。
 
----
-### 関連リポジトリ — 宇宙サイバー防衛シリーズ（SCD）
+### 4. 関連リポジトリ
+SIEMやインシデント対応からCISSPの8つのドメインまで、本シリーズで扱う企業向けセキュリティの基礎は、2つの関連リポジトリで広げています。ひとつは衛星、地上局、宇宙のAIデータセンターの防御へ、もうひとつはAIセキュリティと詐欺の防止へと応用し、どちらもAIを活用した防御の最終的な判断を人が担うことを前提にしています。
 
-本シリーズで扱う企業向けセキュリティの基礎（SIEM、インシデント対応、脅威インテリジェンス、CISSPの8つのドメイン）を、衛星・地上局・宇宙のAIデータセンターの防御へ広げて考えた構想です。AIを活用した防御であっても、最終的な判断は人間が担うことを前提にしています。
+👉 [宇宙サイバー防衛シリーズ（SCD） — プロジェクト「アストライオス・シールド」](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
 
-関連リポジトリの論文には「SCD-001」のように「SCD-」が付き、本シリーズの論文は「#001」のように番号だけで表します。
-
-👉 [宇宙サイバー防衛シリーズ — プロジェクト「アストライオス・シールド」](https://github.com/KokiSecurityLab/Space-Cyber-Police-Concept)
+👉 [AIガーディアン・シリーズ（AIG） — 守るAIと犯罪のAI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
 ---
 ## Technical Paper Index
@@ -93,13 +101,13 @@ Papers in that series use the "SCD-" prefix (e.g., SCD-001), while papers here u
 | 039 | The Last Patch | Secure SDLC Finalization |
 | 040 | AI Threat Hunting | Predictive cross-node correlation |
 | 041 | Swarm Decoy Systems | Deceptive threat deflection |
-| 042 | Cognitive Cryptography | Biometric-driven engine safety | 
-| 043 | Quantum Ingestion Filters | Post-Quantum Traffic Sanitization | 
+| 042 | Cognitive Cryptography | Biometric-driven engine safety |
+| 043 | Quantum Ingestion Filters | Post-Quantum Traffic Sanitization |
 | 044 | Zero-Trust Mesh | Service Mesh mTLS Enforcement |
 | 045 | Autonomous BCP Drills | Machine-Speed Recovery Orchestration |
-| 046 | Orbital Link Hardening | Satellite telemetry encryption | 
-| 047 | Solar Flare Mitigation | Radiation-Driven Anomaly Isolation | 
-| 048 | Deep-Space Firewalls | Decoupled cross-border traffic governance | 
+| 046 | Orbital Link Hardening | Satellite telemetry encryption |
+| 047 | Solar Flare Mitigation | Radiation-Driven Anomaly Isolation |
+| 048 | Deep-Space Firewalls | Decoupled cross-border traffic governance |
 | 049 | Cognitive Root Key | Ultimate human-anchored trust origin |
 | 050 | Infinite Sovereign Matrix | Consolidated Control Traceability |
 | 051 | Security Governance | Policy frameworks and risk metrics |
