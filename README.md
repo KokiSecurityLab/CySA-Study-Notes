@@ -129,3 +129,4 @@ SIEMやインシデント対応からCISSPの8つのドメインまで、本シ�
 | 067 | Network Segmentation | VLAN Architecture and DMZ Design |
 | 068 | Wireless Security | WPA3 SAE Handshake Implementation |
 | 069 | DNS Security | DNSSEC Validation and Protective Resolution |
+| 070 | Routing Security | RPKI Origin Validation & Hijack Response |
