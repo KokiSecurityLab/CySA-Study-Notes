@@ -132,3 +132,4 @@ SIEMやインシデント対応からCISSPの8つのドメインまで、本シ�
 | 070 | Routing Security | RPKI Origin Validation & Hijack Response |
 | 071 | Federated Identity | SAML and OIDC Assertion Validation |
 | 072 | Privileged Access Management | Just-in-Time Elevation Controls |
+| 073 | Attribute-Based Access Control | Policy Decision Point Architecture |
