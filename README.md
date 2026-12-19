@@ -133,3 +133,4 @@ SIEMやインシデント対応からCISSPの8つのドメインまで、本シ�
 | 071 | Federated Identity | SAML and OIDC Assertion Validation |
 | 072 | Privileged Access Management | Just-in-Time Elevation Controls |
 | 073 | Attribute-Based Access Control | Policy Decision Point Architecture |
+| 074 | Phishing-Resistant Authentication | FIDO2 Authenticator Assurance |
