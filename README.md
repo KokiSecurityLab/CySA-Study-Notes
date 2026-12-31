@@ -135,3 +135,7 @@ SIEMやインシデント対応からCISSPの8つのドメインまで、本シ�
 | 073 | Attribute-Based Access Control | Policy Decision Point Architecture |
 | 074 | Phishing-Resistant Authentication | FIDO2 Authenticator Assurance |
 | 075 | Access Recertification | Entitlement Review Campaigns |
+| 076 | Penetration Test Governance | Rules of Engagement Authorization |
+| 077 | Control Assessment | NIST SP 800-53A Procedures |
+| 078 | Application Security Testing | SAST, DAST, and IAST Coverage |
+| 079 | Breach and Attack Simulation | ATT&CK-Mapped Control Validation |
